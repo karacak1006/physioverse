@@ -393,6 +393,7 @@ quizForm.addEventListener("submit", event => {
   event.preventDefault();
 
   let score = 0;
+  console.log("Cevap anahtarı:", correctAnswers);
   let unanswered = 0;
 
   Object.keys(correctAnswers).forEach(question => {
