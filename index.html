@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PhysioVerse | Fizyoterapi Eğitim Platformu</title>
+<style>
+:root {
+  --bg:#f5f7fb; --surface:#fff; --text:#17243a;
+  --muted:#68768b; --primary:#176b87; --accent:#d9f1ed;
+  --border:#e4eaf0;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--text)}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:18px 6%;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.logo{font-size:25px;font-weight:800;color:var(--primary)}
+.logo span{color:#38a995}
+.actions{display:flex;gap:10px;align-items:center}
+button{cursor:pointer;border:0;border-radius:9px;padding:11px 15px;font-weight:600}
+.lang{background:var(--accent);color:var(--primary)}
+.login{background:var(--primary);color:white}
+nav{display:flex;gap:8px;padding:12px 6%;background:white;border-bottom:1px solid var(--border);overflow-x:auto}
+nav button{background:transparent;color:var(--muted);white-space:nowrap}
+nav button.active,nav button:hover{background:var(--accent);color:var(--primary)}
+main{max-width:1150px;margin:auto;padding:35px 22px}
+.hero{background:linear-gradient(120deg,#123e59,#176b87);color:white;border-radius:20px;padding:45px 35px;margin-bottom:30px}
+.hero h1{font-size:clamp(30px,5vw,48px);margin:0 0 15px}
+.hero p{font-size:17px;line-height:1.7;max-width:650px;color:#e3f1f5}
+.eyebrow{color:#9ce4d5;font-weight:bold;letter-spacing:2px;font-size:12px}
+.section-title{margin:35px 0 18px}
+.section-title h2{margin-bottom:7px}
+.section-title p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:15px;padding:22px;min-height:150px}
+.card .symbol{font-size:28px}
+.card h3{margin:13px 0 8px}
+.card p{color:var(--muted);line-height:1.5;font-size:14px}
+.card button{background:var(--accent);color:var(--primary);margin-top:8px}
+.notice{background:white;border:1px solid var(--border);padding:20px;border-radius:13px;margin-top:25px;color:var(--muted);line-height:1.6}
+footer{text-align:center;padding:30px;color:var(--muted);font-size:13px}
+[hidden]{display:none!important}
+@media(max-width:600px){header{padding:15px 5%}.hero{padding:30px 22px}main{padding:25px 16px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Physio<span>Verse</span></div>
+  <div class="actions">
+    <button class="lang" id="languageButton">EN</button>
+    <button class="login" id="loginButton">Giriş Yap</button>
+  </div>
+</header>
+
+<nav id="navigation">
+  <button class="active" data-page="home">Ana Sayfa</button>
+  <button data-page="education">Eğitim</button>
+  <button data-page="discover">Keşfet</button>
+  <button data-page="exams">Sınav</button>
+  <button data-page="profile">Profil</button>
+</nav>
+
+<main>
+  <section id="home">
+    <div class="hero">
+      <div class="eyebrow">PHYSIOTHERAPY • REHABILITATION • SCIENCE</div>
+      <h1 data-tr="Fizyoterapide bilginin yeni evreni." data-en="A new universe of knowledge in physiotherapy.">Fizyoterapide bilginin yeni evreni.</h1>
+      <p data-tr="Anatomiden klinik uygulamalara, bütün rehabilitasyon alanlarını kapsayan kapsamlı bir eğitim platformu." data-en="A comprehensive educational platform covering all rehabilitation fields, from anatomy to clinical practice.">Anatomiden klinik uygulamalara, bütün rehabilitasyon alanlarını kapsayan kapsamlı bir eğitim platformu.</p>
+      <button class="login" data-go="education" data-tr="Eğitime Başla" data-en="Start Learning">Eğitime Başla</button>
+    </div>
+
+    <div class="section-title">
+      <h2 data-tr="PhysioVerse'e Hoş Geldin" data-en="Welcome to PhysioVerse">PhysioVerse'e Hoş Geldin</h2>
+      <p data-tr="Öğren, keşfet, bilgini geliştir." data-en="Learn, explore and develop your knowledge.">Öğren, keşfet, bilgini geliştir.</p>
+    </div>
+    <div class="cards">
+      <div class="card"><div class="symbol">📚</div><h3 data-tr="Akademik Eğitim" data-en="Academic Education">Akademik Eğitim</h3><p data-tr="Üniversite sınıflarına göre düzenlenmiş dersler." data-en="Courses organized by university year.">Üniversite sınıflarına göre düzenlenmiş dersler.</p></div>
+      <div class="card"><div class="symbol">🧠</div><h3 data-tr="Uzmanlık Alanları" data-en="Specialist Fields">Uzmanlık Alanları</h3><p data-tr="Farklı rehabilitasyon disiplinlerini keşfet." data-en="Explore different rehabilitation disciplines.">Farklı rehabilitasyon disiplinlerini keşfet.</p></div>
+      <div class="card"><div class="symbol">✍️</div><h3 data-tr="Bilgini Sına" data-en="Test Your Knowledge">Bilgini Sına</h3><p data-tr="Testler ve açıklamalı sorularla kendini değerlendir." data-en="Evaluate yourself with quizzes and explanations.">Testler ve açıklamalı sorularla kendini değerlendir.</p></div>
+    </div>
+  </section>
+
+  <section id="education" hidden>
+    <div class="section-title"><h2 data-tr="Eğitim Kütüphanesi" data-en="Education Library">Eğitim Kütüphanesi</h2><p data-tr="Akademik dersler ve uzmanlık eğitimleri." data-en="Academic courses and specialist education.">Akademik dersler ve uzmanlık eğitimleri.</p></div>
+    <div class="cards">
+      <div class="card"><div class="symbol">🦴</div><h3 data-tr="Anatomi" data-en="Anatomy">Anatomi</h3><p data-tr="Genel, sistematik, bölgesel ve kesitsel anatomi." data-en="General, systemic, regional and cross-sectional anatomy.">Genel, sistematik, bölgesel ve kesitsel anatomi.</p></div>
+      <div class="card"><div class="symbol">💪</div><h3 data-tr="Fizyoloji" data-en="Physiology">Fizyoloji</h3><p data-tr="İnsan vücudunun işleyişi." data-en="How the human body functions.">İnsan vücudunun işleyişi.</p></div>
+      <div class="card"><div class="symbol">🩺</div><h3 data-tr="Klinik Değerlendirme" data-en="Clinical Assessment">Klinik Değerlendirme</h3><p data-tr="Muayene, testler ve klinik karar verme." data-en="Examination, tests and clinical reasoning.">Muayene, testler ve klinik karar verme.</p></div>
+      <div class="card"><div class="symbol">🏃</div><h3 data-tr="Rehabilitasyon" data-en="Rehabilitation">Rehabilitasyon</h3><p data-tr="Ortopedik, nörolojik, pediatrik ve diğer rehabilitasyon alanları." data-en="Orthopedic, neurological, pediatric and other rehabilitation fields.">Ortopedik, nörolojik, pediatrik ve diğer rehabilitasyon alanları.</p></div>
+    </div>
+  </section>
+
+  <section id="discover" hidden><div class="section-title"><h2 data-tr="Keşfet" data-en="Discover">Keşfet</h2><p data-tr="Yeni eğitim içerikleri ve klinik kaynaklar burada yer alacak." data-en="New educational content and clinical resources will appear here.">Yeni eğitim içerikleri ve klinik kaynaklar burada yer alacak.</p></div></section>
+  <section id="exams" hidden><div class="section-title"><h2 data-tr="Sınav Merkezi" data-en="Exam Center">Sınav Merkezi</h2><p data-tr="Konu testleri, deneme sınavları ve vaka soruları burada yer alacak." data-en="Topic quizzes, mock exams and case questions will appear here.">Konu testleri, deneme sınavları ve vaka soruları burada yer alacak.</p></div></section>
+  <section id="profile" hidden><div class="section-title"><h2 data-tr="Profilim" data-en="My Profile">Profilim</h2><p data-tr="Kişisel eğitim alanı ve öğrenme ilerlemesi burada yer alacak." data-en="Your personal learning space and progress will appear here.">Kişisel eğitim alanı ve öğrenme ilerlemesi burada yer alacak.</p></div></section>
+
+  <div class="notice" data-tr="PhysioVerse bir fizyoterapi ve rehabilitasyon eğitim platformudur. Eğitim içerikleri klinik değerlendirme ve profesyonel kararın yerine geçmez." data-en="PhysioVerse is a physiotherapy and rehabilitation education platform. Educational content does not replace clinical assessment or professional judgment.">PhysioVerse bir fizyoterapi ve rehabilitasyon eğitim platformudur. Eğitim içerikleri klinik değerlendirme ve profesyonel kararın yerine geçmez.</div>
+</main>
+
+<footer>© 2026 PhysioVerse · Learn. Explore. Rehabilitate.</footer>
+
+<script>
+let language = "tr";
+const languageButton = document.getElementById("languageButton");
+
+function setLanguage(next) {
+  language = next;
+  document.documentElement.lang = language;
+  document.querySelectorAll("[data-tr][data-en]").forEach(element => {
+    element.textContent = element.dataset[language];
+  });
+  document.querySelectorAll("#navigation button").forEach(button => {
+    button.textContent = language === "tr"
+      ? ({home:"Ana Sayfa",education:"Eğitim",discover:"Keşfet",exams:"Sınav",profile:"Profil"}[button.dataset.page])
+      : ({home:"Home",education:"Education",discover:"Discover",exams:"Exams",profile:"Profile"}[button.dataset.page]);
+  });
+  document.getElementById("loginButton").textContent = language === "tr" ? "Giriş Yap" : "Log In";
+  languageButton.textContent = language === "tr" ? "EN" : "TR";
+}
+
+languageButton.addEventListener("click", () => setLanguage(language === "tr" ? "en" : "tr"));
+
+function showPage(page) {
+  document.querySelectorAll("main section").forEach(section => {
+    section.hidden = section.id !== page;
+  });
+  document.querySelectorAll("#navigation button").forEach(button => {
+    button.classList.toggle("active", button.dataset.page === page);
+  });
+}
+
+document.querySelectorAll("#navigation button").forEach(button => {
+  button.addEventListener("click", () => showPage(button.dataset.page));
+});
+document.querySelectorAll("[data-go]").forEach(button => {
+  button.addEventListener("click", () => showPage(button.dataset.go));
+});
+document.getElementById("loginButton").addEventListener("click", () => {
+  alert(language === "tr" ? "Üyelik sistemi sonraki geliştirme aşamasında eklenecek." : "The membership system will be added in a later development stage.");
+});
+</script>
+</body>
+</html>
