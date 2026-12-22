@@ -382,7 +382,7 @@ languageButton.addEventListener("click", () => {
   setLanguage(language === "tr" ? "en" : "tr");
 });
 
-function showPage(page) {
+function showPage(page, save = true) {
   document.querySelectorAll("main section").forEach(section => {
     section.hidden = section.id !== page;
   });
@@ -391,8 +391,19 @@ function showPage(page) {
     button.classList.toggle("active", button.dataset.page === page);
   });
 
+  if (save) {
+    localStorage.setItem("physioverseLastPage", page);
+  }
+
   window.scrollTo({top:0, behavior:"smooth"});
 }
+
+// Sayfa açıldığında son ziyaret edilen bölüme dön
+const savedPage = localStorage.getItem("physioverseLastPage");
+const validPage = savedPage &&
+  document.querySelector(`main section#${CSS.escape(savedPage)}`);
+
+showPage(validPage ? savedPage : "home", false);
 
 document.querySelectorAll("#navigation button").forEach(button => {
   button.addEventListener("click", () => showPage(button.dataset.page));
