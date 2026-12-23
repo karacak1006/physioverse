@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PhysioVerse | Fizyoterapi Eğitim Platformu</title>
+<title>Fizyyobanka | Fizyoterapi Eğitim Platformu</title>
 <style>
 :root {
   --bg:#f5f7fb; --surface:#fff; --text:#17243a;
@@ -106,7 +106,7 @@ footer{text-align:center;padding:30px;color:var(--muted);font-size:13px}
   </div>
 
   <div class="section-title">
-    <h2 data-tr="PhysioVerse'e Hoş Geldin" data-en="Welcome to PhysioVerse">PhysioVerse'e Hoş Geldin</h2>
+    <h2 data-tr="Fizyyobanka'e Hoş Geldin" data-en="Welcome to Fizyyobanka">Fizyyobanka'e Hoş Geldin</h2>
     <p data-tr="Öğren, keşfet, bilgini geliştir." data-en="Learn, explore and develop your knowledge.">Öğren, keşfet, bilgini geliştir.</p>
   </div>
   <div class="cards">
@@ -319,10 +319,10 @@ footer{text-align:center;padding:30px;color:var(--muted);font-size:13px}
   <div class="section-title"><h2 data-tr="Profilim" data-en="My Profile">Profilim</h2><p data-tr="Kişisel eğitim alanı ve öğrenme ilerlemesi burada yer alacak." data-en="Your personal learning space and progress will appear here.">Your personal learning space and progress will appear here.</p></div>
 </section>
 
-<div class="notice" data-tr="PhysioVerse bir fizyoterapi ve rehabilitasyon eğitim platformudur. Eğitim içerikleri klinik değerlendirme ve profesyonel kararın yerine geçmez." data-en="PhysioVerse is a physiotherapy and rehabilitation education platform. Educational content does not replace clinical assessment or professional judgment.">PhysioVerse bir fizyoterapi ve rehabilitasyon eğitim platformudur. Eğitim içerikleri klinik değerlendirme ve profesyonel kararın yerine geçmez.</div>
+<div class="notice" data-tr="Fizyyobanka bir fizyoterapi ve rehabilitasyon eğitim platformudur. Eğitim içerikleri klinik değerlendirme ve profesyonel kararın yerine geçmez." data-en="Fizyyobanka is a physiotherapy and rehabilitation education platform. Educational content does not replace clinical assessment or professional judgment.">Fizyyobanka bir fizyoterapi ve rehabilitasyon eğitim platformudur. Eğitim içerikleri klinik değerlendirme ve profesyonel kararın yerine geçmez.</div>
 </main>
 
-<footer>© 2026 PhysioVerse · Learn. Explore. Rehabilitate.</footer>
+<footer>© 2026 Fizyyobanka · Learn. Explore. Rehabilitate.</footer>
 
 <script>
 let language = "tr";
@@ -362,14 +362,14 @@ function showPage(page, save = true) {
   });
 
   if (save) {
-    localStorage.setItem("physioverseLastPage", page);
+    localStorage.setItem("FizyyobankaLastPage", page);
   }
 
   window.scrollTo({top:0, behavior:"smooth"});
 }
 
 // Sayfa açıldığında son ziyaret edilen bölüme dön
-const savedPage = localStorage.getItem("physioverseLastPage");
+const savedPage = localStorage.getItem("FizyyobankaLastPage");
 const validPage = savedPage &&
   document.querySelector(`main section#${CSS.escape(savedPage)}`);
 
