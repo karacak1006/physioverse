@@ -1835,7 +1835,7 @@ function renderCourseContent(){
         </div>
         <div class="topic-card">
   <div style="font-size:25px">💀</div>
-  <h3>${language === "tr" ? "cranialbölge" : "Cranial Region"}</h3>
+  <h3>${language === "tr" ? "Kranial Bölge" : "Cranial Region"}</h3>
   <p>${language === "tr" ? "Neurocranium, viscerocranium, yüz kemikleri, mimik kasları, çiğneme kasları ve fasyalar." : "Neurocranium, viscerocranium, facial bones, facial expression muscles, mastication muscles and fasciae."}</p>
   <div class="topic-count">${cranialBolgeQuestions.length} ${language === "tr" ? "soru" : "questions"}</div>
   <button class="primary-button" onclick="openTopic('cranialBolge')">${language === "tr" ? "Konuyu Aç" : "Open Topic"}</button>
@@ -1912,7 +1912,7 @@ function openTopic(topicKey){
   questions: thoraxAbdomenQuestions
 },
     cranialBolge: {
-  title: language === "tr" ? "cranialbölge" : "Cranial Region",
+  title: language === "tr" ? "Kranial Bölge" : "Cranial Region",
   description: language === "tr"
     ? "Neurocranium, viscerocranium, yüz kemikleri, mimik kasları, çiğneme kasları ve fasyalar."
     : "Neurocranium, viscerocranium, facial bones, facial expression muscles, mastication muscles and fasciae.",
