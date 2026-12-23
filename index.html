@@ -4,328 +4,550 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Fizyyobanka | Fizyoterapi Eğitim Platformu</title>
+<meta name="theme-color" content="#123e59">
+<title>Fizyyobanka | Fizyoterapi Soru Bankası</title>
+
 <style>
 :root {
-  --bg:#f5f7fb; --surface:#fff; --text:#17243a;
-  --muted:#68768b; --primary:#176b87; --accent:#d9f1ed;
-  --border:#e4eaf0; --success:#18794e; --danger:#c0392b;
+  --bg:#f4f7fb;
+  --surface:#ffffff;
+  --text:#17243a;
+  --muted:#68768b;
+  --primary:#176b87;
+  --primary-dark:#123e59;
+  --accent:#d9f1ed;
+  --border:#e4eaf0;
+  --success:#18794e;
+  --gold:#c28b27;
 }
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--text)}
-header{background:var(--surface);border-bottom:1px solid var(--border);padding:18px 6%;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
-.logo{font-size:25px;font-weight:800;color:var(--primary)}
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+header{
+  background:var(--surface);
+  border-bottom:1px solid var(--border);
+  padding:17px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+  flex-wrap:wrap;
+}
+.logo{
+  font-size:25px;
+  font-weight:800;
+  color:var(--primary-dark);
+  letter-spacing:-1px;
+}
 .logo span{color:#38a995}
-.actions{display:flex;gap:10px;align-items:center}
-button{cursor:pointer;border:0;border-radius:9px;padding:11px 15px;font-weight:600}
-button:disabled{cursor:not-allowed;opacity:.55}
+.actions{display:flex;gap:9px}
+button{
+  cursor:pointer;
+  border:0;
+  border-radius:9px;
+  padding:11px 15px;
+  font-weight:600;
+  font-size:14px;
+}
+button:disabled{opacity:.5;cursor:not-allowed}
 .lang{background:var(--accent);color:var(--primary)}
-.login{background:var(--primary);color:white}
-nav{display:flex;gap:8px;padding:12px 6%;background:white;border-bottom:1px solid var(--border);overflow-x:auto}
-nav button{background:transparent;color:var(--muted);white-space:nowrap}
-nav button.active,nav button:hover{background:var(--accent);color:var(--primary)}
-main{max-width:1150px;margin:auto;padding:35px 22px}
-.hero{background:linear-gradient(120deg,#123e59,#176b87);color:white;border-radius:20px;padding:45px 35px;margin-bottom:30px}
-.hero h1{font-size:clamp(30px,5vw,48px);margin:0 0 15px}
-.hero p{font-size:17px;line-height:1.7;max-width:650px;color:#e3f1f5}
-.eyebrow{color:#9ce4d5;font-weight:bold;letter-spacing:2px;font-size:12px}
-.section-title{margin:20px 0 18px}
-.section-title h2{margin-bottom:7px}
-.section-title p{color:var(--muted);margin:0;line-height:1.6}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px}
-.card{background:var(--surface);border:1px solid var(--border);border-radius:15px;padding:22px;min-height:150px}
-.card .symbol{font-size:28px}
+.login,.primary-button{
+  background:var(--primary);
+  color:white;
+}
+nav{
+  display:flex;
+  gap:8px;
+  padding:12px 6%;
+  background:white;
+  border-bottom:1px solid var(--border);
+  overflow-x:auto;
+}
+nav button{
+  background:transparent;
+  color:var(--muted);
+  white-space:nowrap;
+}
+nav button.active,nav button:hover{
+  background:var(--accent);
+  color:var(--primary);
+}
+main{
+  max-width:1150px;
+  margin:auto;
+  padding:35px 22px;
+}
+.hero{
+  background:linear-gradient(120deg,#123e59,#176b87);
+  color:white;
+  border-radius:20px;
+  padding:45px 35px;
+  margin-bottom:30px;
+}
+.hero h1{
+  font-size:clamp(30px,5vw,47px);
+  margin:12px 0;
+}
+.hero p{
+  font-size:17px;
+  line-height:1.7;
+  max-width:650px;
+  color:#e3f1f5;
+}
+.eyebrow{
+  color:#9ce4d5;
+  font-weight:bold;
+  letter-spacing:2px;
+  font-size:12px;
+}
+.section-title{margin:20px 0}
+.section-title p{
+  color:var(--muted);
+  line-height:1.6;
+}
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:17px;
+}
+.card{
+  background:white;
+  border:1px solid var(--border);
+  border-radius:15px;
+  padding:22px;
+}
+.card .symbol{font-size:29px}
 .card h3{margin:13px 0 8px}
-.card p{color:var(--muted);line-height:1.5;font-size:14px}
-.card button{background:var(--accent);color:var(--primary);margin-top:8px}
-.notice{background:white;border:1px solid var(--border);padding:20px;border-radius:13px;margin-top:25px;color:var(--muted);line-height:1.6}
-footer{text-align:center;padding:30px;color:var(--muted);font-size:13px}
-.back-button{background:#eaf0f5;color:var(--primary);margin-bottom:18px}
-.lesson{background:white;border:1px solid var(--border);border-radius:15px;padding:25px;margin-top:18px}
-.lesson h2{color:var(--primary);margin-top:28px}
-.lesson h2:first-child{margin-top:0}
-.lesson h3{margin-top:22px}
-.lesson p,.lesson li{line-height:1.75;color:#40516a}
-.lesson ul,.lesson ol{padding-left:23px}
-.lesson-table{width:100%;border-collapse:collapse;margin:15px 0 22px;background:white}
-.lesson-table th,.lesson-table td{border:1px solid var(--border);padding:12px;text-align:left;vertical-align:top;line-height:1.5}
-.lesson-table th{background:#eaf5f4;color:#174e61}
-.module-number{display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--primary);align-items:center;justify-content:center;font-weight:bold;margin-right:8px}
-.module-card{min-height:175px}
-.module-card p{min-height:40px}
-.module-status{font-size:12px;color:var(--muted);margin-top:10px}
-.objectives{background:#eef7f6;border-left:4px solid #38a995;padding:17px 20px;border-radius:8px;margin:18px 0}
-.quiz-question{padding:18px 0;border-bottom:1px solid var(--border)}
-.quiz-question p{font-weight:bold;color:var(--text)}
-.quiz-question label{display:block;padding:8px 10px;margin:5px 0;border-radius:7px;cursor:pointer;color:#40516a}
-.quiz-question label:hover{background:#f1f7f8}
-.quiz-feedback{margin-top:18px;padding:15px;border-radius:9px;background:#eef7f6;line-height:1.6}
-.quiz-feedback.incorrect{background:#fff1ef}
-.quiz-feedback.correct{background:#edf8f1}
-.primary-button{background:var(--primary);color:white;margin-top:15px}
-.secondary-button{background:var(--accent);color:var(--primary)}
-.progress-note{font-size:13px;color:var(--muted)}
+.card p{
+  color:var(--muted);
+  line-height:1.55;
+  font-size:14px;
+}
+.card button{
+  background:var(--accent);
+  color:var(--primary);
+  margin-top:8px;
+}
+.stats{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:13px;
+  margin:25px 0;
+}
+.stat{
+  background:white;
+  border:1px solid var(--border);
+  border-radius:13px;
+  padding:18px;
+}
+.stat strong{
+  display:block;
+  font-size:25px;
+  color:var(--primary);
+  margin-bottom:5px;
+}
+.stat span{font-size:13px;color:var(--muted)}
+.panel{
+  background:white;
+  border:1px solid var(--border);
+  border-radius:15px;
+  padding:24px;
+  margin-top:20px;
+}
+.difficulty{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+  gap:14px;
+  margin-top:20px;
+}
+.level{
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:18px;
+}
+.level h3{margin-top:0}
+.level p{color:var(--muted);font-size:14px}
+.free-tag{color:var(--success);font-weight:bold}
+.paid-tag{color:var(--gold);font-weight:bold}
+.level button{width:100%;margin-top:8px}
+.secondary-button{
+  background:var(--accent);
+  color:var(--primary);
+}
+.locked-button{
+  background:#f0f1f4;
+  color:#68768b;
+}
+.notice{
+  background:white;
+  border:1px solid var(--border);
+  padding:20px;
+  border-radius:13px;
+  margin-top:25px;
+  color:var(--muted);
+  line-height:1.6;
+}
+.empty{
+  text-align:center;
+  padding:35px 20px;
+  background:#f7fafc;
+  border:1px dashed #cbd6df;
+  border-radius:12px;
+  color:var(--muted);
+  line-height:1.7;
+}
+.back-button{
+  background:#eaf0f5;
+  color:var(--primary);
+  margin-bottom:15px;
+}
+footer{
+  text-align:center;
+  padding:30px;
+  color:var(--muted);
+  font-size:13px;
+}
 [hidden]{display:none!important}
 @media(max-width:600px){
- header{padding:15px 5%}
- .hero{padding:30px 22px}
- main{padding:25px 16px}
- .lesson{padding:18px}
- .lesson-table{font-size:13px}
- .lesson-table th,.lesson-table td{padding:8px}
+  header{padding:15px 5%}
+  main{padding:25px 16px}
+  .hero{padding:30px 22px}
+  .panel{padding:18px}
 }
 </style>
 </head>
+
 <body>
 
 <header>
-  <div class="logo">PHYSIO<span>VERSE</span></div>
+  <div class="logo">FİZYYO<span>BANKA</span></div>
   <div class="actions">
     <button class="lang" id="languageButton">EN</button>
-    <button class="login" id="loginButton">Giriş Yap</button>
+    <button class="login" id="loginButton"
+      data-tr="Giriş Yap" data-en="Log In">Giriş Yap</button>
   </div>
 </header>
 
 <nav id="navigation">
-  <button class="active" data-page="home">Ana Sayfa</button>
-  <button data-page="education">Eğitim</button>
-  <button data-page="discover">Keşfet</button>
-  <button data-page="exams">Sınav</button>
-  <button data-page="profile">Profil</button>
+  <button class="active" data-page="home"
+    data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</button>
+  <button data-page="courses"
+    data-tr="Dersler" data-en="Subjects">Dersler</button>
+  <button data-page="exams"
+    data-tr="Soru Bankası" data-en="Question Bank">Soru Bankası</button>
+  <button data-page="profile"
+    data-tr="Profilim" data-en="My Profile">Profilim</button>
 </nav>
 
 <main>
 
 <!-- ANA SAYFA -->
 <section id="home">
+
   <div class="hero">
-    <div class="eyebrow">PHYSIOTHERAPY • REHABILITATION • SCIENCE</div>
-    <h1 data-tr="Fizyoterapide bilginin yeni evreni." data-en="A new universe of knowledge in physiotherapy.">Fizyoterapide bilginin yeni evreni.</h1>
-    <p data-tr="Anatomiden klinik uygulamalara, bütün rehabilitasyon alanlarını kapsayan kapsamlı bir eğitim platformu." data-en="A comprehensive educational platform covering all rehabilitation fields, from anatomy to clinical practice.">Anatomiden klinik uygulamalara, bütün rehabilitasyon alanlarını kapsayan kapsamlı bir eğitim platformu.</p>
-    <button class="login" data-go="education" data-tr="Eğitime Başla" data-en="Start Learning">Eğitime Başla</button>
+    <div class="eyebrow">PHYSIOTHERAPY • REHABILITATION • QUESTION BANK</div>
+
+    <h1 data-tr="Bilgini test et, sınavlarına hazırlan."
+        data-en="Test your knowledge and prepare for your exams.">
+      Bilgini test et, sınavlarına hazırlan.
+    </h1>
+
+    <p data-tr="Fizyoterapi ve rehabilitasyon öğrencileri için konu bazlı sorular, farklı zorluk seviyeleri ve kapsamlı sınav hazırlık sistemi."
+       data-en="Topic-based questions, different difficulty levels and a comprehensive exam preparation system for physiotherapy students.">
+      Fizyoterapi ve rehabilitasyon öğrencileri için konu bazlı sorular, farklı zorluk seviyeleri ve kapsamlı sınav hazırlık sistemi.
+    </p>
+
+    <button class="login" data-go="courses"
+      data-tr="Dersleri İncele" data-en="Explore Subjects">
+      Dersleri İncele
+    </button>
   </div>
 
   <div class="section-title">
-    <h2 data-tr="Fizyyobanka'e Hoş Geldin" data-en="Welcome to Fizyyobanka">Fizyyobanka'e Hoş Geldin</h2>
-    <p data-tr="Öğren, keşfet, bilgini geliştir." data-en="Learn, explore and develop your knowledge.">Öğren, keşfet, bilgini geliştir.</p>
+    <h2 data-tr="Fizyyobanka'ya Hoş Geldin"
+        data-en="Welcome to Fizyyobanka">
+      Fizyyobanka'ya Hoş Geldin
+    </h2>
+    <p data-tr="Öğrenmenin, tekrar etmenin ve kendini sınamanın yeni yolu."
+       data-en="A new way to learn, revise and test yourself.">
+      Öğrenmenin, tekrar etmenin ve kendini sınamanın yeni yolu.
+    </p>
   </div>
+
+  <div class="stats">
+    <div class="stat">
+      <strong>600</strong>
+      <span data-tr="Ders başına hedef soru" data-en="Target questions per subject">Ders başına hedef soru</span>
+    </div>
+    <div class="stat">
+      <strong>150</strong>
+      <span data-tr="Ücretsiz soru / ders" data-en="Free questions / subject">Ücretsiz soru / ders</span>
+    </div>
+    <div class="stat">
+      <strong>450</strong>
+      <span data-tr="Ücretli soru / ders" data-en="Premium questions / subject">Ücretli soru / ders</span>
+    </div>
+  </div>
+
   <div class="cards">
-    <div class="card"><div class="symbol">📚</div><h3 data-tr="Akademik Eğitim" data-en="Academic Education">Akademik Eğitim</h3><p data-tr="Üniversite sınıflarına göre düzenlenmiş dersler." data-en="Courses organized by university year.">Üniversite sınıflarına göre düzenlenmiş dersler.</p></div>
-    <div class="card"><div class="symbol">🧠</div><h3 data-tr="Uzmanlık Alanları" data-en="Specialist Fields">Uzmanlık Alanları</h3><p data-tr="Farklı rehabilitasyon disiplinlerini keşfet." data-en="Explore different rehabilitation disciplines.">Farklı rehabilitasyon disiplinlerini keşfet.</p></div>
-    <div class="card"><div class="symbol">✍️</div><h3 data-tr="Bilgini Sına" data-en="Test Your Knowledge">Bilgini Sına</h3><p data-tr="Testler ve açıklamalı sorularla kendini değerlendir." data-en="Evaluate yourself with quizzes and explanations.">Testler ve açıklamalı sorularla kendini değerlendir.</p></div>
+    <div class="card">
+      <div class="symbol">📚</div>
+      <h3 data-tr="Ders Bazlı Çalışma" data-en="Subject-Based Study">Ders Bazlı Çalışma</h3>
+      <p data-tr="İstediğin dersi ve konuyu seçerek sorulara ulaş."
+         data-en="Choose a subject and topic to access questions.">
+        İstediğin dersi ve konuyu seçerek sorulara ulaş.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🎯</div>
+      <h3 data-tr="Zorluk Seviyeleri" data-en="Difficulty Levels">Zorluk Seviyeleri</h3>
+      <p data-tr="Kolay, orta ve zor seviyelerde kendini geliştir."
+         data-en="Improve yourself with easy, medium and hard questions.">
+        Kolay, orta ve zor seviyelerde kendini geliştir.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">📊</div>
+      <h3 data-tr="Gelişimini Takip Et" data-en="Track Your Progress">Gelişimini Takip Et</h3>
+      <p data-tr="İlerleyen aşamalarda doğru ve yanlış cevaplarını takip et."
+         data-en="Track your correct and incorrect answers in future versions.">
+        İlerleyen aşamalarda doğru ve yanlış cevaplarını takip et.
+      </p>
+    </div>
   </div>
 </section>
 
-<!-- EĞİTİM KÜTÜPHANESİ -->
-<section id="education" hidden>
+<!-- DERSLER -->
+<section id="courses" hidden>
   <div class="section-title">
-    <h2 data-tr="Eğitim Kütüphanesi" data-en="Education Library">Eğitim Kütüphanesi</h2>
-    <p data-tr="Akademik dersler ve uzmanlık eğitimleri." data-en="Academic courses and specialist education.">Akademik dersler ve uzmanlık eğitimleri.</p>
+    <h2 data-tr="Ders Kategorileri" data-en="Subject Categories">Ders Kategorileri</h2>
+    <p data-tr="Çalışmak istediğin dersi seç."
+       data-en="Choose the subject you want to study.">
+      Çalışmak istediğin dersi seç.
+    </p>
   </div>
-  <div class="cards">
+
+  <div class="cards" id="courseList">
     <div class="card">
       <div class="symbol">🦴</div>
       <h3 data-tr="Anatomi" data-en="Anatomy">Anatomi</h3>
-      <p data-tr="Genel, sistematik, bölgesel ve kesitsel anatomi." data-en="General, systemic, regional and cross-sectional anatomy.">Genel, sistematik, bölgesel ve kesitsel anatomi.</p>
-      <button data-go="anatomy" data-tr="Anatomiye Git" data-en="Explore Anatomy">Anatomiye Git</button>
-    </div>
-    <div class="card"><div class="symbol">💪</div><h3 data-tr="Fizyoloji" data-en="Physiology">Fizyoloji</h3><p data-tr="İnsan vücudunun işleyişi." data-en="How the human body functions.">İnsan vücudunun işleyişi.</p></div>
-    <div class="card"><div class="symbol">🩺</div><h3 data-tr="Klinik Değerlendirme" data-en="Clinical Assessment">Klinik Değerlendirme</h3><p data-tr="Muayene, testler ve klinik karar verme." data-en="Examination, tests and clinical reasoning.">Muayene, testler ve klinik karar verme.</p></div>
-    <div class="card"><div class="symbol">🏃</div><h3 data-tr="Rehabilitasyon" data-en="Rehabilitation">Rehabilitasyon</h3><p data-tr="Ortopedik, nörolojik, pediatrik ve diğer rehabilitasyon alanları." data-en="Orthopedic, neurological, pediatric and other rehabilitation fields.">Ortopedik, nörolojik, pediatrik ve diğer rehabilitasyon alanları.</p></div>
-  </div>
-</section>
-
-<!-- ANATOMİ MODÜLLERİ -->
-
-
-<!-- İLK ANATOMİ DERSİ -->
-<section id="anatomyLesson" hidden>
-  <button class="back-button" data-go="anatomy" data-tr="← Anatomi Modüllerine Dön" data-en="← Back to Anatomy Modules">← Anatomi Modüllerine Dön</button>
-
-  <div class="section-title">
-    <h2 data-tr="1.1 Anatomiye Giriş ve Anatomik Terminoloji" data-en="1.1 Introduction to Anatomy and Anatomical Terminology">1.1 Anatomiye Giriş ve Anatomik Terminoloji</h2>
-    <p data-tr="Modül 1: Genel Anatomi · Ders 1" data-en="Module 1: General Anatomy · Lesson 1">Modül 1: Genel Anatomi · Ders 1</p>
-  </div>
-
-  <div class="lesson">
-    <div class="objectives">
-      <h3 data-tr="Bu dersin öğrenme hedefleri" data-en="Learning objectives">Bu dersin öğrenme hedefleri</h3>
-      <ul>
-        <li data-tr="Anatomi kavramını ve temel inceleme alanlarını açıklayabilmek." data-en="Explain the concept of anatomy and its main fields of study.">Anatomi kavramını ve temel inceleme alanlarını açıklayabilmek.</li>
-        <li data-tr="Standart anatomik pozisyonu doğru tanımlayabilmek." data-en="Correctly describe the standard anatomical position.">Standart anatomik pozisyonu doğru tanımlayabilmek.</li>
-        <li data-tr="Yön ve konum bildiren anatomik terimleri kullanabilmek." data-en="Use anatomical directional and positional terms.">Yön ve konum bildiren anatomik terimleri kullanabilmek.</li>
-        <li data-tr="Anatomik terminolojiyi fizyoterapi uygulamalarıyla ilişkilendirebilmek." data-en="Relate anatomical terminology to physiotherapy practice.">Anatomik terminolojiyi fizyoterapi uygulamalarıyla ilişkilendirebilmek.</li>
-      </ul>
+      <p data-tr="Anatominin farklı konu ve alt başlıkları."
+         data-en="Different topics and subtopics of anatomy.">
+        Anatominin farklı konu ve alt başlıkları.
+      </p>
+      <button onclick="openCourse('Anatomi')"
+        data-tr="Dersi Aç" data-en="Open Subject">Dersi Aç</button>
     </div>
 
-    <h2 data-tr="1. Anatomi nedir?" data-en="1. What is anatomy?">1. Anatomi nedir?</h2>
-    <p data-tr="Anatomi, insan vücudunu oluşturan yapıların şeklini, konumunu, birbirleriyle olan ilişkilerini ve organizasyonunu inceleyen bilim dalıdır. Bu yapılar hücrelerden dokulara, organlardan organ sistemlerine kadar farklı organizasyon düzeylerinde ele alınır." data-en="Anatomy is the scientific study of the structures of the human body, including their form, location, relationships and organization. These structures are examined at different levels, from cells and tissues to organs and organ systems.">Anatomi, insan vücudunu oluşturan yapıların şeklini, konumunu, birbirleriyle olan ilişkilerini ve organizasyonunu inceleyen bilim dalıdır. Bu yapılar hücrelerden dokulara, organlardan organ sistemlerine kadar farklı organizasyon düzeylerinde ele alınır.</p>
-
-    <p data-tr="Anatomik bilgi yalnızca yapıların isimlerini ezberlemekten ibaret değildir. Bir yapının nerede bulunduğunu, komşu yapılarla ilişkisini ve fonksiyonel hareket sırasında nasıl bir rol üstlendiğini anlamak gerekir." data-en="Anatomical knowledge is not limited to memorizing structure names. It is important to understand where a structure is located, how it relates to neighboring structures and what role it plays during functional movement.">Anatomik bilgi yalnızca yapıların isimlerini ezberlemekten ibaret değildir. Bir yapının nerede bulunduğunu, komşu yapılarla ilişkisini ve fonksiyonel hareket sırasında nasıl bir rol üstlendiğini anlamak gerekir.</p>
-    
-    <h2 data-tr="2. Standart anatomik pozisyon" data-en="2. Standard anatomical position">2. Standart anatomik pozisyon</h2>
-    <p data-tr="Standart anatomik pozisyon, vücuttaki yapıların yönünü ve konumunu herkes için aynı referans üzerinden tanımlamayı sağlayan temel duruştur. Anatomik yön terimleri bu pozisyon esas alınarak kullanılır." data-en="The standard anatomical position is the reference posture used to describe the direction and location of body structures consistently. Anatomical directional terms are based on this position.">Standart anatomik pozisyon, vücuttaki yapıların yönünü ve konumunu herkes için aynı referans üzerinden tanımlamayı sağlayan temel duruştur. Anatomik yön terimleri bu pozisyon esas alınarak kullanılır.</p>
-
-    <ul>
-      <li data-tr="Kişi dik ve ayakta durur." data-en="The person stands upright.">Kişi dik ve ayakta durur.</li>
-      <li data-tr="Baş ve gözler karşıya yönelmiştir." data-en="The head and eyes face forward.">Baş ve gözler karşıya yönelmiştir.</li>
-      <li data-tr="Üst ekstremiteler gövdenin yanında bulunur." data-en="The upper limbs are positioned at the sides of the trunk.">Üst ekstremiteler gövdenin yanında bulunur.</li>
-      <li data-tr="Avuç içleri öne bakar ve başparmaklar dış yana yönelir." data-en="The palms face forward and the thumbs point laterally.">Avuç içleri öne bakar ve başparmaklar dış yana yönelir.</li>
-      <li data-tr="Alt ekstremiteler düz, ayaklar öne yönelmiştir." data-en="The lower limbs are straight and the feet point forward.">Alt ekstremiteler düz, ayaklar öne yönelmiştir.</li>
-    </ul>
-
-    <p data-tr="Önemli: Anatomik sağ ve sol ifadeleri, incelenen kişinin kendi sağ ve sol tarafını belirtir; gözlemcinin sağ ve sol tarafını değil." data-en="Important: Anatomical right and left refer to the examined person's own sides, not the observer's right and left.">Önemli: Anatomik sağ ve sol ifadeleri, incelenen kişinin kendi sağ ve sol tarafını belirtir; gözlemcinin sağ ve sol tarafını değil.</p>
-
-    <h2 data-tr="3. Anatomik yön ve konum terimleri" data-en="3. Anatomical directional and positional terms">3. Anatomik yön ve konum terimleri</h2>
-    <p data-tr="Anatomik terimler, yapıların birbirlerine göre konumlarını tarif eder. Bu ifadeler değerlendirme notlarında, klinik iletişimde ve anatomik tanımlamalarda ortak bir dil sağlar." data-en="Anatomical terms describe the positions of structures relative to one another. They provide a shared language for clinical notes, communication and anatomical descriptions.">Anatomik terimler, yapıların birbirlerine göre konumlarını tarif eder. Bu ifadeler değerlendirme notlarında, klinik iletişimde ve anatomik tanımlamalarda ortak bir dil sağlar.</p>
-
-    <table class="lesson-table">
-      <thead><tr><th data-tr="Terim" data-en="Term">Terim</th><th data-tr="Anlamı" data-en="Meaning">Anlamı</th><th data-tr="Örnek" data-en="Example">Örnek</th></tr></thead>
-      <tbody>
-        <tr><td>Superior</td><td data-tr="Üstte, yukarıda" data-en="Above, toward the head">Üstte, yukarıda</td><td data-tr="Baş, göğüs bölgesine göre superiordadır." data-en="The head is superior to the thorax.">Baş, göğüs bölgesine göre superiordadır.</td></tr>
-        <tr><td>Inferior</td><td data-tr="Altta, aşağıda" data-en="Below, toward the feet">Altta, aşağıda</td><td data-tr="Mide, kalbe göre inferiordadır." data-en="The stomach is inferior to the heart.">Mide, kalbe göre inferiordadır.</td></tr>
-        <tr><td>Anterior</td><td data-tr="Önde, ön tarafta" data-en="In front, toward the front">Önde, ön tarafta</td><td data-tr="Sternum, kalbe göre anteriordadır." data-en="The sternum is anterior to the heart.">Sternum, kalbe göre anteriordadır.</td></tr>
-        <tr><td>Posterior</td><td data-tr="Arkada, arka tarafta" data-en="Behind, toward the back">Arkada, arka tarafta</td><td data-tr="Omurga, sternuma göre posteriordadır." data-en="The vertebral column is posterior to the sternum.">Omurga, sternuma göre posteriordadır.</td></tr>
-        <tr><td>Medial</td><td data-tr="Orta hatta yakın" data-en="Toward the midline">Orta hatta yakın</td><td data-tr="Burun, gözlere göre medial konumdadır." data-en="The nose is medial to the eyes.">Burun, gözlere göre medial konumdadır.</td></tr>
-        <tr><td>Lateral</td><td data-tr="Orta hattan uzak" data-en="Away from the midline">Orta hattan uzak</td><td data-tr="Kulaklar, gözlere göre lateraldedir." data-en="The ears are lateral to the eyes.">Kulaklar, gözlere göre lateraldedir.</td></tr>
-        <tr><td>Proximal</td><td data-tr="Gövdeye veya başlangıç noktasına yakın" data-en="Nearer to the trunk or point of origin">Gövdeye veya başlangıç noktasına yakın</td><td data-tr="Dirsek, el bileğine göre proksimaldir." data-en="The elbow is proximal to the wrist.">Dirsek, el bileğine göre proksimaldir.</td></tr>
-        <tr><td>Distal</td><td data-tr="Gövdeye veya başlangıç noktasına uzak" data-en="Farther from the trunk or point of origin">Gövdeye veya başlangıç noktasına uzak</td><td data-tr="Parmaklar, dirseğe göre distaldedir." data-en="The fingers are distal to the elbow.">Parmaklar, dirseğe göre distaldedir.</td></tr>
-        <tr><td>Superficial</td><td data-tr="Yüzeyel, vücut yüzeyine yakın" data-en="Near the body surface">Yüzeyel, vücut yüzeyine yakın</td><td data-tr="Deri, kaslara göre yüzeyseldir." data-en="The skin is superficial to the muscles.">Deri, kaslara göre yüzeyseldir.</td></tr>
-        <tr><td>Deep</td><td data-tr="Derinde, yüzeyden uzak" data-en="Farther from the surface">Derinde, yüzeyden uzak</td><td data-tr="Kemikler, deriye göre derindedir." data-en="Bones are deep to the skin.">Kemikler, deriye göre derindedir.</td></tr>
-        <tr><td>Ipsilateral</td><td data-tr="Aynı tarafta" data-en="On the same side">Aynı tarafta</td><td data-tr="Sağ kol ve sağ bacak ipsilateral taraftadır." data-en="The right arm and right leg are ipsilateral.">Sağ kol ve sağ bacak ipsilateral taraftadır.</td></tr>
-        <tr><td>Contralateral</td><td data-tr="Karşı tarafta" data-en="On the opposite side">Karşı tarafta</td><td data-tr="Sağ kol ve sol bacak kontralateral taraftadır." data-en="The right arm and left leg are contralateral.">Sağ kol ve sol bacak kontralateral taraftadır.</td></tr>
-      </tbody>
-    </table>
-
-    <h2 data-tr="4. Anatomik terminolojinin fizyoterapide kullanımı" data-en="4. Use of anatomical terminology in physiotherapy">4. Anatomik terminolojinin fizyoterapide kullanımı</h2>
-    <p data-tr="Fizyoterapist, değerlendirme ve tedavi sürecinde anatomik yön terimlerini doğru kullanmalıdır. Bu terimler kas-iskelet sistemi muayenesinde, eklem hareket açıklığı değerlendirmesinde, palpasyonda ve klinik kayıtların hazırlanmasında önem taşır." data-en="Physiotherapists should use anatomical directional terms accurately during assessment and treatment. These terms are important in musculoskeletal examination, range-of-motion assessment, palpation and clinical documentation.">Fizyoterapist, değerlendirme ve tedavi sürecinde anatomik yön terimlerini doğru kullanmalıdır. Bu terimler kas-iskelet sistemi muayenesinde, eklem hareket açıklığı değerlendirmesinde, palpasyonda ve klinik kayıtların hazırlanmasında önem taşır.</p>
-
-    <h3 data-tr="Klinik örnekler" data-en="Clinical examples">Klinik örnekler</h3>
-    <ul>
-      <li data-tr="Diz değerlendirmesinde patellanın femura göre anterior konumu tarif edilebilir." data-en="In knee assessment, the anterior position of the patella relative to the femur can be described.">Diz değerlendirmesinde patellanın femura göre anterior konumu tarif edilebilir.</li>
-      <li data-tr="Omuz değerlendirmesinde akromionun klavikulaya göre lateral konumu tanımlanabilir." data-en="In shoulder assessment, the lateral position of the acromion relative to the clavicle can be described.">Omuz değerlendirmesinde akromionun klavikulaya göre lateral konumu tanımlanabilir.</li>
-      <li data-tr="Nörolojik değerlendirmede sağ ve sol taraftaki bulguların ipsilateral veya kontralateral dağılımı kaydedilebilir." data-en="In neurological assessment, findings on the right and left sides can be documented as ipsilateral or contralateral.">Nörolojik değerlendirmede sağ ve sol taraftaki bulguların ipsilateral veya kontralateral dağılımı kaydedilebilir.</li>
-    </ul>
-
-    <div class="objectives">
-      <h3 data-tr="Ders özeti" data-en="Lesson summary">Ders özeti</h3>
-      <ul>
-        <li data-tr="Anatomi, vücut yapılarının şeklini, konumunu ve ilişkilerini inceler." data-en="Anatomy studies the form, location and relationships of body structures.">Anatomi, vücut yapılarının şeklini, konumunu ve ilişkilerini inceler.</li>
-        <li data-tr="Anatomik yön tarifleri standart anatomik pozisyon esas alınarak yapılır." data-en="Anatomical directions are described using the standard anatomical position as a reference.">Anatomik yön tarifleri standart anatomik pozisyon esas alınarak yapılır.</li>
-        <li data-tr="Medial orta hatta yakın, lateral orta hattan uzaktır." data-en="Medial means toward the midline; lateral means away from it.">Medial orta hatta yakın, lateral orta hattan uzaktır.</li>
-        <li data-tr="Proksimal gövdeye yakın, distal gövdeden uzaktır." data-en="Proximal means nearer to the trunk; distal means farther away.">Proksimal gövdeye yakın, distal gövdeden uzaktır.</li>
-      </ul>
-    </div>
-
-    <h2 data-tr="5. Öğrenme kontrolü" data-en="5. Knowledge check">5. Öğrenme kontrolü</h2>
-    <p data-tr="Aşağıdaki soruları yanıtla. Gönderdiğinde doğru cevapları ve açıklamalarını görebilirsin." data-en="Answer the questions below. Submit your answers to see the correct options and explanations.">Aşağıdaki soruları yanıtla. Gönderdiğinde doğru cevapları ve açıklamalarını görebilirsin.</p>
-
-    <form id="anatomyQuiz">
-   
-<div class="quiz-question">
-  <p data-tr="1. Standart anatomik pozisyonda önkol kemiklerinden radius, ulna'ya göre hangi konumda yer alır?" data-en="1. In the standard anatomical position, where is the radius located in relation to the ulna?">1. Standart anatomik pozisyonda önkol kemiklerinden radius, ulna'ya göre hangi konumda yer alır?</p>
-
-  <label><input type="radio" name="q1" value="a"> <span data-tr="A) Medial" data-en="A) Medial">A) Medial</span></label>
-  <label><input type="radio" name="q1" value="b"> <span data-tr="B) Lateral" data-en="B) Lateral">B) Lateral</span></label>
-  <label><input type="radio" name="q1" value="c"> <span data-tr="C) Posterior" data-en="C) Posterior">C) Posterior</span></label>
-  <label><input type="radio" name="q1" value="d"> <span data-tr="D) Proximal" data-en="D) Proximal">D) Proximal</span></label>
-  <label><input type="radio" name="q1" value="e"> <span data-tr="E) Superficial" data-en="E) Superficial">E) Superficial</span></label>
-
-  <div class="answer-explanation" hidden data-tr="Doğru cevap: B) Lateral. Standart anatomik pozisyonda avuç içleri öne bakar. Bu pozisyonda radius, önkolun lateral (başparmak tarafındaki) kemiğidir; ulna ise medial tarafta bulunur. Bu ilişki anatomik pozisyona göre tanımlanır." data-en="Correct answer: B) Lateral. In the standard anatomical position, the palms face forward. In this position, the radius is the lateral bone of the forearm (on the thumb side), while the ulna is medial. This relationship is defined relative to the anatomical position."></div>
-</div>
-
-
-      <div class="quiz-question">
-        <p data-tr="2. Dirsek, el bileğine göre hangi konumdadır?" data-en="2. Where is the elbow located relative to the wrist?">2. Dirsek, el bileğine göre hangi konumdadır?</p>
-        <label><input type="radio" name="q2" value="a"> <span data-tr="A) Distal" data-en="A) Distal">A) Distal</span></label>
-        <label><input type="radio" name="q2" value="b"> <span data-tr="B) Lateral" data-en="B) Lateral">B) Lateral</span></label>
-        <label><input type="radio" name="q2" value="c"> <span data-tr="C) Proksimal" data-en="C) Proximal">C) Proksimal</span></label>
-        <label><input type="radio" name="q2" value="d"> <span data-tr="D) Inferior" data-en="D) Inferior">D) Inferior</span></label>
-        <div class="answer-explanation" hidden data-tr="Doğru cevap: C. Dirsek, el bileğine göre gövdeye daha yakın olduğu için proksimaldir." data-en="Correct answer: C. The elbow is proximal to the wrist because it is closer to the trunk."></div>
-      </div>
-
-      <div class="quiz-question">
-        <p data-tr="3. Vücudun orta hattına yakın olan yapıyı tanımlayan terim hangisidir?" data-en="3. Which term describes a structure closer to the body's midline?">3. Vücudun orta hattına yakın olan yapıyı tanımlayan terim hangisidir?</p>
-        <label><input type="radio" name="q3" value="a"> <span data-tr="A) Lateral" data-en="A) Lateral">A) Lateral</span></label>
-        <label><input type="radio" name="q3" value="b"> <span data-tr="B) Medial" data-en="B) Medial">B) Medial</span></label>
-        <label><input type="radio" name="q3" value="c"> <span data-tr="C) Posterior" data-en="C) Posterior">C) Posterior</span></label>
-        <label><input type="radio" name="q3" value="d"> <span data-tr="D) Distal" data-en="D) Distal">D) Distal</span></label>
-        <div class="answer-explanation" hidden data-tr="Doğru cevap: B. Medial, vücudun orta hattına yakın olmayı ifade eder." data-en="Correct answer: B. Medial means closer to the body's midline."></div>
-      </div>
-
- <div class="quiz-question">
-  <p data-tr="4. Anatomik pozisyonda bir bireyin sağ el bileği, dirseğine göre hangi anatomik konumdadır?" data-en="4. In anatomical position, how is the right wrist positioned relative to the elbow?">4. Anatomik pozisyonda bir bireyin sağ el bileği, dirseğine göre hangi anatomik konumdadır?</p>
-
-  <label><input type="radio" name="q4" value="a"> <span data-tr="A) Proximal" data-en="A) Proximal">A) Proximal</span></label>
-  <label><input type="radio" name="q4" value="b"> <span data-tr="B) Distal" data-en="B) Distal">B) Distal</span></label>
-  <label><input type="radio" name="q4" value="c"> <span data-tr="C) Medial" data-en="C) Medial">C) Medial</span></label>
-  <label><input type="radio" name="q4" value="d"> <span data-tr="D) Superficial" data-en="D) Superficial">D) Superficial</span></label>
-  <label><input type="radio" name="q4" value="e"> <span data-tr="E) Contralateral" data-en="E) Contralateral">E) Contralateral</span></label>
-
-  <div class="answer-explanation" hidden data-tr="Doğru cevap: B) Distal. Distal, ekstremitede gövdeye veya ekstremitenin başlangıç noktasına daha uzak konumu ifade eder. El bileği dirseğe göre distaldedir. Proximal ise daha yakın konumu belirtir." data-en="Correct answer: B) Distal. Distal describes a position farther from the trunk or the point of origin of a limb. The wrist is distal to the elbow. Proximal describes a closer position."></div>
-</div>
-
-      <button type="submit" class="primary-button" data-tr="Cevapları Değerlendir" data-en="Submit Answers">Cevapları Değerlendir</button>
-      <button type="button" class="secondary-button" id="resetQuiz" data-tr="Yeniden Çöz" data-en="Try Again">Yeniden Çöz</button>
-      <div id="quizResult" class="quiz-feedback" hidden aria-live="polite"></div>
-    </form>
-
-    <h2 data-tr="Kaynak ve ileri okuma" data-en="References and further reading">Kaynak ve ileri okuma</h2>
-    <ul>
-      <li>Drake RL, Vogl AW, Mitchell AWM. Gray's Anatomy for Students. Elsevier.</li>
-      <li>Moore KL, Dalley AF, Agur AMR. Clinically Oriented Anatomy. Wolters Kluwer.</li>
-      <li>Standring S, ed. Gray's Anatomy: The Anatomical Basis of Clinical Practice. Elsevier.</li>
-    </ul>
-    <p class="progress-note" data-tr="Not: Bu ders ilk eğitim sürümüdür. Görsel atlaslar, daha kapsamlı klinik örnekler ve farklı soru tipleri sonraki geliştirme aşamalarında eklenecektir." data-en="Note: This is the first educational version of the lesson. Visual atlases, more extensive clinical examples and additional question types will be added in later development stages.">Not: Bu ders ilk eğitim sürümüdür. Görsel atlaslar, daha kapsamlı klinik örnekler ve farklı soru tipleri sonraki geliştirme aşamalarında eklenecektir.</p>
-  </div>
-</section>
-
-<!-- DİĞER SEKME SAYFALARI -->
-<section id="anatomy" hidden>
-  <div class="section-title">
-    <h2 data-tr="Anatomi Eğitimi" data-en="Anatomy Education">Anatomi Eğitimi</h2>
-    <p data-tr="Fizyoterapi ve rehabilitasyon için kapsamlı anatomi müfredatı." data-en="A comprehensive anatomy curriculum for physiotherapy and rehabilitation.">Fizyoterapi ve rehabilitasyon için kapsamlı anatomi müfredatı.</p>
-  </div>
-
-  <button data-go="education" data-tr="← Eğitim Kütüphanesine Dön" data-en="← Back to Education Library">← Eğitim Kütüphanesine Dön</button>
-
-  <div class="cards" style="margin-top:20px">
     <div class="card">
-  <h3>01 · Genel Anatomi</h3>
-  <p>Anatomiye giriş, anatomik terminoloji, düzlemler, eksenler ve hareketler.</p>
-  <button data-go="anatomyLesson">Derse Başla</button>
-</div>
-    <div class="card"><h3>02 · Kas Anatomisi</h3><p>Kasların yapısı, fonksiyonları ve bölgesel dağılımları.</p></div>
-    <div class="card"><h3>03 · Sinir Sistemi Anatomisi</h3><p>Merkezi ve periferik sinir sistemi.</p></div>
-    <div class="card"><h3>04 · Dolaşım Sistemi Anatomisi</h3><p>Kalp, damarlar ve dolaşım sistemi.</p></div>
-    <div class="card"><h3>05 · Solunum Sistemi Anatomisi</h3><p>Solunum yolları, akciğerler ve solunum kasları.</p></div>
-    <div class="card"><h3>06 · Sindirim Sistemi Anatomisi</h3><p>Sindirim organları ve anatomik ilişkileri.</p></div>
-    <div class="card"><h3>07 · Ürogenital Sistem Anatomisi</h3><p>Üriner ve üreme sistemleri.</p></div>
-    <div class="card"><h3>08 · Endokrin ve Lenfatik Sistem</h3><p>Endokrin bezler ve lenfatik sistem.</p></div>
-    <div class="card"><h3>09 · Bölgesel Anatomi</h3><p>Vücut bölgeleri, kemikler, eklemler, kaslar ve anatomik ilişkiler.</p></div>
-    <div class="card"><h3>10 · Kesitsel ve Radyolojik Anatomi</h3><p>MR, BT ve radyolojik görüntüler üzerinden anatomi.</p></div>
+      <div class="symbol">🧬</div>
+      <h3 data-tr="Fizyoloji" data-en="Physiology">Fizyoloji</h3>
+      <p data-tr="İnsan vücudunun işleyişi ve fizyolojik süreçler."
+         data-en="Human body functions and physiological processes.">
+        İnsan vücudunun işleyişi ve fizyolojik süreçler.
+      </p>
+      <button onclick="openCourse('Fizyoloji')"
+        data-tr="Dersi Aç" data-en="Open Subject">Dersi Aç</button>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🩺</div>
+      <h3 data-tr="Klinik Değerlendirme" data-en="Clinical Assessment">Klinik Değerlendirme</h3>
+      <p data-tr="Muayene, değerlendirme ve klinik testler."
+         data-en="Examination, assessment and clinical tests.">
+        Muayene, değerlendirme ve klinik testler.
+      </p>
+      <button onclick="openCourse('Klinik Değerlendirme')"
+        data-tr="Dersi Aç" data-en="Open Subject">Dersi Aç</button>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🏃</div>
+      <h3 data-tr="Rehabilitasyon" data-en="Rehabilitation">Rehabilitasyon</h3>
+      <p data-tr="Farklı rehabilitasyon alanları ve uygulamaları."
+         data-en="Different rehabilitation fields and practices.">
+        Farklı rehabilitasyon alanları ve uygulamaları.
+      </p>
+      <button onclick="openCourse('Rehabilitasyon')"
+        data-tr="Dersi Aç" data-en="Open Subject">Dersi Aç</button>
+    </div>
+  </div>
+
+  <div class="notice"
+    data-tr="Bu kategoriler başlangıç taslağıdır. Kesin ders ve konu listesi senin göndereceğin müfredata göre düzenlenecek."
+    data-en="These categories are an initial draft. The final subject list will be organized according to the curriculum you provide.">
+    Bu kategoriler başlangıç taslağıdır. Kesin ders ve konu listesi senin göndereceğin müfredata göre düzenlenecek.
   </div>
 </section>
 
-<section id="discover" hidden>
-  <div class="section-title"><h2 data-tr="Keşfet" data-en="Discover">Keşfet</h2><p data-tr="Yeni eğitim içerikleri ve klinik kaynaklar burada yer alacak." data-en="New educational content and clinical resources will appear here.">Yeni eğitim içerikleri ve klinik kaynaklar burada yer alacak.</p></div>
+<!-- DERS DETAYI -->
+<section id="courseDetail" hidden>
+  <button class="back-button" data-go="courses"
+    data-tr="← Derslere Dön" data-en="← Back to Subjects">
+    ← Derslere Dön
+  </button>
+
+  <div class="section-title">
+    <h2 id="courseTitle">Ders</h2>
+    <p data-tr="Bu ders için soru bankası"
+       data-en="Question bank for this subject">
+      Bu ders için soru bankası
+    </p>
+  </div>
+
+  <div class="stats">
+    <div class="stat">
+      <strong>200</strong>
+      <span data-tr="Kolay soru" data-en="Easy questions">Kolay soru</span>
+    </div>
+    <div class="stat">
+      <strong>200</strong>
+      <span data-tr="Orta soru" data-en="Medium questions">Orta soru</span>
+    </div>
+    <div class="stat">
+      <strong>200</strong>
+      <span data-tr="Zor soru" data-en="Hard questions">Zor soru</span>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h3 data-tr="Zorluk seviyeni seç" data-en="Choose your difficulty">
+      Zorluk seviyeni seç
+    </h3>
+
+    <div class="difficulty">
+      <div class="level">
+        <h3 data-tr="Kolay" data-en="Easy">Kolay</h3>
+        <p>200 <span data-tr="soru" data-en="questions">soru</span></p>
+        <p class="free-tag">50 <span data-tr="Ücretsiz" data-en="Free">Ücretsiz</span></p>
+        <p class="paid-tag">150 <span data-tr="Ücretli" data-en="Premium">Ücretli</span></p>
+        <button class="secondary-button" onclick="showQuestionNotice('Kolay')"
+          data-tr="Ücretsiz Sorular" data-en="Free Questions">
+          Ücretsiz Sorular
+        </button>
+        <button class="locked-button" onclick="showPremiumNotice()"
+          data-tr="Ücretli Sorular" data-en="Premium Questions">
+          Ücretli Sorular
+        </button>
+      </div>
+
+      <div class="level">
+        <h3 data-tr="Orta" data-en="Medium">Orta</h3>
+        <p>200 <span data-tr="soru" data-en="questions">soru</span></p>
+        <p class="free-tag">50 <span data-tr="Ücretsiz" data-en="Free">Ücretsiz</span></p>
+        <p class="paid-tag">150 <span data-tr="Ücretli" data-en="Premium">Ücretli</span></p>
+        <button class="secondary-button" onclick="showQuestionNotice('Orta')"
+          data-tr="Ücretsiz Sorular" data-en="Free Questions">
+          Ücretsiz Sorular
+        </button>
+        <button class="locked-button" onclick="showPremiumNotice()"
+          data-tr="Ücretli Sorular" data-en="Premium Questions">
+          Ücretli Sorular
+        </button>
+      </div>
+
+      <div class="level">
+        <h3 data-tr="Zor" data-en="Hard">Zor</h3>
+        <p>200 <span data-tr="soru" data-en="questions">soru</span></p>
+        <p class="free-tag">50 <span data-tr="Ücretsiz" data-en="Free">Ücretsiz</span></p>
+        <p class="paid-tag">150 <span data-tr="Ücretli" data-en="Premium">Ücretli</span></p>
+        <button class="secondary-button" onclick="showQuestionNotice('Zor')"
+          data-tr="Ücretsiz Sorular" data-en="Free Questions">
+          Ücretsiz Sorular
+        </button>
+        <button class="locked-button" onclick="showPremiumNotice()"
+          data-tr="Ücretli Sorular" data-en="Premium Questions">
+          Ücretli Sorular
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="empty" id="questionNotice">
+    <strong data-tr="Sorular hazırlanıyor."
+            data-en="Questions are being prepared.">
+      Sorular hazırlanıyor.
+    </strong>
+    <p data-tr="Ders ve konu listeleri belirlendikten, sorular hazırlanıp kontrol edildikten sonra burada yayınlanacak."
+       data-en="Questions will appear here after the subjects are selected and the questions are prepared and reviewed.">
+      Ders ve konu listeleri belirlendikten, sorular hazırlanıp kontrol edildikten sonra burada yayınlanacak.
+    </p>
+  </div>
 </section>
 
+<!-- SORU BANKASI -->
 <section id="exams" hidden>
-  <div class="section-title"><h2 data-tr="Sınav Merkezi" data-en="Exam Center">Sınav Merkezi</h2><p data-tr="Konu testleri, deneme sınavları ve vaka soruları burada yer alacak." data-en="Topic quizzes, mock exams and case questions will appear here.">Konu testleri, deneme sınavları ve vaka soruları burada yer alacak.</p></div>
+  <div class="section-title">
+    <h2 data-tr="Soru Bankası" data-en="Question Bank">Soru Bankası</h2>
+    <p data-tr="Derslerini seçerek soru çözmeye hazırlan."
+       data-en="Choose your subjects and get ready to practice.">
+      Derslerini seçerek soru çözmeye hazırlan.
+    </p>
+  </div>
+
+  <div class="empty">
+    <div style="font-size:35px">📝</div>
+    <h3 data-tr="Soru bankası hazırlanıyor."
+        data-en="Question bank is being prepared.">
+      Soru bankası hazırlanıyor.
+    </h3>
+    <p data-tr="Onaylanan sorular ders ve konu başlıklarına göre burada listelenecek."
+       data-en="Approved questions will be listed here by subject and topic.">
+      Onaylanan sorular ders ve konu başlıklarına göre burada listelenecek.
+    </p>
+    <button class="primary-button" data-go="courses"
+      data-tr="Dersleri Gör" data-en="View Subjects">
+      Dersleri Gör
+    </button>
+  </div>
 </section>
 
+<!-- PROFİL -->
 <section id="profile" hidden>
-  <div class="section-title"><h2 data-tr="Profilim" data-en="My Profile">Profilim</h2><p data-tr="Kişisel eğitim alanı ve öğrenme ilerlemesi burada yer alacak." data-en="Your personal learning space and progress will appear here.">Your personal learning space and progress will appear here.</p></div>
+  <div class="section-title">
+    <h2 data-tr="Profilim" data-en="My Profile">Profilim</h2>
+    <p data-tr="Kişisel çalışma alanın ve ilerleme takibin."
+       data-en="Your personal study space and progress tracking.">
+      Kişisel çalışma alanın ve ilerleme takibin.
+    </p>
+  </div>
+
+  <div class="empty">
+    <div style="font-size:35px">👤</div>
+    <h3 data-tr="Henüz giriş yapılmadı."
+        data-en="You are not logged in yet.">
+      Henüz giriş yapılmadı.
+    </h3>
+    <p data-tr="Kullanıcı hesabı ve kişisel ilerleme sistemi sonraki geliştirme aşamasında eklenecek."
+       data-en="User accounts and personal progress tracking will be added in a later development stage.">
+      Kullanıcı hesabı ve kişisel ilerleme sistemi sonraki geliştirme aşamasında eklenecek.
+    </p>
+    <button class="primary-button" id="profileLogin"
+      data-tr="Giriş Yap" data-en="Log In">Giriş Yap</button>
+  </div>
 </section>
 
-<div class="notice" data-tr="Fizyyobanka bir fizyoterapi ve rehabilitasyon eğitim platformudur. Eğitim içerikleri klinik değerlendirme ve profesyonel kararın yerine geçmez." data-en="Fizyyobanka is a physiotherapy and rehabilitation education platform. Educational content does not replace clinical assessment or professional judgment.">Fizyyobanka bir fizyoterapi ve rehabilitasyon eğitim platformudur. Eğitim içerikleri klinik değerlendirme ve profesyonel kararın yerine geçmez.</div>
+<div class="notice"
+ data-tr="Fizyyobanka, fizyoterapi ve rehabilitasyon alanında eğitim ve sınav hazırlığı amacıyla geliştirilmektedir. Platformdaki sorular profesyonel klinik değerlendirmenin yerine geçmez."
+ data-en="Fizyyobanka is designed for education and exam preparation in physiotherapy and rehabilitation. Questions on the platform do not replace professional clinical assessment.">
+ Fizyyobanka, fizyoterapi ve rehabilitasyon alanında eğitim ve sınav hazırlığı amacıyla geliştirilmektedir. Platformdaki sorular profesyonel klinik değerlendirmenin yerine geçmez.
+</div>
+
 </main>
 
-<footer>© 2026 Fizyyobanka · Learn. Explore. Rehabilitate.</footer>
+<footer>
+© 2026 Fizyyobanka · Test Your Knowledge
+</footer>
 
 <script>
 let language = "tr";
+
 const languageButton = document.getElementById("languageButton");
 
 function setLanguage(next) {
@@ -335,15 +557,6 @@ function setLanguage(next) {
   document.querySelectorAll("[data-tr][data-en]").forEach(element => {
     element.textContent = element.dataset[language];
   });
-
-  document.querySelectorAll("#navigation button").forEach(button => {
-    button.textContent = language === "tr"
-      ? ({home:"Ana Sayfa",education:"Eğitim",discover:"Keşfet",exams:"Sınav",profile:"Profil"}[button.dataset.page])
-      : ({home:"Home",education:"Education",discover:"Discover",exams:"Exams",profile:"Profile"}[button.dataset.page]);
-  });
-
-  document.getElementById("loginButton").textContent =
-    language === "tr" ? "Giriş Yap" : "Log In";
 
   languageButton.textContent = language === "tr" ? "EN" : "TR";
 }
@@ -365,80 +578,56 @@ function showPage(page, save = true) {
     localStorage.setItem("FizyyobankaLastPage", page);
   }
 
-  window.scrollTo({top:0, behavior:"smooth"});
+  window.scrollTo({top:0,behavior:"smooth"});
 }
 
-// Sayfa açıldığında son ziyaret edilen bölüme dön
-const savedPage = localStorage.getItem("FizyyobankaLastPage");
-const validPage = savedPage &&
-  document.querySelector(`main section#${CSS.escape(savedPage)}`);
+function openCourse(course) {
+  document.getElementById("courseTitle").textContent = course;
+  document.getElementById("questionNotice").hidden = false;
+  showPage("courseDetail");
+}
 
-showPage(validPage ? savedPage : "home", false);
+function showQuestionNotice(level) {
+  const message = language === "tr"
+    ? level + " seviye soruları henüz eklenmedi. Sorular onaylandıktan sonra burada çözülebilecek."
+    : level + " level questions have not been added yet. They will be available here after approval.";
 
-document.querySelectorAll("#navigation button").forEach(button => {
-  button.addEventListener("click", () => showPage(button.dataset.page));
-});
+  alert(message);
+}
 
-document.querySelectorAll("[data-go]").forEach(button => {
-  button.addEventListener("click", () => showPage(button.dataset.go));
-});
+function showPremiumNotice() {
+  alert(language === "tr"
+    ? "Ücretli soru erişimi, üyelik ve ödeme sistemi tamamlandığında açılacak."
+    : "Premium question access will be enabled after the membership and payment system is completed.");
+}
 
-document.getElementById("loginButton").addEventListener("click", () => {
+function loginNotice() {
   alert(language === "tr"
     ? "Üyelik sistemi sonraki geliştirme aşamasında eklenecek."
     : "The membership system will be added in a later development stage.");
+}
+
+const savedPage = localStorage.getItem("FizyyobankaLastPage");
+const validPage = savedPage &&
+  document.querySelector("main section#" + savedPage);
+
+showPage(validPage ? savedPage.id : "home", false);
+
+document.querySelectorAll("#navigation button").forEach(button => {
+  button.addEventListener("click", () => {
+    showPage(button.dataset.page);
+  });
 });
 
-// Anatomi dersi mini sınavı
-const quizForm = document.getElementById("anatomyQuiz");
-const correctAnswers = {q1:"b", q2:"c", q3:"b", q4:"b"};
-
-quizForm.addEventListener("submit", event => {
-  event.preventDefault();
-
-  let score = 0;
-  console.log("Cevap anahtarı:", correctAnswers);
-  let unanswered = 0;
-
-  Object.keys(correctAnswers).forEach(question => {
-    const selected = quizForm.querySelector(`input[name="${question}"]:checked`);
-    if (!selected) unanswered++;
-    else if (selected.value === correctAnswers[question]) score++;
+document.querySelectorAll("[data-go]").forEach(button => {
+  button.addEventListener("click", () => {
+    showPage(button.dataset.go);
   });
-
-  if (unanswered > 0) {
-    document.getElementById("quizResult").hidden = false;
-    document.getElementById("quizResult").className = "quiz-feedback incorrect";
-    document.getElementById("quizResult").textContent = language === "tr"
-      ? `Lütfen tüm soruları yanıtla. Boş bırakılan soru sayısı: ${unanswered}`
-      : `Please answer all questions. Unanswered questions: ${unanswered}`;
-    return;
-  }
-
-  document.querySelectorAll(".answer-explanation").forEach(item => {
-    item.hidden = false;
-  });
-
-  const result = document.getElementById("quizResult");
-  result.hidden = false;
-  result.className = score >= 3
-    ? "quiz-feedback correct"
-    : "quiz-feedback incorrect";
-
-  result.textContent = language === "tr"
-    ? `Sonuç: ${score}/4 doğru. Başarı oranı: ${score * 25}%. Açıklamaları inceleyerek konuyu pekiştirebilirsin.`
-    : `Result: ${score}/4 correct. Score: ${score * 25}%. Review the explanations to reinforce your learning.`;
-
-  result.scrollIntoView({behavior:"smooth", block:"nearest"});
 });
 
-document.getElementById("resetQuiz").addEventListener("click", () => {
-  quizForm.reset();
-  document.querySelectorAll(".answer-explanation").forEach(item => {
-    item.hidden = true;
-  });
-  document.getElementById("quizResult").hidden = true;
-});
+document.getElementById("loginButton").addEventListener("click", loginNotice);
+document.getElementById("profileLogin").addEventListener("click", loginNotice);
 </script>
+
 </body>
 </html>
