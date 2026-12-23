@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#123e59">
-<title>Fizyyobanka | Fizyoterapi Soru Bankası</title>
+<title>FİZYYOBANKA | Fizyoterapi Soru Bankası</title>
 
 <style>
 :root {
@@ -18,7 +18,6 @@
   --accent:#d9f1ed;
   --border:#e4eaf0;
   --success:#18794e;
-  --gold:#c28b27;
 }
 *{box-sizing:border-box}
 body{
@@ -172,15 +171,10 @@ main{
 .level h3{margin-top:0}
 .level p{color:var(--muted);font-size:14px}
 .free-tag{color:var(--success);font-weight:bold}
-.paid-tag{color:var(--gold);font-weight:bold}
 .level button{width:100%;margin-top:8px}
 .secondary-button{
   background:var(--accent);
   color:var(--primary);
-}
-.locked-button{
-  background:#f0f1f4;
-  color:#68768b;
 }
 .notice{
   background:white;
@@ -268,9 +262,9 @@ footer{
   </div>
 
   <div class="section-title">
-    <h2 data-tr="Fizyyobanka'ya Hoş Geldin"
-        data-en="Welcome to Fizyyobanka">
-      Fizyyobanka'ya Hoş Geldin
+    <h2 data-tr="FİZYYOBANKA'ya Hoş Geldin"
+        data-en="Welcome to FİZYYOBANKA">
+      FİZYYOBANKA'ya Hoş Geldin
     </h2>
     <p data-tr="Öğrenmenin, tekrar etmenin ve kendini sınamanın yeni yolu."
        data-en="A new way to learn, revise and test yourself.">
@@ -281,15 +275,24 @@ footer{
   <div class="stats">
     <div class="stat">
       <strong>600</strong>
-      <span data-tr="Ders başına hedef soru" data-en="Target questions per subject">Ders başına hedef soru</span>
+      <span data-tr="Ders başına hedef soru"
+            data-en="Target questions per subject">
+        Ders başına hedef soru
+      </span>
     </div>
     <div class="stat">
-      <strong>150</strong>
-      <span data-tr="Ücretsiz soru / ders" data-en="Free questions / subject">Ücretsiz soru / ders</span>
+      <strong>%100</strong>
+      <span data-tr="Tamamen ücretsiz"
+            data-en="Completely free">
+        Tamamen ücretsiz
+      </span>
     </div>
     <div class="stat">
-      <strong>450</strong>
-      <span data-tr="Ücretli soru / ders" data-en="Premium questions / subject">Ücretli soru / ders</span>
+      <strong>3</strong>
+      <span data-tr="Zorluk seviyesi"
+            data-en="Difficulty levels">
+        Zorluk seviyesi
+      </span>
     </div>
   </div>
 
@@ -315,9 +318,9 @@ footer{
     <div class="card">
       <div class="symbol">📊</div>
       <h3 data-tr="Gelişimini Takip Et" data-en="Track Your Progress">Gelişimini Takip Et</h3>
-      <p data-tr="İlerleyen aşamalarda doğru ve yanlış cevaplarını takip et."
-         data-en="Track your correct and incorrect answers in future versions.">
-        İlerleyen aşamalarda doğru ve yanlış cevaplarını takip et.
+      <p data-tr="Doğru ve yanlış cevaplarını takip ederek gelişimini gör."
+         data-en="Track your correct and incorrect answers to monitor your progress.">
+        Doğru ve yanlış cevaplarını takip ederek gelişimini gör.
       </p>
     </div>
   </div>
@@ -334,6 +337,7 @@ footer{
   </div>
 
   <div class="cards" id="courseList">
+
     <div class="card">
       <div class="symbol">🦴</div>
       <h3 data-tr="Anatomi" data-en="Anatomy">Anatomi</h3>
@@ -377,17 +381,19 @@ footer{
       <button onclick="openCourse('Rehabilitasyon')"
         data-tr="Dersi Aç" data-en="Open Subject">Dersi Aç</button>
     </div>
+
   </div>
 
   <div class="notice"
-    data-tr="Bu kategoriler başlangıç taslağıdır. Kesin ders ve konu listesi senin göndereceğin müfredata göre düzenlenecek."
-    data-en="These categories are an initial draft. The final subject list will be organized according to the curriculum you provide.">
-    Bu kategoriler başlangıç taslağıdır. Kesin ders ve konu listesi senin göndereceğin müfredata göre düzenlenecek.
+    data-tr="Bu kategoriler başlangıç taslağıdır. Kesin ders ve konu listesi gönderilecek müfredata göre düzenlenecek."
+    data-en="These categories are an initial draft. The final subject list will be organized according to the curriculum provided.">
+    Bu kategoriler başlangıç taslağıdır. Kesin ders ve konu listesi gönderilecek müfredata göre düzenlenecek.
   </div>
 </section>
 
 <!-- DERS DETAYI -->
 <section id="courseDetail" hidden>
+
   <button class="back-button" data-go="courses"
     data-tr="← Derslere Dön" data-en="← Back to Subjects">
     ← Derslere Dön
@@ -422,50 +428,49 @@ footer{
     </h3>
 
     <div class="difficulty">
+
       <div class="level">
         <h3 data-tr="Kolay" data-en="Easy">Kolay</h3>
         <p>200 <span data-tr="soru" data-en="questions">soru</span></p>
-        <p class="free-tag">50 <span data-tr="Ücretsiz" data-en="Free">Ücretsiz</span></p>
-        <p class="paid-tag">150 <span data-tr="Ücretli" data-en="Premium">Ücretli</span></p>
-        <button class="secondary-button" onclick="showQuestionNotice('Kolay')"
-          data-tr="Ücretsiz Sorular" data-en="Free Questions">
-          Ücretsiz Sorular
-        </button>
-        <button class="locked-button" onclick="showPremiumNotice()"
-          data-tr="Ücretli Sorular" data-en="Premium Questions">
-          Ücretli Sorular
+        <p class="free-tag"
+           data-tr="Tamamı Ücretsiz"
+           data-en="Completely Free">Tamamı Ücretsiz</p>
+        <button class="secondary-button"
+          onclick="showQuestionNotice('Kolay')"
+          data-tr="Soruları Çöz"
+          data-en="Solve Questions">
+          Soruları Çöz
         </button>
       </div>
 
       <div class="level">
         <h3 data-tr="Orta" data-en="Medium">Orta</h3>
         <p>200 <span data-tr="soru" data-en="questions">soru</span></p>
-        <p class="free-tag">50 <span data-tr="Ücretsiz" data-en="Free">Ücretsiz</span></p>
-        <p class="paid-tag">150 <span data-tr="Ücretli" data-en="Premium">Ücretli</span></p>
-        <button class="secondary-button" onclick="showQuestionNotice('Orta')"
-          data-tr="Ücretsiz Sorular" data-en="Free Questions">
-          Ücretsiz Sorular
-        </button>
-        <button class="locked-button" onclick="showPremiumNotice()"
-          data-tr="Ücretli Sorular" data-en="Premium Questions">
-          Ücretli Sorular
+        <p class="free-tag"
+           data-tr="Tamamı Ücretsiz"
+           data-en="Completely Free">Tamamı Ücretsiz</p>
+        <button class="secondary-button"
+          onclick="showQuestionNotice('Orta')"
+          data-tr="Soruları Çöz"
+          data-en="Solve Questions">
+          Soruları Çöz
         </button>
       </div>
 
       <div class="level">
         <h3 data-tr="Zor" data-en="Hard">Zor</h3>
         <p>200 <span data-tr="soru" data-en="questions">soru</span></p>
-        <p class="free-tag">50 <span data-tr="Ücretsiz" data-en="Free">Ücretsiz</span></p>
-        <p class="paid-tag">150 <span data-tr="Ücretli" data-en="Premium">Ücretli</span></p>
-        <button class="secondary-button" onclick="showQuestionNotice('Zor')"
-          data-tr="Ücretsiz Sorular" data-en="Free Questions">
-          Ücretsiz Sorular
-        </button>
-        <button class="locked-button" onclick="showPremiumNotice()"
-          data-tr="Ücretli Sorular" data-en="Premium Questions">
-          Ücretli Sorular
+        <p class="free-tag"
+           data-tr="Tamamı Ücretsiz"
+           data-en="Completely Free">Tamamı Ücretsiz</p>
+        <button class="secondary-button"
+          onclick="showQuestionNotice('Zor')"
+          data-tr="Soruları Çöz"
+          data-en="Solve Questions">
+          Soruları Çöz
         </button>
       </div>
+
     </div>
   </div>
 
@@ -479,10 +484,12 @@ footer{
       Ders ve konu listeleri belirlendikten, sorular hazırlanıp kontrol edildikten sonra burada yayınlanacak.
     </p>
   </div>
+
 </section>
 
 <!-- SORU BANKASI -->
 <section id="exams" hidden>
+
   <div class="section-title">
     <h2 data-tr="Soru Bankası" data-en="Question Bank">Soru Bankası</h2>
     <p data-tr="Derslerini seçerek soru çözmeye hazırlan."
@@ -497,19 +504,21 @@ footer{
         data-en="Question bank is being prepared.">
       Soru bankası hazırlanıyor.
     </h3>
-    <p data-tr="Onaylanan sorular ders ve konu başlıklarına göre burada listelenecek."
-       data-en="Approved questions will be listed here by subject and topic.">
-      Onaylanan sorular ders ve konu başlıklarına göre burada listelenecek.
+    <p data-tr="Hazırlanan sorular ders ve konu başlıklarına göre burada listelenecek."
+       data-en="Prepared questions will be listed here by subject and topic.">
+      Hazırlanan sorular ders ve konu başlıklarına göre burada listelenecek.
     </p>
     <button class="primary-button" data-go="courses"
       data-tr="Dersleri Gör" data-en="View Subjects">
       Dersleri Gör
     </button>
   </div>
+
 </section>
 
 <!-- PROFİL -->
 <section id="profile" hidden>
+
   <div class="section-title">
     <h2 data-tr="Profilim" data-en="My Profile">Profilim</h2>
     <p data-tr="Kişisel çalışma alanın ve ilerleme takibin."
@@ -531,18 +540,19 @@ footer{
     <button class="primary-button" id="profileLogin"
       data-tr="Giriş Yap" data-en="Log In">Giriş Yap</button>
   </div>
+
 </section>
 
 <div class="notice"
- data-tr="Fizyyobanka, fizyoterapi ve rehabilitasyon alanında eğitim ve sınav hazırlığı amacıyla geliştirilmektedir. Platformdaki sorular profesyonel klinik değerlendirmenin yerine geçmez."
- data-en="Fizyyobanka is designed for education and exam preparation in physiotherapy and rehabilitation. Questions on the platform do not replace professional clinical assessment.">
- Fizyyobanka, fizyoterapi ve rehabilitasyon alanında eğitim ve sınav hazırlığı amacıyla geliştirilmektedir. Platformdaki sorular profesyonel klinik değerlendirmenin yerine geçmez.
+ data-tr="FİZYYOBANKA, fizyoterapi ve rehabilitasyon alanında eğitim ve sınav hazırlığı amacıyla geliştirilmektedir. Platformdaki sorular profesyonel klinik değerlendirmenin yerine geçmez."
+ data-en="FİZYYOBANKA is designed for education and exam preparation in physiotherapy and rehabilitation. Questions on the platform do not replace professional clinical assessment.">
+ FİZYYOBANKA, fizyoterapi ve rehabilitasyon alanında eğitim ve sınav hazırlığı amacıyla geliştirilmektedir. Platformdaki sorular profesyonel klinik değerlendirmenin yerine geçmez.
 </div>
 
 </main>
 
 <footer>
-© 2026 Fizyyobanka · Test Your Knowledge
+© 2026 FİZYYOBANKA · Test Your Knowledge
 </footer>
 
 <script>
@@ -589,16 +599,10 @@ function openCourse(course) {
 
 function showQuestionNotice(level) {
   const message = language === "tr"
-    ? level + " seviye soruları henüz eklenmedi. Sorular onaylandıktan sonra burada çözülebilecek."
-    : level + " level questions have not been added yet. They will be available here after approval.";
+    ? level + " seviye soruları henüz sisteme eklenmedi. Sorular hazırlanıp onaylandıktan sonra burada ücretsiz olarak çözülebilecek."
+    : level + " level questions have not yet been added. They will be available here for free after preparation and approval.";
 
   alert(message);
-}
-
-function showPremiumNotice() {
-  alert(language === "tr"
-    ? "Ücretli soru erişimi, üyelik ve ödeme sistemi tamamlandığında açılacak."
-    : "Premium question access will be enabled after the membership and payment system is completed.");
 }
 
 function loginNotice() {
