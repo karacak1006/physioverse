@@ -1003,6 +1003,11 @@ const lowerExtremityJointsQuestions = [
   {q:"299. Ayak kaslarının önemli görevlerinden biri hangisidir?",o:["Ayak arklarının desteklenmesine katkı sağlamak","Diz ekstensiyonunu sağlamak","Kalça eklemini stabilize etmek","Patellanın hareketini kontrol etmek"],a:0},
   {q:"300. Ayak tabanındaki intrinsik kasların temel işlevlerinden biri hangisidir?",o:["Parmak hareketlerini kontrol etmek ve ayak arklarını desteklemek","Diz fleksiyonunu sağlamak","Kalça abduksiyonunu sağlamak","Ayak bileği ekstensiyonunu tek başına gerçekleştirmek"],a:0}
 ];
+  const lowerExtremityAnatomyQuestions = [
+  ...lowerExtremityBonesQuestions,
+  ...lowerExtremityJointsQuestions,
+  ...lowerExtremityMusclesQuestions
+];
   
 /* DERS MÜFREDATI */
 const courses = [
@@ -1232,30 +1237,13 @@ function renderCourseContent(){
           <div class="topic-count">${upperExtremityAnatomyQuestions.length} ${language === "tr" ? "soru" : "questions"}</div>
           <button class="primary-button" onclick="openTopic('upperExtremity')">${language === "tr" ? "Konuyu Aç" : "Open Topic"}</button>
         </div>
-                <div class="topic-card">
-          <div style="font-size:25px">🦴</div>
-          <h3>${language === "tr" ? "Alt Ekstremite Anatomisi – Kemikler" : "Lower Extremity Anatomy – Bones"}</h3>
-          <p>${language === "tr" ? "Alt ekstremite kemiklerinin anatomik özellikleri ve yapıları." : "Anatomical features and structures of lower extremity bones."}</p>
-          <div class="topic-count">${lowerExtremityBonesQuestions.length} ${language === "tr" ? "soru" : "questions"}</div>
-          <button class="primary-button" onclick="openTopic('lowerExtremityBones')">${language === "tr" ? "Konuyu Aç" : "Open Topic"}</button>
-        </div>
-
-        <div class="topic-card">
-          <div style="font-size:25px">🦵</div>
-          <h3>${language === "tr" ? "Alt Ekstremite Anatomisi – Eklemler" : "Lower Extremity Anatomy – Joints"}</h3>
-          <p>${language === "tr" ? "Alt ekstremite eklemlerinin anatomik özellikleri ve hareketleri." : "Anatomical features and movements of lower extremity joints."}</p>
-          <div class="topic-count">${lowerExtremityJointsQuestions.length} ${language === "tr" ? "soru" : "questions"}</div>
-          <button class="primary-button" onclick="openTopic('lowerExtremityJoints')">${language === "tr" ? "Konuyu Aç" : "Open Topic"}</button>
-        </div>
-
-        <div class="topic-card">
+                        <div class="topic-card">
           <div style="font-size:25px">💪</div>
-          <h3>${language === "tr" ? "Alt Ekstremite Anatomisi – Kaslar" : "Lower Extremity Anatomy – Muscles"}</h3>
-          <p>${language === "tr" ? "Alt ekstremite kaslarının anatomik özellikleri, innervasyonları ve fonksiyonları." : "Anatomical features, innervation and functions of lower extremity muscles."}</p>
-          <div class="topic-count">${lowerExtremityMusclesQuestions.length} ${language === "tr" ? "soru" : "questions"}</div>
-          <button class="primary-button" onclick="openTopic('lowerExtremityMuscles')">${language === "tr" ? "Konuyu Aç" : "Open Topic"}</button>
+          <h3>${language === "tr" ? "Alt Ekstremite Anatomisi" : "Lower Extremity Anatomy"}</h3>
+          <p>${language === "tr" ? "Alt ekstremite kemiklerinin, eklemlerinin ve kaslarının anatomik özellikleri, innervasyonları ve fonksiyonları." : "Anatomical features, innervation and functions of lower extremity bones, joints and muscles."}</p>
+          <div class="topic-count">${lowerExtremityAnatomyQuestions.length} ${language === "tr" ? "soru" : "questions"}</div>
+          <button class="primary-button" onclick="openTopic('lowerExtremity')">${language === "tr" ? "Konuyu Aç" : "Open Topic"}</button>
         </div>
-      </div>`;
   } else {
     container.innerHTML = `
       <div class="empty">
@@ -1294,27 +1282,13 @@ function openTopic(topicKey){
         : "Anatomical features of upper extremity bones, joints and muscles.",
       questions: upperExtremityAnatomyQuestions
     },
-        lowerExtremityBones: {
-      title: language === "tr" ? "Alt Ekstremite Anatomisi – Kemikler" : "Lower Extremity Anatomy – Bones",
+        lowerExtremity: {
+      title: language === "tr" ? "Alt Ekstremite Anatomisi" : "Lower Extremity Anatomy",
       description: language === "tr"
-        ? "Alt ekstremite kemiklerinin anatomik özellikleri."
-        : "Anatomical features of lower extremity bones.",
-      questions: lowerExtremityBonesQuestions
-    },
-    lowerExtremityJoints: {
-      title: language === "tr" ? "Alt Ekstremite Anatomisi – Eklemler" : "Lower Extremity Anatomy – Joints",
-      description: language === "tr"
-        ? "Alt ekstremite eklemlerinin anatomik özellikleri ve hareketleri."
-        : "Anatomical features and movements of lower extremity joints.",
-      questions: lowerExtremityJointsQuestions
-    },
-    lowerExtremityMuscles: {
-      title: language === "tr" ? "Alt Ekstremite Anatomisi – Kaslar" : "Lower Extremity Anatomy – Muscles",
-      description: language === "tr"
-        ? "Alt ekstremite kaslarının anatomik özellikleri, innervasyonları ve fonksiyonları."
-        : "Anatomical features, innervation and functions of lower extremity muscles.",
-      questions: lowerExtremityMusclesQuestions
-    }
+        ? "Alt ekstremite kemiklerinin, eklemlerinin ve kaslarının anatomik özellikleri, innervasyonları ve fonksiyonları."
+        : "Anatomical features, innervation and functions of lower extremity bones, joints and muscles.",
+      questions: lowerExtremityAnatomyQuestions
+    }   
   };
 
 
