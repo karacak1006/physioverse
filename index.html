@@ -1008,6 +1008,48 @@ const lowerExtremityJointsQuestions = [
   ...lowerExtremityJointsQuestions,
   ...lowerExtremityMusclesQuestions
 ];
+  const vertebraeBackMusclesQuestions = [
+  {q:"1. Ekstrinsik sırt kaslarının temel görevlerinden biri hangisidir?",o:["Üst ekstremite hareketlerine katılmak","Omurilik kanalını korumak","Kalça eklemini stabilize etmek","Diz eklemini hareket ettirmek"],a:0},
+  {q:"2. Aşağıdakilerden hangisi yüzeyel grup sırt kaslarından biridir?",o:["M. trapezius","M. multifidus","M. semispinalis","M. rotatores"],a:0},
+  {q:"3. M. trapezius'un innervasyonunda temel olarak hangi sinir görev alır?",o:["N. accessorius","N. thoracodorsalis","N. dorsalis scapulae","N. axillaris"],a:0},
+  {q:"4. M. trapezius'un pars descendens bölümünün temel fonksiyonu hangisidir?",o:["Omuzu yukarı çekmek","Omuzu aşağı çekmek","Kola iç rotasyon yaptırmak","Scapula'yı öne çekmek"],a:0},
+  {q:"5. M. trapezius'un pars transversa bölümü hangi hareketi gerçekleştirir?",o:["Scapula'yı columna vertebralis'e yaklaştırır","Scapula'yı öne doğru uzaklaştırır","Kola fleksiyon yaptırır","Omuzu aşağı ve dışa çeker"],a:0},
+  {q:"6. M. latissimus dorsi'nin kola yaptırdığı hareketler hangileridir?",o:["Adduksiyon, iç rotasyon ve ekstansiyon","Abduksiyon, dış rotasyon ve fleksiyon","Fleksiyon, dış rotasyon ve adduksiyon","Yalnızca dirsek fleksiyonu"],a:0},
+  {q:"7. M. latissimus dorsi hangi sinir tarafından innerve edilir?",o:["N. thoracodorsalis","N. accessorius","N. dorsalis scapulae","N. suprascapularis"],a:0},
+  {q:"8. N. thoracodorsalis hasarında aşağıdaki hareketlerden hangisi zayıflar?",o:["Kol adduksiyonu ve iç rotasyonu","Dirsek ekstansiyonu","El bileği fleksiyonu","Omuz dış rotasyonu"],a:0},
+  {q:"9. M. rhomboideus major ve minor hangi sinir tarafından innerve edilir?",o:["N. dorsalis scapulae","N. thoracodorsalis","N. accessorius","N. medianus"],a:0},
+  {q:"10. M. rhomboideus major ve minor kaslarının temel görevlerinden biri hangisidir?",o:["Scapula'yı toraks duvarına fikse etmek","Humerus'a fleksiyon yaptırmak","Kaburgaları aşağı çekmek","Omurgaya ekstansiyon yaptırmak"],a:0},
+  {q:"11. M. levator scapulae'nin temel fonksiyonu hangisidir?",o:["Scapula'yı yukarı ve içe çekmek","Scapula'yı aşağı ve dışa çekmek","Kola ekstansiyon yaptırmak","Kaburgaları aşağı çekmek"],a:0},
+  {q:"12. M. serratus posterior superior'un temel solunum fonksiyonu hangisidir?",o:["İnspirasyona yardımcı olmak","Ekspirasyonu tek başına gerçekleştirmek","Diyaframı gevşetmek","Karın içi basıncını azaltmak"],a:0},
+  {q:"13. M. serratus posterior inferior hangi solunum hareketine yardımcı olur?",o:["Ekspirasyon","İnspirasyon","Her iki hareketi de tek başına gerçekleştirme","Solunum hareketlerine katılmama"],a:0},
+  {q:"14. M. erector spinae grubunun lateralden mediale doğru doğru sıralanışı hangisidir?",o:["M. iliocostalis – M. longissimus – M. spinalis","M. spinalis – M. longissimus – M. iliocostalis","M. longissimus – M. iliocostalis – M. spinalis","M. iliocostalis – M. spinalis – M. longissimus"],a:0},
+  {q:"15. M. erector spinae kasları iki taraflı kasıldığında temel olarak hangi hareketi oluşturur?",o:["Columna vertebralis'e ekstansiyon","Columna vertebralis'e fleksiyon","Columna vertebralis'e yalnızca rotasyon","Scapula'ya elevasyon"],a:0},
+  {q:"16. M. erector spinae kasları tek taraflı kasıldığında omurgada hangi hareket meydana gelir?",o:["Aynı tarafa lateral fleksiyon","Karşı tarafa lateral fleksiyon","İki taraflı fleksiyon","Yalnızca ekstansiyon"],a:0},
+  {q:"17. M. splenius capitis iki taraflı kasıldığında hangi hareketi gerçekleştirir?",o:["Başa ekstansiyon","Başa fleksiyon","Başa yalnızca lateral fleksiyon","Mandibulaya elevasyon"],a:0},
+  {q:"18. M. levatores costarum kaslarının temel fonksiyonu hangisidir?",o:["Kaburgaları kaldırarak inspirasyona yardımcı olmak","Kaburgaları aşağı çekerek ekspirasyonu sağlamak","Scapula'yı aşağı çekmek","Omurgaya fleksiyon yaptırmak"],a:0},
+  {q:"19. Trigonum auscultationis hangi amaçla klinik önem taşır?",o:["Akciğerlerin arka bölümünün stetoskopla dinlenmesini kolaylaştırmak","Kalp seslerini dinlemek","Femoral nabzı değerlendirmek","Omurilik basısını ölçmek"],a:0},
+  {q:"20. Columna vertebralis normal olarak kaç vertebranın birleşmesiyle oluşur?",o:["33-34","24-25","26-27","30-31"],a:0},
+  {q:"21. Omurgayı oluşturan hareketli ve birbirine eklemlerle bağlanan 24 vertebra nasıl adlandırılır?",o:["Presakral vertebralar","Sakral vertebralar","Koksigeal vertebralar","Füzyon vertebraları"],a:0},
+  {q:"22. Omurganın temel görevlerinden biri hangisidir?",o:["Medulla spinalis'i korumak","Akciğerlerde gaz değişimini gerçekleştirmek","Kan hücrelerini dolaşıma pompalamak","Sindirim enzimlerini üretmek"],a:0},
+  {q:"23. Atlas dışında tipik bir vertebranın iki temel parçası hangileridir?",o:["Corpus vertebra ve arcus vertebra","Dens ve corpus","Lamina ve discus","Foramen ve costa"],a:0},
+  {q:"24. Vertebra cisimleri arasında bulunan ve birbirine bağlantı sağlayan yapı hangisidir?",o:["Discus intervertebralis","Ligamentum nuchae","Foramen transversarium","Processus spinosus"],a:0},
+  {q:"25. Vertebra cismi ile arkusu arasında bulunan delik hangisidir?",o:["Foramen vertebrale","Foramen transversarium","Foramen obturatum","Foramen magnum"],a:0},
+  {q:"26. İki komşu vertebranın üst ve alt çentiklerinin birleşmesiyle hangi yapı oluşur?",o:["Foramen intervertebrale","Foramen vertebrale","Canalis transversarius","Hiatus sacralis"],a:0},
+  {q:"27. Spinal sinirler omurgayı hangi delikten terk eder?",o:["Foramen intervertebrale","Foramen vertebrale","Foramen transversarium","Hiatus sacralis"],a:0},
+  {q:"28. Servikal vertebralar kaç tanedir?",o:["7","5","12","8"],a:0},
+  {q:"29. Servikal vertebraların transvers çıkıntılarında bulunan ve vertebral arterin geçtiği delik hangisidir?",o:["Foramen transversarium","Foramen intervertebrale","Foramen vertebrale","Foramen obturatum"],a:0},
+  {q:"30. Vertebral arter, servikal vertebraların hangi yapısından geçer?",o:["Foramen transversarium","Foramen vertebrale","Foramen intervertebrale","Processus spinosus"],a:0},
+  {q:"31. Vertebra prominens olarak adlandırılan omur hangisidir?",o:["C7","C1","C2","T1"],a:0},
+  {q:"32. Atlas'ın tipik vertebralardan en önemli farkı hangisidir?",o:["Vertebra cismi bulunmaz","Dens çıkıntısı bulunur","Kaburgalarla eklem yapar","Beş parçadan oluşur"],a:0},
+  {q:"33. Axis vertebrasının üst yüzünden yükselen ve atlas ile eklem yapan çıkıntı hangisidir?",o:["Dens","Processus spinosus","Processus costarius","Processus accessorius"],a:0},
+  {q:"34. Torakal vertebralar kaç tanedir?",o:["12","7","5","4"],a:0},
+  {q:"35. Kaburgalarla eklem yapan eklem yüzleri hangi vertebra grubunda bulunur?",o:["Torakal vertebralar","Servikal vertebralar","Lumbal vertebralar","Koksigeal vertebralar"],a:0},
+  {q:"36. Lumbal vertebralar kaç tanedir?",o:["5","7","12","4"],a:0},
+  {q:"37. Sacrum kaç vertebranın birleşmesiyle oluşur?",o:["5","4","7","12"],a:0},
+  {q:"38. Sacrum'un ön yüzünde bulunan ve sakral spinal sinirlerin ön dallarının çıktığı delikler hangileridir?",o:["Foramina sacralia pelvina","Foramina sacralia dorsalia","Foramina intervertebralia","Foramina transversaria"],a:0},
+  {q:"39. Vertebra laminalarının processus spinosus ile birleşememesi sonucunda oluşan açıklık nasıl adlandırılır?",o:["Spina bifida","Hiatus sacralis","Vertebra prominens","Spondilolistezis"],a:0}
+];
+  
   
 /* DERS MÜFREDATI */
 const courses = [
@@ -1244,6 +1286,13 @@ function renderCourseContent(){
           <div class="topic-count">${lowerExtremityAnatomyQuestions.length} ${language === "tr" ? "soru" : "questions"}</div>
           <button class="primary-button" onclick="openTopic('lowerExtremity')">${language === "tr" ? "Konuyu Aç" : "Open Topic"}</button>
         </div>
+        <div class="topic-card">
+  <div style="font-size:25px">🦴</div>
+  <h3>${language === "tr" ? "Vertebralar ve Sırt Kasları" : "Vertebrae and Back Muscles"}</h3>
+  <p>${language === "tr" ? "Omurga anatomisi, vertebraların özellikleri ve sırt kaslarının anatomik yapıları, innervasyonları ve fonksiyonları." : "Spinal anatomy, vertebral features, and the anatomy, innervation and functions of the back muscles."}</p>
+  <div class="topic-count">${vertebraeBackMusclesQuestions.length} ${language === "tr" ? "soru" : "questions"}</div>
+  <button class="primary-button" onclick="openTopic('vertebraeBackMuscles')">${language === "tr" ? "Konuyu Aç" : "Open Topic"}</button>
+</div>
   } else {
     container.innerHTML = `
       <div class="empty">
@@ -1287,8 +1336,16 @@ function openTopic(topicKey){
       description: language === "tr"
         ? "Alt ekstremite kemiklerinin, eklemlerinin ve kaslarının anatomik özellikleri, innervasyonları ve fonksiyonları."
         : "Anatomical features, innervation and functions of lower extremity bones, joints and muscles.",
-      questions: lowerExtremityAnatomyQuestions
-    }   
+           questions: lowerExtremityAnatomyQuestions
+    },
+
+    vertebraeBackMuscles: {
+      title: language === "tr" ? "Vertebralar ve Sırt Kasları" : "Vertebrae and Back Muscles",
+      description: language === "tr"
+        ? "Omurga anatomisi, vertebraların özellikleri ve sırt kaslarının anatomik yapıları, innervasyonları ve fonksiyonları."
+        : "Spinal anatomy, vertebral features, and the anatomy, innervation and functions of the back muscles.",
+      questions: vertebraeBackMusclesQuestions
+    }
   };
 
 
