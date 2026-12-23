@@ -305,7 +305,120 @@ const jointQuestions = [
 {q:"Eklem innervasyonuyla ilgili Hilton kanunu hangi ilişkiyi tanımlar?",o:["Eklem kıkırdağının kanlanmasını sağlayan damarları","Eklem hareketini sağlayan kasları ve üzerindeki deriyi innerve eden sinirlerin eklemi de innerve etmesini","Eklem sıvısının üretimini sağlayan hücreleri","Kemiklerin büyümesini sağlayan sinirleri"],a:1},
 {q:"Aşağıdakilerden hangisi eklem stabilitesini sağlayan temel faktörlerden biri değildir?",o:["Eklem boşluğundaki negatif basınç","Eklem kapsülü ve bağları","Eklemi çevreleyen kas ve tendonlar","Sinovyal sıvının renginin değişmesi"],a:3}
 ];
-
+const boneGeneralQuestions = [
+  {q:"Hareket sistemini oluşturan temel yapılar aşağıdakilerden hangisidir?",o:["Kemikler, eklemler ve kaslar","Kemikler, sinirler ve damarlar","Kaslar, tendonlar ve sinirler","Eklemler, bağlar ve damarlar"],a:0},
+  {q:"Kemikleri inceleyen anatomi dalı aşağıdakilerden hangisidir?",o:["Myologia","Osteologia","Arthrologia","Histologia"],a:1},
+  {q:"Eklemleri inceleyen anatomi dalı aşağıdakilerden hangisidir?",o:["Osteologia","Myologia","Arthrologia","Neurologia"],a:2},
+  {q:"Kasları inceleyen anatomi dalı aşağıdakilerden hangisidir?",o:["Myologia","Osteologia","Arthrologia","Angiologia"],a:0},
+  {q:"Hareket sisteminde aktif eleman olarak görev yapan yapılar hangileridir?",o:["Kemikler","Eklemler","Kaslar","Tendonlar"],a:2},
+  {q:"Hareket sisteminde kemik ve eklemlerin temel görevi aşağıdakilerden hangisidir?",o:["Hareket için kuvvet üretmek","Hareketin pasif elemanlarını oluşturmak","Kas kasılmasını başlatmak","Sinirsel uyarıları iletmek"],a:1},
+  {q:"Kasların oluşturduğu kuvveti kemiklere aktaran yapılar hangileridir?",o:["Ligamentler","Kıkırdaklar","Tendonlar","Fasya"],a:2},
+  {q:"Aşağıdakilerden hangisi kemiklerin görevlerinden biri değildir?",o:["Mineral depolamak","İç organları korumak","Kan hücrelerinin üretimine katkı sağlamak","Kas kasılması için sinirsel uyarı oluşturmak"],a:3},
+  {q:"Kemiklerin kan hücresi üretimindeki görevi hangi terimle ifade edilir?",o:["Osteogenesis","Hematopoiesis","Dekalsifikasyon","Maserasyon"],a:1},
+  {q:"Yetişkin insan iskeletinde genel olarak kaç kemik bulunur?",o:["196","206","216","226"],a:1},
+  {q:"Çocuklarda kemik sayısının yetişkinlerden fazla olmasının temel nedeni aşağıdakilerden hangisidir?",o:["Kemiklerin sürekli uzaması","Bazı kemiklerin gelişim sürecinde kaynaşması","Kemik dokusunun tamamen yenilenmesi","Kemiklerin mineral kaybetmesi"],a:1},
+  {q:"Kemik dokusunun sertliğini sağlayan temel bileşenler hangileridir?",o:["Organik maddeler","Kollajen lifler","İnorganik maddeler","Elastik lifler"],a:2},
+  {q:"Kemik dokusunun elastikiyetini sağlayan temel bileşen aşağıdakilerden hangisidir?",o:["Kalsiyum fosfat","Kollajen lifler","Kalsiyum karbonat","Magnezyum fosfat"],a:1},
+  {q:"Kemik dokusundaki inorganik maddelerin en büyük bölümünü aşağıdakilerden hangisi oluşturur?",o:["Kalsiyum karbonat","Magnezyum fosfat","Kalsiyum fosfat","Kollajen"],a:2},
+  {q:"Kemik dokusunun organik içeriğinin büyük bölümünü hangi madde oluşturur?",o:["Kollajen lifler","Kalsiyum fosfat","Kalsiyum karbonat","Alkali tuzlar"],a:0},
+  {q:"Kemik dokusunun asitli bir eriyik içerisinde bekletilmesi sonucunda hangi değişiklik meydana gelir?",o:["Organik maddeler tamamen yok olur ve kemik ufalanır.","İnorganik tuzlar çözünür ve kemik yumuşar.","Kemik sertliği artar.","Kemik dokusu tamamen kıkırdağa dönüşür."],a:1},
+  {q:"Kemik dokusunun inorganik tuzlarının çözünmesi sonucunda yumuşamasına ne ad verilir?",o:["Maserasyon","Hematopoiesis","Dekalsifikasyon","Osteogenesis"],a:2},
+  {q:"Kemik yakıldığında organik maddelerin zarar görmesi sonucunda hangi değişiklik ortaya çıkar?",o:["Kemik yumuşar ancak şeklini korur.","Kemik elastikiyetini artırır.","Kemik şeklini korurken ufalanabilir hâle gelir.","Kemik dokusu daha dayanıklı olur."],a:2},
+  {q:"Kemiklerin organik maddelerinin zarar görmesiyle ufalanabilir hâle gelmesi hangi işlemle ilişkilidir?",o:["Dekalsifikasyon","Maserasyon","Hematopoiesis","Osteogenesis"],a:1},
+  {q:"Kemiklerin eklem yüzleri dışında kalan kısımlarını örten zar aşağıdakilerden hangisidir?",o:["Endosteum","Periosteum","Synovium","Perichondrium"],a:1},
+  {q:"Periosteumun görevlerinden biri aşağıdakilerden hangisidir?",o:["Eklem sıvısını üretmek","Kemiğin beslenmesini ve yenilenmesini sağlamak","Kasların kasılmasını sağlamak","Kemik iliğini doğrudan oluşturmak"],a:1},
+  {q:"Periosteumun sinir liflerinden zengin olması aşağıdaki özelliklerden hangisini açıklar?",o:["Ağrıya duyarlı olmasını","Eklem sıvısı üretmesini","Kıkırdak oluşturmasını","Kasılabilmesini"],a:0},
+  {q:"Periosteumun hasar görmesi aşağıdaki sonuçlardan hangisine yol açabilir?",o:["Kemik ölümüne","Kas hipertrofisine","Eklem sıvısının artmasına","Tendon uzamasına"],a:0},
+  {q:"Periosteumun eklem kapsülünün fibröz tabakasıyla devamlılık gösteren tabakası hangisidir?",o:["Stratum osteogenicum","Stratum fibrosum","Endosteum","Substantia spongiosa"],a:1},
+  {q:"Periosteumun damardan zengin olan ve kemiğin enine büyümesinde görev alan tabakası hangisidir?",o:["Stratum fibrosum","Stratum osteogenicum","Substantia compacta","Medulla ossium"],a:1},
+  {q:"Kemiğin iç boşluklarının duvarlarını örten zar aşağıdakilerden hangisidir?",o:["Periosteum","Endosteum","Synovium","Fascia"],a:1},
+  {q:"Kemik dokusu temel olarak hangi iki bölümden oluşur?",o:["Kortikal ve kıkırdak doku","Kompakt ve spongioz doku","Organik ve sinir dokusu","Periosteum ve endosteum"],a:1},
+  {q:"Substantia compacta aşağıdakilerden hangisini ifade eder?",o:["Süngerimsi kemik dokusu","Kemik iliği","Kompakt kemik dokusu","Eklem kıkırdağı"],a:2},
+  {q:"Kompakt kemik dokusu kemiklerin hangi bölümünü oluşturur?",o:["İç boşluklarını","Dış kısmını","Yalnızca eklem yüzlerini","Kemik iliğini"],a:1},
+  {q:"Kompakt kemik dokusu içerisinde bulunan ince kanalcıklar aşağıdakilerden hangisidir?",o:["Havers kanalları","Sinovyal boşluklar","Medüller boşluklar","Trabeküller"],a:0},
+  {q:"Havers kanallarında hangi yapılar bulunur?",o:["Kas lifleri","Kemik dokusunun kılcal damarları","Eklem sıvısı","Tendon lifleri"],a:1},
+  {q:"Substantia spongiosa aşağıdakilerden hangisini ifade eder?",o:["Kompakt kemik dokusu","Süngerimsi kemik dokusu","Kemik zarı","Eklem kapsülü"],a:1},
+  {q:"Spongioz kemik dokusunda basınç ve gerilme kuvvetlerine göre düzenlenen yapılar hangileridir?",o:["Havers kanalları","Tendonlar","Trabeküller","Ligamentler"],a:2},
+  {q:"Trabeküllerin düzenlenmesinde etkili olan temel mekanik faktörler hangileridir?",o:["Basınç ve gerilme","Isı ve ışık","Sıvı basıncı ve sıcaklık","Sinirsel uyarı ve kas tonusu"],a:0},
+  {q:"Uzun ve yassı kemiklerin içerisinde trabeküller arasında bulunan boşluk hangi terimle ifade edilir?",o:["Cavitas medullaris","Canalis nutricius","Foramen nutricium","Corpus"],a:0},
+  {q:"Cavitas medullaris içerisinde bulunan yapı aşağıdakilerden hangisidir?",o:["Periosteum","Medulla ossium","Synovium","Stratum fibrosum"],a:1},
+  {q:"Medulla ossium hangi yapıyı ifade eder?",o:["Kemik zarı","Kemik iliği","Eklem kıkırdağı","Kemik kanalı"],a:1},
+  {q:"Genç bireylerde kan yapıcı elemanları içeren kemik iliği hangi renktedir?",o:["Sarı","Beyaz","Kırmızı","Gri"],a:2},
+  {q:"Kırmızı kemik iliğinin Latince karşılığı aşağıdakilerden hangisidir?",o:["Medulla ossium flava","Medulla ossium rubra","Substantia compacta","Substantia spongiosa"],a:1},
+  {q:"Sarı kemik iliğinin Latince karşılığı aşağıdakilerden hangisidir?",o:["Medulla ossium rubra","Medulla ossium flava","Cavitas medullaris","Stratum osteogenicum"],a:1},
+  {q:"Yaşlı bireylerde kırmızı kemik iliğinin bulunabildiği kemikler arasında aşağıdakilerden hangisi yer alır?",o:["Sternum","Patella","Os pisiforme","Os trigonum"],a:0},
+  {q:"Uzun kemiklerin uç kısımlarına ne ad verilir?",o:["Diafiz","Metafiz","Epifiz","Corpus"],a:2},
+  {q:"Uzun kemiklerin gövde kısmı aşağıdaki terimlerden hangisiyle ifade edilir?",o:["Epifiz","Diafiz","Metafiz","Caput"],a:1},
+  {q:"Epifiz ile diafiz arasında bulunan ve kemik gelişiminin gerçekleştiği bölge hangisidir?",o:["Metafiz","Corpus","Caput","Collum"],a:0},
+  {q:"Kemiklerin beslenmesini sağlayan damarların kemiğe giriş yaptığı açıklık aşağıdakilerden hangisidir?",o:["Foramen nutricium","Sulcus","Foveola","Tuberculum"],a:0},
+  {q:"Canalis nutricius içerisinde aşağıdaki yapılardan hangileri bulunur?",o:["Kas lifleri ve tendonlar","Besleyici damarlar ve sinirler","Eklem sıvısı ve kıkırdak","Bağ dokusu ve ligamentler"],a:1},
+  {q:"Spongioz kemik dokusunda mekanik etkilerin yönünü gösteren çizgilere ne ad verilir?",o:["Trabecula","Trajector","Havers","Foramen"],a:1},
+  {q:"Vücuttaki kemikler iskeletin bölümlerine göre temel olarak nasıl sınıflandırılır?",o:["Uzun ve kısa kemikler","Kompakt ve spongioz kemikler","Skeleton axiale ve skeleton appendiculare","Organik ve inorganik kemikler"],a:2},
+  {q:"Baş, boyun ve gövde iskeletini oluşturan bölüm hangisidir?",o:["Skeleton appendiculare","Skeleton axiale","Ossa membri superioris","Ossa membri inferioris"],a:1},
+  {q:"Üst ve alt ekstremite iskeletini oluşturan bölüm hangisidir?",o:["Skeleton axiale","Skeleton appendiculare","Columna vertebralis","Cranium"],a:1},
+  {q:"Skeleton axiale içerisinde aşağıdaki yapılardan hangisi bulunur?",o:["Ossa manus","Ossa pedis","Columna vertebralis","Cingulum membri inferioris"],a:2},
+  {q:"Skeleton appendiculare içerisinde aşağıdaki yapılardan hangisi yer alır?",o:["Cranium","Columna vertebralis","Göğüs kafesi","Ossa membri superioris"],a:3},
+  {q:"Uzun kemiklerin gövde kısmını ifade eden anatomik terim aşağıdakilerden hangisidir?",o:["Caput","Corpus","Collum","Extremitas distalis"],a:1},
+  {q:"Anatomik terminolojide kemiğin oluk şeklindeki yapısını ifade eden terim hangisidir?",o:["Crista","Spina","Sulcus","Foramen"],a:2},
+  {q:"Aşağıdaki kemik sınıflandırmalarından hangisi şekline göre kemik türlerinden biri değildir?",o:["Ossa longa","Ossa plana","Ossa irregularia","Ossa compacta"],a:3}
+];
+  const muscleGeneralQuestions = [
+  {q:"Kasları inceleyen anatomi dalı aşağıdakilerden hangisidir?",o:["Osteologia","Arthrologia","Myologia","Histologia"],a:2},
+  {q:"Hareket sisteminde aktif unsur olarak görev yapan yapılar hangileridir?",o:["Kemikler","Eklemler","Kaslar","Ligamentler"],a:2},
+  {q:"Kasların hareket oluşturmasında aşağıdakilerden hangisi etkili olan faktörler arasında yer alır?",o:["Çaprazlanan eklemin tipi","Kasın şekli","Kasın pozisyonu","Hepsi"],a:3},
+  {q:"Aşağıdakilerden hangisi temel kas tiplerinden biri değildir?",o:["Düz kas","Çizgili kas","Kalp kası","Elastik kas"],a:3},
+  {q:"İskelet kasları hangi özellikleriyle tanımlanır?",o:["Çizgisiz ve istemsiz olmaları","Çizgili ve istemli olmaları","Çizgili ve istemsiz olmaları","Çizgisiz ve istemli olmaları"],a:1},
+  {q:"İskelet kaslarının vücut ağırlığındaki yaklaşık oranı aşağıdakilerden hangisidir?",o:["%10–15","%20–25","%40–45","%60–65"],a:2},
+  {q:"İskelet kaslarının kasılma özellikleri aşağıdakilerden hangisinde doğru verilmiştir?",o:["Yavaş ve zayıf kasılırlar.","Hızlı ve kuvvetli kasılırlar.","İstemsiz ve ritmik kasılırlar.","Yalnızca refleksle kasılırlar."],a:1},
+  {q:"İskelet kası hücreleri çekirdek sayısı bakımından nasıl tanımlanır?",o:["Çekirdeksizdir.","Tek çekirdeklidir.","Çok çekirdeklidir.","İki çekirdeklidir."],a:2},
+  {q:"İskelet kasının miyoflamentlerinde bulunan proteinler aşağıdakilerden hangisidir?",o:["Aktin, miyozin, troponin ve tropomiyozin","Kollajen, elastin, keratin ve miyoglobin","Aktin, kollajen, elastin ve fibrin","Miyozin, keratin, fibrin ve elastin"],a:0},
+  {q:"İskelet kaslarının kırmızı rengini sağlayan protein aşağıdakilerden hangisidir?",o:["Kollajen","Miyoglobin","Troponin","Tropomiyozin"],a:1},
+  {q:"Miyoglobinin temel özelliği aşağıdakilerden hangisidir?",o:["Kalsiyum depolaması","Oksijen bağlaması","Kas liflerini birbirine bağlaması","Kas hücresine mekanik destek sağlaması"],a:1},
+  {q:"Düz kaslar hangi özellikleriyle tanımlanır?",o:["Çizgili ve istemli","Çizgisiz ve istemsiz","Çizgili ve istemsiz","Çizgisiz ve istemli"],a:1},
+  {q:"Düz kas hücrelerinin çekirdek yapısı nasıldır?",o:["Çok çekirdeklidir.","Çekirdeksizdir.","Tek çekirdeklidir.","İki çekirdeklidir."],a:2},
+  {q:"Düz kaslar vücutta en çok hangi yapıların duvarlarında bulunur?",o:["İçi boş organlar ve kan damarları","Kemiklerin dış yüzeyi","Eklem kıkırdakları","Tendonların uç kısımları"],a:0},
+  {q:"Düz kasların kasılma özelliği aşağıdakilerden hangisidir?",o:["Hızlı ve kuvvetli kasılırlar.","Yavaş kasılırlar.","Yalnızca istemli kasılırlar.","Kasılma yetenekleri yoktur."],a:1},
+  {q:"Kalp kası aşağıdaki özelliklerden hangisine sahiptir?",o:["Çizgisiz ve istemli","Çizgili ve istemli","Çizgili ve istemsiz","Çizgisiz ve istemsiz"],a:2},
+  {q:"Kalp kası hücrelerinde çekirdek genellikle nerede bulunur?",o:["Hücrenin periferinde","Hücrenin merkezinde","Hücre dışında","Hücre zarının üzerinde"],a:1},
+  {q:"Kalp kası hücrelerini birbirine bağlayan özel bağlantı yapıları hangisidir?",o:["Endomysium","Discus intercalaris","Perimysium","Epimysium"],a:1},
+  {q:"Kalp kasında gap junction yapılarının temel görevi nedir?",o:["Kas hücrelerinin beslenmesini sağlamak","Aksiyon potansiyelinin hücreler arasında geçişini sağlamak","Kas liflerinin uzunluğunu artırmak","Kas hücrelerini kemiklere bağlamak"],a:1},
+  {q:"Kasın kasılma sırasında kısaldığı ancak geriliminin değişmediği kasılma tipi hangisidir?",o:["İzometrik kontraksiyon","İzotonik kontraksiyon","Statik kontraksiyon","Pasif gerilme"],a:1},
+  {q:"İzotonik kontraksiyon aşağıdakilerden hangisiyle eş anlamlı olarak kullanılır?",o:["Statik kasılma","Dinamik kasılma","Pasif kasılma","İstemsiz kasılma"],a:1},
+  {q:"Kasın kasılma sırasında uzunluğunun değişmediği ancak geriliminin arttığı kasılma tipi hangisidir?",o:["İzotonik kontraksiyon","İzometrik kontraksiyon","Dinamik kasılma","Eksantrik hareket"],a:1},
+  {q:"İzometrik kontraksiyon aşağıdakilerden hangisiyle tanımlanır?",o:["Dinamik kasılma","Statik kasılma","Pasif kasılma","İstemli gevşeme"],a:1},
+  {q:"Bir hareketin gerçekleşmesine aynı yönde katkı sağlayan kas gruplarına ne ad verilir?",o:["Antagonist","Sinergist","Fiksatör olmayan kas","Pasif kas"],a:1},
+  {q:"Bir harekete karşı yönde etki gösteren kaslara ne ad verilir?",o:["Agonist","Sinergist","Antagonist","Stabilizatör"],a:2},
+  {q:"Kas dokusunun en küçük yapısal birimi aşağıdakilerden hangisidir?",o:["Kas fasikülü","Kas lifi","Epimysium","Perimysium"],a:1},
+  {q:"Her bir kas lifini ayrı ayrı saran bağ dokusu tabakası hangisidir?",o:["Epimysium","Perimysium","Endomysium","Fascia profunda"],a:2},
+  {q:"Kas lifi demetlerini (fasikülleri) birbirinden ayıran bağ dokusu hangisidir?",o:["Endomysium","Perimysium","Epimysium","Stratum synoviale"],a:1},
+  {q:"Her bir kasın tamamını dıştan saran bağ dokusu tabakası hangisidir?",o:["Endomysium","Perimysium","Epimysium","Endosteum"],a:2},
+  {q:"Kas dokusunun en küçük biriminden başlayarak bağ dokusu kılıflarının doğru sıralaması hangisidir?",o:["Epimysium – Perimysium – Endomysium","Endomysium – Perimysium – Epimysium","Perimysium – Endomysium – Epimysium","Endomysium – Epimysium – Perimysium"],a:1},
+  {q:"Bir kasın en geniş yeri olan venter üzerinden yapılan kesitten elde edilen liflerin toplam alanı hangi kavramla ifade edilir?",o:["Fizyolojik kesit","Anatomik kesit","Transvers eksen","Kuvvet çizgisi"],a:1},
+  {q:"Bir kası oluşturan tüm kas liflerinin ayrı ayrı kesit alanlarının toplamına ne ad verilir?",o:["Anatomik kesit","Fizyolojik kesit","Insertio açısı","Kas tonusu"],a:1},
+  {q:"Derinin hemen altında bulunan, yağ ve gevşek bağ dokusundan oluşan fasya hangisidir?",o:["Fascia profunda","Fascia superficialis","Fascia lata","Fascia brachii"],a:1},
+  {q:"Fascia superficialis'in derininde bulunan ve sıkı bağ dokusundan oluşan fasya hangisidir?",o:["Fascia profunda","Fascia superficialis","Fascia innominata","Fascia deltoidea"],a:0},
+  {q:"Fascia profunda'nın görevlerinden biri aşağıdakilerden hangisidir?",o:["Kasları fonksiyonel gruplara ayırmak","Eklem sıvısı üretmek","Kemik iliği oluşturmak","Kas hücrelerinde aksiyon potansiyeli üretmek"],a:0},
+  {q:"Fascia profunda'nın kaslar arasına gönderdiği bölmelere ne ad verilir?",o:["Discus intercalaris","Septum intermusculare","Vagina tendinis","Bursa"],a:1},
+  {q:"Kasın tendonlar arasında kalan ve kas liflerinden oluşan bölümüne ne ad verilir?",o:["Venter","Origo","Insertio","Aponeurosis"],a:0},
+  {q:"Kasın uç kısımlarını oluşturan yapılar aşağıdakilerden hangisidir?",o:["Fasya","Tendon","Bursa","Kas fasikülü"],a:1},
+  {q:"Yuvarlak yapılı kas bağlantı dokusu aşağıdakilerden hangisidir?",o:["Aponeurosis","Tendon","Fascia","Bursa"],a:1},
+  {q:"Yassı membran şeklindeki tendon yapısına ne ad verilir?",o:["Endomysium","Aponeurosis","Perimysium","Vagina tendinis"],a:1},
+  {q:"Tendonların özellikleriyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",o:["Bol damarlıdır ve elastikiyeti yüksektir.","Damarsızdır ve basınca dayanıklıdır.","Kas liflerinden oluşur ve kolayca uzar.","Basınca karşı dayanıksızdır."],a:1},
+  {q:"Bir kasın proksimalde, hareket sırasında sabit kalan kemikteki yapışma noktasına ne ad verilir?",o:["Insertio","Origo","Venter","Collum"],a:1},
+  {q:"Bir kasın distalde, hareket sırasında hareket eden kemikteki yapışma noktasına ne ad verilir?",o:["Origo","Insertio","Venter","Corpus"],a:1},
+  {q:"Tendonların kemik, kıkırdak, ligament veya başka tendonlara sürtünmesini azaltan sıvı dolu yapılar hangileridir?",o:["Bursa","Fasya","Septum","Discus intercalaris"],a:0},
+  {q:"Sürtünmeye maruz kalan bir tendonun çevresini saran kılıf aşağıdakilerden hangisidir?",o:["Vagina tendinis","Fascia superficialis","Epimysium","Perimysium"],a:0},
+  {q:"Vagina tendinis hangi iki tabakadan oluşur?",o:["Endomysium ve perimysium","Stratum fibrosum ve stratum synoviale","Stratum osteogenicum ve stratum fibrosum","Epimysium ve endomysium"],a:1},
+  {q:"Kasın yapışma noktasında tendon ile kemik arasında oluşan açıya ne ad verilir?",o:["Eklem açısı","İnsertio açısı","Fleksiyon açısı","Rotasyon açısı"],a:1},
+  {q:"İnsertio açısı 90 dereceye ulaştığında kas kuvvetinin hangi bölümü hareket için kullanılır?",o:["Yarısı","Dörtte biri","Tamamı","Üçte biri"],a:2},
+  {q:"Kas liflerinin diziliş şekillerinden biri olan fusiform yapıya aşağıdaki kaslardan hangisi örnek verilmiştir?",o:["M. trapezius","M. biceps brachii","M. deltoideus","M. masseter"],a:1},
+  {q:"Unipennatus kas liflerinin dizilişine örnek olarak aşağıdakilerden hangisi verilmiştir?",o:["M. flexor pollicis longus","M. rectus femoris","M. deltoideus","M. trapezius"],a:0},
+  {q:"Bipennatus kas liflerinin dizilişine örnek olarak aşağıdakilerden hangisi verilmiştir?",o:["M. biceps brachii","M. rectus femoris","M. rhomboideus major","M. orbicularis oris"],a:1},
+  {q:"Kasların isimlendirilmesinde aşağıdaki ölçütlerden hangisi kullanılabilir?",o:["Kasın yerleştiği bölge","Kasın büyüklüğü","Kasın fonksiyonu","Hepsi"],a:3},
+  {q:"Medulla spinalis'in ön boynuzunda bulunan bir motor nöron ve innerve ettiği kas liflerinin oluşturduğu yapıya ne ad verilir?",o:["Motor ünite","Motor nokta","Kas fasikülü","Sinergist grup"],a:0},
+  {q:"Sinirin kas lifine giriş yaptığı bölgeye ne ad verilir?",o:["Origo","Motor nokta","Insertio","Venter"],a:1},
+  {q:"Kasın dinlenme hâlindeki gerginliğine ne ad verilir?",o:["Kas kuvveti","Kas tonusu","İzotonik kontraksiyon","Fizyolojik kesit"],a:1}
+];
 /* DERS MÜFREDATI */
 const courses = [
 {year:1,semester:1,subjects:[
@@ -494,6 +607,7 @@ function renderCourseContent(){
         <p>${language === "tr" ? "Çalışmak istediğin konuyu seç." : "Choose the topic you want to study."}</p>
       </div>
       <div class="cards">
+
         <div class="topic-card">
           <div style="font-size:25px">📘</div>
           <h3>${language === "tr" ? "Anatomiye Giriş" : "Introduction to Anatomy"}</h3>
@@ -501,6 +615,7 @@ function renderCourseContent(){
           <div class="topic-count">${anatomyQuestions.length} ${language === "tr" ? "soru" : "questions"}</div>
           <button class="primary-button" onclick="openTopic('anatomy')">${language === "tr" ? "Konuyu Aç" : "Open Topic"}</button>
         </div>
+
         <div class="topic-card">
           <div style="font-size:25px">🦴</div>
           <h3>${language === "tr" ? "Eklem Genel Bilgiler" : "General Joint Information"}</h3>
@@ -508,6 +623,23 @@ function renderCourseContent(){
           <div class="topic-count">${jointQuestions.length} ${language === "tr" ? "soru" : "questions"}</div>
           <button class="primary-button" onclick="openTopic('joints')">${language === "tr" ? "Konuyu Aç" : "Open Topic"}</button>
         </div>
+
+        <div class="topic-card">
+          <div style="font-size:25px">🦴</div>
+          <h3>${language === "tr" ? "Kemik Genel Bilgi" : "General Bone Information"}</h3>
+          <p>${language === "tr" ? "Kemik dokusu, kemiklerin yapısı, görevleri ve sınıflandırılması." : "Bone tissue, bone structure, functions and classification."}</p>
+          <div class="topic-count">${boneGeneralQuestions.length} ${language === "tr" ? "soru" : "questions"}</div>
+          <button class="primary-button" onclick="openTopic('bones')">${language === "tr" ? "Konuyu Aç" : "Open Topic"}</button>
+        </div>
+
+        <div class="topic-card">
+          <div style="font-size:25px">💪</div>
+          <h3>${language === "tr" ? "Kas Genel Bilgi" : "General Muscle Information"}</h3>
+          <p>${language === "tr" ? "Kas dokusu, kas çeşitleri, kasların yapısı ve fonksiyonları." : "Muscle tissue, muscle types, structure and functions."}</p>
+          <div class="topic-count">${muscleGeneralQuestions.length} ${language === "tr" ? "soru" : "questions"}</div>
+          <button class="primary-button" onclick="openTopic('muscles')">${language === "tr" ? "Konuyu Aç" : "Open Topic"}</button>
+        </div>
+
       </div>`;
   } else {
     container.innerHTML = `
@@ -529,6 +661,16 @@ function openTopic(topicKey){
       title: language === "tr" ? "Eklem Genel Bilgiler" : "General Joint Information",
       description: language === "tr" ? "Eklem sınıflandırması, eklem yapıları, hareketler, innervasyon ve stabilite." : "Joint classification, structures, movements, innervation and stability.",
       questions: jointQuestions
+    },
+    bones: {
+      title: language === "tr" ? "Kemik Genel Bilgi" : "General Bone Information",
+      description: language === "tr" ? "Kemik dokusu, kemiklerin yapısı, görevleri ve sınıflandırılması." : "Bone tissue, bone structure, functions and classification.",
+      questions: boneGeneralQuestions
+    },
+    muscles: {
+      title: language === "tr" ? "Kas Genel Bilgi" : "General Muscle Information",
+      description: language === "tr" ? "Kas dokusu, kas çeşitleri, kasların yapısı ve fonksiyonları." : "Muscle tissue, muscle types, structure and functions.",
+      questions: muscleGeneralQuestions
     }
   };
 
