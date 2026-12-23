@@ -9,7 +9,7 @@
 <style>
 :root {
   --bg:#f4f7fb;
-  --surface:#fff;
+  --surface:#ffffff;
   --text:#17243a;
   --muted:#68768b;
   --primary:#176b87;
@@ -19,297 +19,78 @@
   --success:#18794e;
 }
 *{box-sizing:border-box}
-body{
-  margin:0;
-  font-family:Arial,sans-serif;
-  background:var(--bg);
-  color:var(--text);
-}
-header{
-  background:var(--surface);
-  border-bottom:1px solid var(--border);
-  padding:17px 6%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:15px;
-  flex-wrap:wrap;
-}
-.logo{
-  font-size:25px;
-  font-weight:800;
-  color:var(--primary-dark);
-  letter-spacing:-1px;
-}
+body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--text)}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:17px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.logo{font-size:25px;font-weight:800;color:var(--primary-dark);letter-spacing:-1px}
 .logo span{color:#38a995}
 .actions{display:flex;gap:9px}
-button{
-  cursor:pointer;
-  border:0;
-  border-radius:9px;
-  padding:11px 15px;
-  font-weight:600;
-  font-size:14px;
-}
+button{cursor:pointer;border:0;border-radius:9px;padding:11px 15px;font-weight:600;font-size:14px}
 button:disabled{opacity:.5;cursor:not-allowed}
 .lang{background:var(--accent);color:var(--primary)}
 .login,.primary-button{background:var(--primary);color:white}
-nav{
-  display:flex;
-  gap:8px;
-  padding:12px 6%;
-  background:white;
-  border-bottom:1px solid var(--border);
-  overflow-x:auto;
-}
-nav button{
-  background:transparent;
-  color:var(--muted);
-  white-space:nowrap;
-}
-nav button.active,nav button:hover{
-  background:var(--accent);
-  color:var(--primary);
-}
-main{
-  max-width:1150px;
-  margin:auto;
-  padding:35px 22px;
-}
-.hero{
-  background:linear-gradient(120deg,#123e59,#176b87);
-  color:white;
-  border-radius:20px;
-  padding:45px 35px;
-  margin-bottom:30px;
-}
-.hero h1{
-  font-size:clamp(30px,5vw,47px);
-  margin:12px 0;
-}
-.hero p{
-  font-size:17px;
-  line-height:1.7;
-  max-width:650px;
-  color:#e3f1f5;
-}
-.eyebrow{
-  color:#9ce4d5;
-  font-weight:bold;
-  letter-spacing:2px;
-  font-size:12px;
-}
+nav{display:flex;gap:8px;padding:12px 6%;background:white;border-bottom:1px solid var(--border);overflow-x:auto}
+nav button{background:transparent;color:var(--muted);white-space:nowrap}
+nav button.active,nav button:hover{background:var(--accent);color:var(--primary)}
+main{max-width:1150px;margin:auto;padding:35px 22px}
+.hero{background:linear-gradient(120deg,#123e59,#176b87);color:white;border-radius:20px;padding:45px 35px;margin-bottom:30px}
+.hero h1{font-size:clamp(30px,5vw,47px);margin:12px 0}
+.hero p{font-size:17px;line-height:1.7;max-width:650px;color:#e3f1f5}
+.eyebrow{color:#9ce4d5;font-weight:bold;letter-spacing:2px;font-size:12px}
 .section-title{margin:20px 0}
-.section-title p{
-  color:var(--muted);
-  line-height:1.6;
-}
-.cards{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:17px;
-}
-.card{
-  background:white;
-  border:1px solid var(--border);
-  border-radius:15px;
-  padding:22px;
-}
+.section-title p{color:var(--muted);line-height:1.6}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px}
+.card{background:white;border:1px solid var(--border);border-radius:15px;padding:22px}
 .card .symbol{font-size:29px}
 .card h3{margin:13px 0 8px}
-.card p{
-  color:var(--muted);
-  line-height:1.55;
-  font-size:14px;
-}
-.card button{
-  background:var(--accent);
-  color:var(--primary);
-  margin-top:8px;
-}
-.stats{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
-  gap:13px;
-  margin:25px 0;
-}
-.stat{
-  background:white;
-  border:1px solid var(--border);
-  border-radius:13px;
-  padding:18px;
-}
-.stat strong{
-  display:block;
-  font-size:25px;
-  color:var(--primary);
-  margin-bottom:5px;
-}
+.card p{color:var(--muted);line-height:1.55;font-size:14px}
+.card button{background:var(--accent);color:var(--primary);margin-top:8px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:13px;margin:25px 0}
+.stat{background:white;border:1px solid var(--border);border-radius:13px;padding:18px}
+.stat strong{display:block;font-size:25px;color:var(--primary);margin-bottom:5px}
 .stat span{font-size:13px;color:var(--muted)}
-.panel{
-  background:white;
-  border:1px solid var(--border);
-  border-radius:15px;
-  padding:24px;
-  margin-top:20px;
-}
+.panel{background:white;border:1px solid var(--border);border-radius:15px;padding:24px;margin-top:20px}
 .free-tag{color:var(--success);font-weight:bold}
-.secondary-button{
-  background:var(--accent);
-  color:var(--primary);
-}
-.notice{
-  background:white;
-  border:1px solid var(--border);
-  padding:20px;
-  border-radius:13px;
-  margin-top:25px;
-  color:var(--muted);
-  line-height:1.6;
-}
-.empty{
-  text-align:center;
-  padding:35px 20px;
-  background:#f7fafc;
-  border:1px dashed #cbd6df;
-  border-radius:12px;
-  color:var(--muted);
-  line-height:1.7;
-}
-.back-button{
-  background:#eaf0f5;
-  color:var(--primary);
-  margin-bottom:15px;
-}
+.secondary-button{background:var(--accent);color:var(--primary)}
+.notice{background:white;border:1px solid var(--border);padding:20px;border-radius:13px;margin-top:25px;color:var(--muted);line-height:1.6}
+.empty{text-align:center;padding:35px 20px;background:#f7fafc;border:1px dashed #cbd6df;border-radius:12px;color:var(--muted);line-height:1.7}
+.back-button{background:#eaf0f5;color:var(--primary);margin-bottom:15px}
 .year-section{margin:30px 0}
-.year-heading{
-  background:#eaf2f6;
-  border-left:5px solid var(--primary);
-  border-radius:10px;
-  padding:17px 20px;
-  margin-bottom:20px;
-}
+.year-heading{background:#eaf2f6;border-left:5px solid var(--primary);border-radius:10px;padding:17px 20px;margin-bottom:20px}
 .year-heading h3{margin:0;color:var(--primary-dark)}
 .semester-section{margin:22px 0}
-.semester-heading{
-  margin-bottom:14px;
-  color:var(--primary-dark);
-  font-size:18px;
-}
-.course-card{
-  display:flex;
-  flex-direction:column;
-  min-height:205px;
-}
+.semester-heading{margin-bottom:14px;color:var(--primary-dark);font-size:18px}
+.course-card{display:flex;flex-direction:column;min-height:205px}
 .course-card h3{font-size:17px;line-height:1.4}
 .course-card p{flex-grow:1}
 .course-card button{width:100%}
 .course-symbol{font-size:25px}
-.topic-card{
-  display:flex;
-  flex-direction:column;
-  gap:10px;
-  border:1px solid var(--border);
-  border-radius:13px;
-  padding:19px;
-  background:#fff;
-}
+.topic-card{display:flex;flex-direction:column;gap:10px;border:1px solid var(--border);border-radius:13px;padding:19px;background:#fff}
 .topic-card p{color:var(--muted);line-height:1.5;margin:0}
 .topic-card button{align-self:flex-start}
-.topic-count{
-  color:var(--primary);
-  font-weight:700;
-  font-size:15px;
-}
+.topic-count{font-weight:700;color:var(--primary)}
 .quiz-wrap{margin-top:20px}
-.quiz-meta{
-  display:flex;
-  justify-content:space-between;
-  gap:12px;
-  flex-wrap:wrap;
-  color:var(--muted);
-  font-size:14px;
-  margin-bottom:12px;
-}
-.quiz-progress{
-  height:8px;
-  background:#e8eef3;
-  border-radius:20px;
-  overflow:hidden;
-  margin-bottom:20px;
-}
-.quiz-progress span{
-  display:block;
-  height:100%;
-  background:var(--primary);
-  transition:width .2s ease;
-}
-.quiz-question{
-  font-size:18px;
-  line-height:1.6;
-  font-weight:700;
-  margin:12px 0 20px;
-}
-.answer-option{
-  display:block;
-  width:100%;
-  text-align:left;
-  background:#f7fafc;
-  color:var(--text);
-  border:1px solid var(--border);
-  margin:10px 0;
-  padding:14px 16px;
-  line-height:1.45;
-}
-.answer-option:hover:not(:disabled){
-  border-color:var(--primary);
-  background:#eef7f8;
-}
-.answer-option.correct{
-  border-color:var(--success);
-  background:#eaf7f0;
-  color:#145c3d;
-}
-.answer-option.wrong{
-  border-color:#bd4b4b;
-  background:#fff0f0;
-  color:#8d2929;
-}
-.answer-feedback{
-  border-radius:10px;
-  padding:14px;
-  margin-top:16px;
-  line-height:1.5;
-  background:#f1f6fa;
-}
+.quiz-meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:14px;margin-bottom:12px}
+.quiz-progress{height:8px;background:#e8eef3;border-radius:20px;overflow:hidden;margin-bottom:20px}
+.quiz-progress span{display:block;height:100%;background:var(--primary);transition:width .2s ease}
+.quiz-question{font-size:18px;line-height:1.6;font-weight:700;margin:12px 0 20px}
+.answer-option{display:block;width:100%;text-align:left;background:#f7fafc;color:var(--text);border:1px solid var(--border);margin:10px 0;padding:14px 16px;line-height:1.45}
+.answer-option:hover:not(:disabled){border-color:var(--primary);background:#eef7f8}
+.answer-option.correct{border-color:var(--success);background:#eaf7f0;color:#145c3d}
+.answer-option.wrong{border-color:#bd4b4b;background:#fff0f0;color:#8d2929}
+.answer-feedback{border-radius:10px;padding:14px;margin-top:16px;line-height:1.5;background:#f1f6fa}
 .answer-feedback.correct{background:#eaf7f0;color:#145c3d}
 .answer-feedback.wrong{background:#fff0f0;color:#8d2929}
-.quiz-actions{
-  display:flex;
-  gap:10px;
-  flex-wrap:wrap;
-  margin-top:18px;
-}
+.quiz-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
 .quiz-result{text-align:center;padding:24px 12px}
-.quiz-result strong{
-  display:block;
-  font-size:34px;
-  color:var(--primary);
-  margin:12px;
-}
-footer{
-  text-align:center;
-  padding:30px;
-  color:var(--muted);
-  font-size:13px;
-}
+.quiz-result strong{display:block;font-size:34px;color:var(--primary);margin:12px}
+footer{text-align:center;padding:30px;color:var(--muted);font-size:13px}
 [hidden]{display:none!important}
 @media(max-width:600px){
-  header{padding:15px 5%}
-  main{padding:25px 16px}
-  .hero{padding:30px 22px}
-  .panel{padding:18px}
-  .course-card{min-height:unset}
+header{padding:15px 5%}
+main{padding:25px 16px}
+.hero{padding:30px 22px}
+.panel{padding:18px}
+.course-card{min-height:unset}
 }
 </style>
 </head>
@@ -320,20 +101,15 @@ footer{
   <div class="logo">FİZYYO<span>BANKA</span></div>
   <div class="actions">
     <button class="lang" id="languageButton">EN</button>
-    <button class="login" id="loginButton"
-      data-tr="Giriş Yap" data-en="Log In">Giriş Yap</button>
+    <button class="login" id="loginButton" data-tr="Giriş Yap" data-en="Log In">Giriş Yap</button>
   </div>
 </header>
 
 <nav id="navigation">
-  <button class="active" data-page="home"
-    data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</button>
-  <button data-page="courses"
-    data-tr="Dersler" data-en="Subjects">Dersler</button>
-  <button data-page="exams"
-    data-tr="Soru Bankası" data-en="Question Bank">Soru Bankası</button>
-  <button data-page="profile"
-    data-tr="Profilim" data-en="My Profile">Profilim</button>
+  <button class="active" data-page="home" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</button>
+  <button data-page="courses" data-tr="Dersler" data-en="Subjects">Dersler</button>
+  <button data-page="exams" data-tr="Soru Bankası" data-en="Question Bank">Soru Bankası</button>
+  <button data-page="profile" data-tr="Profilim" data-en="My Profile">Profilim</button>
 </nav>
 
 <main>
@@ -341,103 +117,50 @@ footer{
 <section id="home">
   <div class="hero">
     <div class="eyebrow">PHYSIOTHERAPY • REHABILITATION • QUESTION BANK</div>
-    <h1 data-tr="Bilgini test et, sınavlarına hazırlan."
-        data-en="Test your knowledge and prepare for your exams.">
-      Bilgini test et, sınavlarına hazırlan.
-    </h1>
-    <p data-tr="Fizyoterapi ve rehabilitasyon öğrencileri için ücretsiz soru bankası ve sınav hazırlık platformu."
-       data-en="A free question bank and exam preparation platform for physiotherapy students.">
-      Fizyoterapi ve rehabilitasyon öğrencileri için ücretsiz soru bankası ve sınav hazırlık platformu.
-    </p>
-    <button class="login" data-go="courses"
-      data-tr="Dersleri İncele" data-en="Explore Subjects">
-      Dersleri İncele
-    </button>
+    <h1 data-tr="Bilgini test et, sınavlarına hazırlan." data-en="Test your knowledge and prepare for your exams.">Bilgini test et, sınavlarına hazırlan.</h1>
+    <p data-tr="Fizyoterapi ve rehabilitasyon öğrencileri için ücretsiz soru bankası ve sınav hazırlık platformu." data-en="A free question bank and exam preparation platform for physiotherapy students.">Fizyoterapi ve rehabilitasyon öğrencileri için ücretsiz soru bankası ve sınav hazırlık platformu.</p>
+    <button class="login" data-go="courses" data-tr="Dersleri İncele" data-en="Explore Subjects">Dersleri İncele</button>
   </div>
 
   <div class="section-title">
-    <h2 data-tr="FİZYYOBANKA'ya Hoş Geldin"
-        data-en="Welcome to FİZYYOBANKA">
-      FİZYYOBANKA'ya Hoş Geldin
-    </h2>
-    <p data-tr="Öğrenmenin, tekrar etmenin ve kendini sınamanın yeni yolu."
-       data-en="A new way to learn, revise and test yourself.">
-      Öğrenmenin, tekrar etmenin ve kendini sınamanın yeni yolu.
-    </p>
+    <h2 data-tr="FİZYYOBANKA'ya Hoş Geldin" data-en="Welcome to FİZYYOBANKA">FİZYYOBANKA'ya Hoş Geldin</h2>
+    <p data-tr="Öğrenmenin, tekrar etmenin ve kendini sınamanın yeni yolu." data-en="A new way to learn, revise and test yourself.">Öğrenmenin, tekrar etmenin ve kendini sınamanın yeni yolu.</p>
   </div>
 
   <div class="stats">
-    <div class="stat">
-      <strong>41</strong>
-      <span data-tr="Ders" data-en="Subjects">Ders</span>
-    </div>
-    <div class="stat">
-      <strong data-tr="Konu bazlı" data-en="Topic-based">Konu bazlı</strong>
-      <span data-tr="İçeriğe göre değişen soru sayısı"
-            data-en="Question counts vary by content">
-        İçeriğe göre değişen soru sayısı
-      </span>
-    </div>
-    <div class="stat">
-      <strong>%100</strong>
-      <span data-tr="Tamamen ücretsiz"
-            data-en="Completely free">
-        Tamamen ücretsiz
-      </span>
-    </div>
+    <div class="stat"><strong>41</strong><span data-tr="Ders" data-en="Subjects">Ders</span></div>
+    <div class="stat"><strong data-tr="Konu bazlı" data-en="Topic-based">Konu bazlı</strong><span data-tr="İçeriğe göre değişen soru sayısı" data-en="Question counts vary by content">İçeriğe göre değişen soru sayısı</span></div>
+    <div class="stat"><strong>%100</strong><span data-tr="Tamamen ücretsiz" data-en="Completely free">Tamamen ücretsiz</span></div>
   </div>
 
   <div class="cards">
     <div class="card">
       <div class="symbol">📚</div>
       <h3 data-tr="Ders Bazlı Çalışma" data-en="Subject-Based Study">Ders Bazlı Çalışma</h3>
-      <p data-tr="İstediğin dersi ve konuyu seçerek sorulara ulaş."
-         data-en="Choose a subject and topic to access questions.">
-        İstediğin dersi ve konuyu seçerek sorulara ulaş.
-      </p>
+      <p data-tr="İstediğin dersi ve konuyu seçerek sorulara ulaş." data-en="Choose a subject and topic to access questions.">İstediğin dersi ve konuyu seçerek sorulara ulaş.</p>
     </div>
     <div class="card">
       <div class="symbol">📊</div>
       <h3 data-tr="Gelişimini Takip Et" data-en="Track Your Progress">Gelişimini Takip Et</h3>
-      <p data-tr="Doğru ve yanlış cevaplarını takip ederek gelişimini gör."
-         data-en="Track your correct and incorrect answers to monitor your progress.">
-        Doğru ve yanlış cevaplarını takip ederek gelişimini gör.
-      </p>
+      <p data-tr="Doğru ve yanlış cevaplarını takip ederek gelişimini gör." data-en="Track your correct and incorrect answers to monitor your progress.">Doğru ve yanlış cevaplarını takip ederek gelişimini gör.</p>
     </div>
   </div>
 </section>
 
 <section id="courses" hidden>
   <div class="section-title">
-    <h2 data-tr="Fizyoterapi ve Rehabilitasyon Müfredatı"
-        data-en="Physiotherapy and Rehabilitation Curriculum">
-      Fizyoterapi ve Rehabilitasyon Müfredatı
-    </h2>
-    <p data-tr="Sınıfını ve dönemini seçerek çalışmak istediğin derse ulaş."
-       data-en="Choose your year and semester to find the subject you want to study.">
-      Sınıfını ve dönemini seçerek çalışmak istediğin derse ulaş.
-    </p>
+    <h2 data-tr="Fizyoterapi ve Rehabilitasyon Müfredatı" data-en="Physiotherapy and Rehabilitation Curriculum">Fizyoterapi ve Rehabilitasyon Müfredatı</h2>
+    <p data-tr="Sınıfını ve dönemini seçerek çalışmak istediğin derse ulaş." data-en="Choose your year and semester to find the subject you want to study.">Sınıfını ve dönemini seçerek çalışmak istediğin derse ulaş.</p>
   </div>
   <div id="courseList"></div>
-  <div class="notice"
-    data-tr="Bu müfredat, belirlenen 41 dersten oluşan başlangıç listesidir. Derslerin konu içerikleri daha sonra eklenecektir."
-    data-en="This curriculum contains the initial list of 41 subjects. The topics for each subject will be added later.">
-    Bu müfredat, belirlenen 41 dersten oluşan başlangıç listesidir. Derslerin konu içerikleri daha sonra eklenecektir.
-  </div>
+  <div class="notice" data-tr="Bu müfredat, belirlenen 41 dersten oluşan başlangıç listesidir. Derslerin konu içerikleri daha sonra eklenecektir." data-en="This curriculum contains the initial list of 41 subjects. The topics for each subject will be added later.">Bu müfredat, belirlenen 41 dersten oluşan başlangıç listesidir. Derslerin konu içerikleri daha sonra eklenecektir.</div>
 </section>
 
 <section id="courseDetail" hidden>
-  <button class="back-button" data-go="courses"
-    data-tr="← Derslere Dön" data-en="← Back to Subjects">
-    ← Derslere Dön
-  </button>
+  <button class="back-button" data-go="courses" data-tr="← Derslere Dön" data-en="← Back to Subjects">← Derslere Dön</button>
   <div class="section-title">
     <h2 id="courseTitle">Ders</h2>
-    <p id="courseSubtitle"
-       data-tr="Bu dersin konu başlıkları"
-       data-en="Topics in this subject">
-      Bu dersin konu başlıkları
-    </p>
+    <p id="courseSubtitle" data-tr="Bu ders için soru bankası" data-en="Question bank for this subject">Bu ders için soru bankası</p>
   </div>
   <div id="courseContent"></div>
 </section>
@@ -445,62 +168,36 @@ footer{
 <section id="exams" hidden>
   <div class="section-title">
     <h2 data-tr="Soru Bankası" data-en="Question Bank">Soru Bankası</h2>
-    <p data-tr="Derslerini seçerek soru çözmeye hazırlan."
-       data-en="Choose your subjects and get ready to practice.">
-      Derslerini seçerek soru çözmeye hazırlan.
-    </p>
+    <p data-tr="Derslerini seçerek soru çözmeye hazırlan." data-en="Choose your subjects and get ready to practice.">Derslerini seçerek soru çözmeye hazırlan.</p>
   </div>
   <div class="empty">
     <div style="font-size:35px">📝</div>
-    <h3 data-tr="Soru bankası hazırlanıyor."
-        data-en="Question bank is being prepared.">
-      Soru bankası hazırlanıyor.
-    </h3>
-    <p data-tr="Hazırlanan sorular ders ve konu başlıklarına göre burada listelenecek."
-       data-en="Prepared questions will be listed here by subject and topic.">
-      Hazırlanan sorular ders ve konu başlıklarına göre burada listelenecek.
-    </p>
-    <button class="primary-button" data-go="courses"
-      data-tr="Dersleri Gör" data-en="View Subjects">
-      Dersleri Gör
-    </button>
+    <h3 data-tr="Soru bankası hazırlanıyor." data-en="Question bank is being prepared.">Soru bankası hazırlanıyor.</h3>
+    <p data-tr="Hazırlanan sorular ders ve konu başlıklarına göre burada listelenecek." data-en="Prepared questions will be listed here by subject and topic.">Hazırlanan sorular ders ve konu başlıklarına göre burada listelenecek.</p>
+    <button class="primary-button" data-go="courses" data-tr="Dersleri Gör" data-en="View Subjects">Dersleri Gör</button>
   </div>
 </section>
 
 <section id="profile" hidden>
   <div class="section-title">
     <h2 data-tr="Profilim" data-en="My Profile">Profilim</h2>
-    <p data-tr="Kişisel çalışma alanın ve ilerleme takibin."
-       data-en="Your personal study space and progress tracking.">
-      Kişisel çalışma alanın ve ilerleme takibin.
-    </p>
+    <p data-tr="Kişisel çalışma alanın ve ilerleme takibin." data-en="Your personal study space and progress tracking.">Kişisel çalışma alanın ve ilerleme takibin.</p>
   </div>
   <div class="empty">
     <div style="font-size:35px">👤</div>
-    <h3 data-tr="Henüz giriş yapılmadı."
-        data-en="You are not logged in yet.">
-      Henüz giriş yapılmadı.
-    </h3>
-    <p data-tr="Kullanıcı hesabı ve kişisel ilerleme sistemi sonraki geliştirme aşamasında eklenecek."
-       data-en="User accounts and personal progress tracking will be added in a later development stage.">
-      Kullanıcı hesabı ve kişisel ilerleme sistemi sonraki geliştirme aşamasında eklenecek.
-    </p>
-    <button class="primary-button" id="profileLogin"
-      data-tr="Giriş Yap" data-en="Log In">Giriş Yap</button>
+    <h3 data-tr="Henüz giriş yapılmadı." data-en="You are not logged in yet.">Henüz giriş yapılmadı.</h3>
+    <p data-tr="Kullanıcı hesabı ve kişisel ilerleme sistemi sonraki geliştirme aşamasında eklenecek." data-en="User accounts and personal progress tracking will be added in a later development stage.">Kullanıcı hesabı ve kişisel ilerleme sistemi sonraki geliştirme aşamasında eklenecek.</p>
+    <button class="primary-button" id="profileLogin" data-tr="Giriş Yap" data-en="Log In">Giriş Yap</button>
   </div>
 </section>
 
-<div class="notice"
- data-tr="FİZYYOBANKA, fizyoterapi ve rehabilitasyon alanında eğitim ve sınav hazırlığı amacıyla geliştirilmektedir. Platformdaki sorular profesyonel klinik değerlendirmenin yerine geçmez."
- data-en="FİZYYOBANKA is designed for education and exam preparation in physiotherapy and rehabilitation. Questions on the platform do not replace professional clinical assessment.">
- FİZYYOBANKA, fizyoterapi ve rehabilitasyon alanında eğitim ve sınav hazırlığı amacıyla geliştirilmektedir. Platformdaki sorular profesyonel klinik değerlendirmenin yerine geçmez.
+<div class="notice" data-tr="FİZYYOBANKA, fizyoterapi ve rehabilitasyon alanında eğitim ve sınav hazırlığı amacıyla geliştirilmektedir. Platformdaki sorular profesyonel klinik değerlendirmenin yerine geçmez." data-en="FİZYYOBANKA is designed for education and exam preparation in physiotherapy and rehabilitation. Questions on the platform do not replace professional clinical assessment.">
+FİZYYOBANKA, fizyoterapi ve rehabilitasyon alanında eğitim ve sınav hazırlığı amacıyla geliştirilmektedir. Platformdaki sorular profesyonel klinik değerlendirmenin yerine geçmez.
 </div>
 
 </main>
 
-<footer>
-© 2026 FİZYYOBANKA · Test Your Knowledge
-</footer>
+<footer>© 2026 FİZYYOBANKA · Test Your Knowledge</footer>
 
 <script>
 let language = "tr";
@@ -510,199 +207,138 @@ let quizScore = 0;
 let quizAnswered = false;
 let quizFinished = false;
 
+/* ANATOMİYE GİRİŞ SORULARI – 36 SORU */
 const anatomyQuestions = [
-{
-q:"Vücut yapılarını çıplak gözle görülebilecek büyüklükte inceleyen anatomi dalı hangisidir?",
-o:["Mikroskobik anatomi","Makroskopik anatomi","Histoloji","Sitoloji"],a:1
-},
-{
-q:"Vücudu organ sistemlerine göre inceleyen anatomi dalı hangisidir?",
-o:["Sistematik anatomi","Topografik anatomi","Fonksiyonel anatomi","Karşılaştırmalı anatomi"],a:0
-},
-{
-q:"Vücudu eşit sağ ve sol iki yarıma ayıran düzlem hangisidir?",
-o:["Planum frontale","Planum horizontale","Planum sagittale","Planum medianum"],a:3
-},
-{
-q:"Baş ile ayaklar arasında uzanan dikey eksenin adı nedir?",
-o:["Axis sagittalis","Axis verticalis","Axis transversalis","Axis lateralis"],a:1
-},
-{
-q:"Anatomik pozisyonda avuç içleri hangi yöne bakar?",
-o:["Arkaya","Aşağıya","Öne","İçe"],a:2
-},
-{
-q:"Anatomik terminolojide vücudun dış yan tarafını ifade eden terim hangisidir?",
-o:["Medialis","Proximalis","Lateralis","Distalis"],a:2
-},
-{
-q:"Planum horizontale (transversum) vücudu hangi yönde iki bölüme ayırır?",
-o:["Ön ve arka","Sağ ve sol","Üst ve alt","İç ve dış"],a:2
-},
-{
-q:"Anatomik terminolojinin temel ilkelerinden biri aşağıdakilerden hangisidir?",
-o:["Her anatomik yapının birden fazla isminin olması","Terimlerin mümkün olduğunca uzun olması","Terimlerin yorum farklılığına yol açması","Her anatomik yapının yalnızca bir isminin olması"],a:3
-},
-{
-q:"Mikroskobik anatomi hangi yapıları inceler?",
-o:["Yalnızca kemikleri","Mikroskop yardımıyla görülebilen yapıları","Yalnızca organların dış görünüşünü","Vücudun hareketlerini"],a:1
-},
-{
-q:"Dokuları inceleyen bilim dalı hangisidir?",
-o:["Sitoloji","Histoloji","Embriyoloji","Osteoloji"],a:1
-},
-{
-q:"Hücreleri ve dokuları oluşturan temel elemanları inceleyen bilim dalı hangisidir?",
-o:["Sitoloji","Histoloji","Topografik anatomi","Cerrahi anatomi"],a:0
-},
-{
-q:"Vücudu belirli bölgelerine ayırarak inceleyen anatomi dalı hangisidir?",
-o:["Sistematik anatomi","Fonksiyonel anatomi","Topografik anatomi","Karşılaştırmalı anatomi"],a:2
-},
-{
-q:"Anatomik yapıların işlevleri ve birbirleriyle olan fonksiyonel ilişkilerini inceleyen dal hangisidir?",
-o:["Fonksiyonel anatomi","Patolojik anatomi","Yüzeyel anatomi","Artistik anatomi"],a:0
-},
-{
-q:"İnsan vücudundaki yapısal özellikleri diğer hayvan gruplarıyla karşılaştıran anatomi dalı hangisidir?",
-o:["Klinik anatomi","Karşılaştırmalı anatomi","Cerrahi anatomi","Mikroskobik anatomi"],a:1
-},
-{
-q:"Hastalıkların anatomik yapılarda meydana getirdiği değişikliklerle ilgilenen anatomi dalı hangisidir?",
-o:["Patolojik anatomi","Yüzeyel anatomi","Sistematik anatomi","Artistik anatomi"],a:0
-},
-{
-q:"Anatomik yapıların cerrahi işlemler açısından incelenmesi hangi anatomi dalıyla ilişkilidir?",
-o:["Gelişim anatomisi","Cerrahi anatomi","Karşılaştırmalı anatomi","Sitoloji"],a:1
-},
-{
-q:"Vücudun dış yüzeyinden belirlenebilen anatomik yapıları inceleyen anatomi dalı hangisidir?",
-o:["Yüzeyel anatomi","Histoloji","Embriyoloji","Patolojik anatomi"],a:0
-},
-{
-q:"Klinik uygulamalarla ilişkili anatomik bilgileri ele alan anatomi dalı hangisidir?",
-o:["Artistik anatomi","Klinik anatomi","Karşılaştırmalı anatomi","Sitoloji"],a:1
-},
-{
-q:"Rembrandt'ın anatomi konulu eserinin adı aşağıdakilerden hangisidir?",
-o:["Vitruvian Man","The Anatomy Lesson of Dr. Nicolas Tulp","De humani corporis fabrica","The Human Body"],a:1
-},
-{
-q:"Superior teriminin karşıtı hangisidir?",
-o:["Anterior","Inferior","Proximalis","Lateralis"],a:1
-},
-{
-q:"Anterior terimi hangi yönü ifade eder?",
-o:["Arka","Ön","Alt","Dış yan"],a:1
-},
-{
-q:"Posterior teriminin anlamı hangisidir?",
-o:["Ön tarafta","Üst tarafta","Arka tarafta","Merkeze yakın"],a:2
-},
-{
-q:"Cranialis terimi hangi bölgeyle ilişkilidir?",
-o:["Kuyruk","Kafa","Karın","Sırt"],a:1
-},
-{
-q:"Caudalis terimi aşağıdakilerden hangisini ifade eder?",
-o:["Kafa ile ilgili","Kuyruk ile ilgili","Ön tarafla ilgili","Dış yanla ilgili"],a:1
-},
-{
-q:"Bir anatomik yapının vücudun başlangıç noktasına yakın olduğunu belirtmek için hangi terim kullanılır?",
-o:["Distalis","Lateralis","Proximalis","Inferior"],a:2
-},
-{
-q:"Distalis teriminin anlamı hangisidir?",
-o:["Merkeze yakın","Başlangıca yakın","Merkezden veya başlangıçtan uzak","Vücudun ön tarafında"],a:2
-},
-{
-q:"Dexter terimi hangi tarafı belirtir?",
-o:["Sol","Sağ","Ön","Arka"],a:1
-},
-{
-q:"Sinister teriminin anlamı aşağıdakilerden hangisidir?",
-o:["Sağ","Sol","Üst","Alt"],a:1
-},
-{
-q:"Dorsalis terimi hangi bölgeyle ilişkilidir?",
-o:["Karın","Sırt","Baş","Boyun"],a:1
-},
-{
-q:"Ventralis terimi hangi bölgeyi ifade eder?",
-o:["Sırt","Karın","Baş","El"],a:1
-},
-{
-q:"İnsan vücudunun baş bölümünün anatomik adı hangisidir?",
-o:["Collum","Caput","Truncus","Manus"],a:1
-},
-{
-q:"Boyun bölgesinin anatomik adı aşağıdakilerden hangisidir?",
-o:["Collum","Caput","Femur","Crus"],a:0
-},
-{
-q:"Cavitas thoracis hangi anatomik boşluğu ifade eder?",
-o:["Karın boşluğu","Göğüs boşluğu","Kafatası boşluğu","Pelvis boşluğu"],a:1
-},
-{
-q:"Cavitas abdominalis hangi bölgeyi ifade eder?",
-o:["Göğüs boşluğu","Karın boşluğu","El bölgesi","Ayak bölgesi"],a:1
-},
-{
-q:"Aşağıdakilerden hangisi membrum superior bölümünde yer alır?",
-o:["Femur","Crus","Antebrachium","Pedis"],a:2
-},
-{
-q:"Aşağıdaki eşleştirmelerden hangisi doğrudur?",
-o:["Manus – Ayak","Pedis – El","Brachium – Kol","Collum – Gövde"],a:2
-}
+{q:"Vücut yapılarını çıplak gözle görülebilecek büyüklükte inceleyen anatomi dalı hangisidir?",o:["Mikroskobik anatomi","Makroskopik anatomi","Histoloji","Sitoloji"],a:1},
+{q:"Vücudu organ sistemlerine göre inceleyen anatomi dalı hangisidir?",o:["Sistematik anatomi","Topografik anatomi","Fonksiyonel anatomi","Karşılaştırmalı anatomi"],a:0},
+{q:"Vücudu eşit sağ ve sol iki yarıma ayıran düzlem hangisidir?",o:["Planum frontale","Planum horizontale","Planum sagittale","Planum medianum"],a:3},
+{q:"Baş ile ayaklar arasında uzanan dikey eksenin adı nedir?",o:["Axis sagittalis","Axis verticalis","Axis transversalis","Axis lateralis"],a:1},
+{q:"Anatomik pozisyonda avuç içleri hangi yöne bakar?",o:["Arkaya","Aşağıya","Öne","İçe"],a:2},
+{q:"Anatomik terminolojide vücudun dış yan tarafını ifade eden terim hangisidir?",o:["Medialis","Proximalis","Lateralis","Distalis"],a:2},
+{q:"Planum horizontale (transversum) vücudu hangi yönde iki bölüme ayırır?",o:["Ön ve arka","Sağ ve sol","Üst ve alt","İç ve dış"],a:2},
+{q:"Anatomik terminolojinin temel ilkelerinden biri aşağıdakilerden hangisidir?",o:["Her anatomik yapının birden fazla isminin olması","Terimlerin mümkün olduğunca uzun olması","Terimlerin yorum farklılığına yol açması","Her anatomik yapının yalnızca bir isminin olması"],a:3},
+{q:"Mikroskobik anatomi hangi yapıları inceler?",o:["Yalnızca kemikleri","Mikroskop yardımıyla görülebilen yapıları","Yalnızca organların dış görünüşünü","Vücudun hareketlerini"],a:1},
+{q:"Dokuları inceleyen bilim dalı hangisidir?",o:["Sitoloji","Histoloji","Embriyoloji","Osteoloji"],a:1},
+{q:"Hücreleri ve dokuları oluşturan temel elemanları inceleyen bilim dalı hangisidir?",o:["Sitoloji","Histoloji","Topografik anatomi","Cerrahi anatomi"],a:0},
+{q:"Vücudu belirli bölgelerine ayırarak inceleyen anatomi dalı hangisidir?",o:["Sistematik anatomi","Fonksiyonel anatomi","Topografik anatomi","Karşılaştırmalı anatomi"],a:2},
+{q:"Anatomik yapıların işlevleri ve birbirleriyle olan fonksiyonel ilişkilerini inceleyen dal hangisidir?",o:["Fonksiyonel anatomi","Patolojik anatomi","Yüzeyel anatomi","Artistik anatomi"],a:0},
+{q:"İnsan vücudundaki yapısal özellikleri diğer hayvan gruplarıyla karşılaştıran anatomi dalı hangisidir?",o:["Klinik anatomi","Karşılaştırmalı anatomi","Cerrahi anatomi","Mikroskobik anatomi"],a:1},
+{q:"Hastalıkların anatomik yapılarda meydana getirdiği değişikliklerle ilgilenen anatomi dalı hangisidir?",o:["Patolojik anatomi","Yüzeyel anatomi","Sistematik anatomi","Artistik anatomi"],a:0},
+{q:"Anatomik yapıların cerrahi işlemler açısından incelenmesi hangi anatomi dalıyla ilişkilidir?",o:["Gelişim anatomisi","Cerrahi anatomi","Karşılaştırmalı anatomi","Sitoloji"],a:1},
+{q:"Vücudun dış yüzeyinden belirlenebilen anatomik yapıları inceleyen anatomi dalı hangisidir?",o:["Yüzeyel anatomi","Histoloji","Embriyoloji","Patolojik anatomi"],a:0},
+{q:"Klinik uygulamalarla ilişkili anatomik bilgileri ele alan anatomi dalı hangisidir?",o:["Artistik anatomi","Klinik anatomi","Karşılaştırmalı anatomi","Sitoloji"],a:1},
+{q:"Rembrandt'ın anatomi konulu eserinin adı aşağıdakilerden hangisidir?",o:["Vitruvian Man","The Anatomy Lesson of Dr. Nicolas Tulp","De humani corporis fabrica","The Human Body"],a:1},
+{q:"Superior teriminin karşıtı hangisidir?",o:["Anterior","Inferior","Proximalis","Lateralis"],a:1},
+{q:"Anterior terimi hangi yönü ifade eder?",o:["Arka","Ön","Alt","Dış yan"],a:1},
+{q:"Posterior teriminin anlamı hangisidir?",o:["Ön tarafta","Üst tarafta","Arka tarafta","Merkeze yakın"],a:2},
+{q:"Cranialis terimi hangi bölgeyle ilişkilidir?",o:["Kuyruk","Kafa","Karın","Sırt"],a:1},
+{q:"Caudalis terimi aşağıdakilerden hangisini ifade eder?",o:["Kafa ile ilgili","Kuyruk ile ilgili","Ön tarafla ilgili","Dış yanla ilgili"],a:1},
+{q:"Bir anatomik yapının vücudun başlangıç noktasına yakın olduğunu belirtmek için hangi terim kullanılır?",o:["Distalis","Lateralis","Proximalis","Inferior"],a:2},
+{q:"Distalis teriminin anlamı hangisidir?",o:["Merkeze yakın","Başlangıca yakın","Merkezden veya başlangıçtan uzak","Vücudun ön tarafında"],a:2},
+{q:"Dexter terimi hangi tarafı belirtir?",o:["Sol","Sağ","Ön","Arka"],a:1},
+{q:"Sinister teriminin anlamı aşağıdakilerden hangisidir?",o:["Sağ","Sol","Üst","Alt"],a:1},
+{q:"Dorsalis terimi hangi bölgeyle ilişkilidir?",o:["Karın","Sırt","Baş","Boyun"],a:1},
+{q:"Ventralis terimi hangi bölgeyi ifade eder?",o:["Sırt","Karın","Baş","El"],a:1},
+{q:"İnsan vücudunun baş bölümünün anatomik adı hangisidir?",o:["Collum","Caput","Truncus","Manus"],a:1},
+{q:"Boyun bölgesinin anatomik adı aşağıdakilerden hangisidir?",o:["Collum","Caput","Femur","Crus"],a:0},
+{q:"Cavitas thoracis hangi anatomik boşluğu ifade eder?",o:["Karın boşluğu","Göğüs boşluğu","Kafatası boşluğu","Pelvis boşluğu"],a:1},
+{q:"Cavitas abdominalis hangi bölgeyi ifade eder?",o:["Göğüs boşluğu","Karın boşluğu","El bölgesi","Ayak bölgesi"],a:1},
+{q:"Aşağıdakilerden hangisi membrum superior bölümünde yer alır?",o:["Femur","Crus","Antebrachium","Pedis"],a:2},
+{q:"Aşağıdaki eşleştirmelerden hangisi doğrudur?",o:["Manus – Ayak","Pedis – El","Brachium – Kol","Collum – Gövde"],a:2}
 ];
 
+/* EKLEM GENEL BİLGİLER – 55 SORU */
+const jointQuestions = [
+{q:"Eklemlerin temel fonksiyonu aşağıdakilerden hangisidir?",o:["Kasların kasılmasını sağlamak","Kemikler arasında fonksiyonel bağlantı oluşturmak","Sinir iletimini düzenlemek","Kan hücresi üretmek"],a:1},
+{q:"Eklemleri inceleyen anatomi bilim dalı hangisidir?",o:["Myologia","Neurologia","Arthrologia","Osteologia"],a:2},
+{q:"Yalnızca iki kemiğin eklem yüzlerinin bir araya gelmesiyle oluşan eklem hangisidir?",o:["Articulatio composita","Articulatio simplex","Articulatio fibrosa","Articulatio synovialis"],a:1},
+{q:"İkiden fazla kemiğin eklem yüzlerinin bir araya gelmesiyle oluşan eklem nasıl adlandırılır?",o:["Articulatio simplex","Articulatio plana","Articulatio composita","Articulatio sellaris"],a:2},
+{q:"Articulatio cubiti'nin yapısına katılan eklemler hangi seçenekte doğru verilmiştir?",o:["Art. humero-ulnaris, art. humeroradialis ve art. radio-ulnaris proximalis","Art. humero-ulnaris, art. sternoclavicularis ve art. radiocarpalis","Art. humeroradialis, art. acromioclavicularis ve art. interphalangea","Art. radio-ulnaris proximalis, art. carpometacarpalis ve art. genus"],a:0},
+{q:"Eklemlerin en yaygın kullanılan sınıflandırması hangi özelliğe dayanır?",o:["Kemik sayısına","Eklem yüzlerinin büyüklüğüne","Hareket yeteneklerine","Eklem kapsülünün kalınlığına"],a:2},
+{q:"Hareket yeteneklerine göre eklemler kaç gruba ayrılır?",o:["İki","Üç","Dört","Beş"],a:1},
+{q:"Oynamaz eklemlerin Latince adı hangisidir?",o:["Articulationes cartilagineae","Articulationes synoviales","Articulationes fibrosae","Articulationes planae"],a:2},
+{q:"Yarı oynar eklemlerin fonksiyonel adı hangisidir?",o:["Synarthrosis","Amphiarthrosis","Diarthrosis","Synoviosis"],a:1},
+{q:"Tam hareketli eklemler hangi isimle adlandırılır?",o:["Synarthrosis","Amphiarthrosis","Diarthrosis","Syndesmosis"],a:2},
+{q:"Fibröz eklemlerde kemikler birbirlerine hangi doku aracılığıyla bağlanır?",o:["Hyalin kıkırdak","Fibröz bağ dokusu","Elastik kıkırdak","Sinovyal zar"],a:1},
+{q:"Aşağıdakilerden hangisi fibröz eklem tiplerinden biri değildir?",o:["Syndesmosis","Sutura","Gomphosis","Symphysis"],a:3},
+{q:"Syndesmosis tipi eklemlerde kemikler birbirlerine hangi yapılar aracılığıyla bağlanır?",o:["Fibröz ligamentler veya membranlar","Sinovyal sıvı","Hyalin kıkırdak plaklar","Eklem diskleri"],a:0},
+{q:"Önkol kemikleri arasındaki geniş aralığı dolduran fibröz membran hangisidir?",o:["Membrana synovialis","Membrana interossea antebrachii","Membrana fibrosa","Membrana obturatoria"],a:1},
+{q:"Membrana interossea cruris hangi kemikler arasında bulunur?",o:["Femur ve patella","Tibia ve fibula","Radius ve ulna","Talus ve calcaneus"],a:1},
+{q:"Sutura tipi eklemler hangi anatomik bölgede yaygın olarak görülür?",o:["Omuz kemerinde","Kafatası kemikleri arasında","Diz ekleminde","El bileğinde"],a:1},
+{q:"Sutura tipi eklemlerin farklı isimler almasını belirleyen temel özellik hangisidir?",o:["Eklem kapsülünün kalınlığı","Eklem yapan kemik kenarlarının şekli","Eklem sıvısının miktarı","Kemiklerin uzunluğu"],a:1},
+{q:"Slaytta kafatası kemikleri arasında en sık görülen sutura tipi olarak belirtilen seçenek hangisidir?",o:["Sutura squamosa","Sutura plana","Sutura sagittalis","Sutura serrata"],a:2},
+{q:"Yenidoğanlarda kafatası kemikleri arasında bulunan fibröz bağ dokusuyla örtülü açıklıklara ne ad verilir?",o:["Fonticulus","Acromion","Meniscus","Labrum"],a:0},
+{q:"Bir kemik çıkıntısının başka bir kemikteki oluğa yerleşmesiyle oluşan özel sutura tipi hangisidir?",o:["Sutura plana","Schindylesis","Sutura squamosa","Gomphosis"],a:1},
+{q:"Schindylesis tipi ekleme aşağıdakilerden hangisi örnektir?",o:["Vomer ile rostrum sphenoidale","Tibia ile fibula","Radius ile ulna","Sternum ile clavicula"],a:0},
+{q:"Dişlerin çene kemiklerinin alveolleriyle bağlantısını sağlayan eklem tipi hangisidir?",o:["Syndesmosis","Symphysis","Gomphosis","Synchondrosis"],a:2},
+{q:"Yarı oynar eklemlerin temel özelliği hangisidir?",o:["Tamamen hareketsiz olmaları","Sınırlı hareket yapabilmeleri","Her yönde geniş hareket yapabilmeleri","Eklem boşluğu içermeleri"],a:1},
+{q:"Kıkırdak eklemler içerdikleri kıkırdak tipine göre kaç gruba ayrılır?",o:["İki","Üç","Dört","Beş"],a:0},
+{q:"Synchondrosis tipi eklemlerde kemikler hangi kıkırdak aracılığıyla birleşir?",o:["Elastik kıkırdak","Fibröz kıkırdak","Hyalin kıkırdak","Eklem kıkırdağı"],a:2},
+{q:"Uzun kemiklerin büyümesine olanak sağlayan epifiz plağı hangi eklem tipiyle ilişkilidir?",o:["Gomphosis","Synchondrosis","Symphysis","Syndesmosis"],a:1},
+{q:"Kemik büyümesi tamamlandığında epifiz plağında hangi değişiklik meydana gelir?",o:["Fibröz bağ dokusuna dönüşür","Tamamen kaybolur ve boşluk oluşturur","Kemikleşir","Sinovyal zarla kaplanır"],a:2},
+{q:"Birinci kaburga ile sternum arasındaki bağlantı hangi eklem tipine örnektir?",o:["Synchondrosis","Symphysis","Syndesmosis","Sutura"],a:0},
+{q:"Symphysis tipi eklemlerde eklem yüzleri arasında hangi yapı bulunur?",o:["Hyalin kıkırdak","Fibröz kıkırdak disk","Sinovyal zar","Elastik ligament"],a:1},
+{q:"Omur gövdeleri arasında bulunan discus intervertebralis hangi eklem tipiyle ilişkilidir?",o:["Synchondrosis","Syndesmosis","Symphysis","Gomphosis"],a:2},
+{q:"İki os pubis arasında bulunan eklem hangisidir?",o:["Symphysis pubis","Articulatio sacroiliaca","Articulatio coxae","Synchondrosis sacralis"],a:0},
+{q:"Yenidoğanlarda mandibulanın sağ ve sol yarımlarının birleştiği eklem hangisidir?",o:["Articulatio temporomandibularis","Symphysis menti","Gomphosis","Synchondrosis mandibularis"],a:1},
+{q:"Sinovyal eklemlerin fonksiyonel özelliği hangisidir?",o:["Tamamen hareketsiz olmaları","Sınırlı hareket yapmaları","Tam hareketli olmaları","Yalnızca dönme hareketi yapmaları"],a:2},
+{q:"Sinovyal eklemlerde eklem yüzlerini örten kıkırdak genellikle hangi tiptedir?",o:["Elastik kıkırdak","Hyalin kıkırdak","Fibröz kıkırdak","Kalsifiye fibröz doku"],a:1},
+{q:"Eklem kıkırdağının kalınlığıyla ilgili doğru ifade hangisidir?",o:["Her bölgede eşit kalınlıktadır","Kuvvetin az olduğu bölgelerde daha kalındır","Daha fazla kuvvete maruz kalan bölgelerde daha kalındır","Eklem yüzeyinin tamamında bulunmaz"],a:2},
+{q:"Eklem kıkırdağının hareket sırasındaki temel işlevlerinden biri hangisidir?",o:["Kemik uçlarının birbirinden tamamen ayrılmasını sağlamak","Kemik uçlarının birbirleri üzerinde kaymasını kolaylaştırmak","Eklem boşluğunu kapatmak","Kas kasılmasını başlatmak"],a:1},
+{q:"Eklem yüzleri arasında bulunan potansiyel boşluğa ne ad verilir?",o:["Cavum articulare","Fossa articularis","Cavitas medullaris","Sulcus articularis"],a:0},
+{q:"Eklem kapsülünün dış tabakası hangisidir?",o:["Membrana synovialis","Membrana fibrosa","Cartilago articularis","Membrana interossea"],a:1},
+{q:"Membrana fibrosa'nın temel görevi hangisidir?",o:["Sinovyal sıvı üretmek","Eklem kıkırdağını beslemek","Eklemi dış etkilere karşı korumak","Eklem yüzlerini kaplamak"],a:2},
+{q:"Membrana synovialis'in konumu hangisidir?",o:["Eklem kapsülünün dış yüzünü örter","Membrana fibrosa'nın iç yüzünü örter","Kemiklerin dış yüzünü örter","Eklem kıkırdağının içinde bulunur"],a:1},
+{q:"Sinovyal eklem boşluğunda bulunan sıvı hangisidir?",o:["Liquor cerebrospinalis","Synovia","Plasma","Lympha"],a:1},
+{q:"Eklem yüzlerinin birbirine uyumunu artırmaya yardımcı olan yapılardan biri değildir?",o:["Discus articularis","Meniscus articularis","Labrum articulare","Membrana interossea"],a:3},
+{q:"Menteşe tipi eklemler hangi anatomik isimle adlandırılır?",o:["Articulatio trochoidea","Articulatio sellaris","Articulatio trochlearis","Articulatio spheroidea"],a:2},
+{q:"Articulatio ginglymus tipi eklemlerde hangi hareketler yapılır?",o:["Fleksiyon ve ekstansiyon","Abduksiyon ve adduksiyon","Pronasyon ve supinasyon","Sirkumduksiyon ve rotasyon"],a:0},
+{q:"Proksimal radioulnar eklem hangi sinovyal eklem tipine örnektir?",o:["Articulatio ellipsoidea","Articulatio trochoidea","Articulatio sellaris","Articulatio plana"],a:1},
+{q:"Articulatio trochoidea tipi eklemlerde hangi hareketler yapılır?",o:["Fleksiyon ve ekstansiyon","Abduksiyon ve adduksiyon","Pronasyon ve supinasyon","Sadece kayma"],a:2},
+{q:"Diz eklemi (articulatio genus), slayttaki sınıflandırmaya göre hangi eklem tipine örnektir?",o:["Articulatio bicondylaris","Articulatio plana","Articulatio sellaris","Articulatio trochoidea"],a:0},
+{q:"El bileği eklemi (articulatio radiocarpalis) hangi eklem tipine örnektir?",o:["Articulatio spheroidea","Articulatio ellipsoidea","Articulatio ginglymus","Articulatio plana"],a:1},
+{q:"Başparmağın carpometacarpal eklemi hangi sinovyal eklem tipindedir?",o:["Articulatio sellaris","Articulatio plana","Articulatio bicondylaris","Articulatio trochoidea"],a:0},
+{q:"Omuz eklemi (articulatio humeri) hangi eklem tipine örnektir?",o:["Articulatio ellipsoidea","Articulatio trochlearis","Articulatio spheroidea","Articulatio plana"],a:2},
+{q:"Articulatio plana tipi eklemlerin temel hareket özelliği hangisidir?",o:["Geniş açısal hareketler","Birbirleri üzerinde kayma","Yalnızca fleksiyon","Yalnızca rotasyon"],a:1},
+{q:"Fleksiyon ve ekstansiyon hareketleri hangi eksen etrafında gerçekleşir?",o:["Sagittal eksen","Vertikal eksen","Transvers eksen","Longitudinal eksen"],a:2},
+{q:"Abduksiyon ve adduksiyon hareketleri hangi eksen etrafında gerçekleşir?",o:["Transvers eksen","Sagittal eksen","Vertikal eksen","Frontal eksen"],a:1},
+{q:"Eklem innervasyonuyla ilgili Hilton kanunu hangi ilişkiyi tanımlar?",o:["Eklem kıkırdağının kanlanmasını sağlayan damarları","Eklem hareketini sağlayan kasları ve üzerindeki deriyi innerve eden sinirlerin eklemi de innerve etmesini","Eklem sıvısının üretimini sağlayan hücreleri","Kemiklerin büyümesini sağlayan sinirleri"],a:1},
+{q:"Aşağıdakilerden hangisi eklem stabilitesini sağlayan temel faktörlerden biri değildir?",o:["Eklem boşluğundaki negatif basınç","Eklem kapsülü ve bağları","Eklemi çevreleyen kas ve tendonlar","Sinovyal sıvının renginin değişmesi"],a:3}
+];
+
+/* DERS MÜFREDATI */
 const courses = [
-{
-year:1,semester:1,
-subjects:[
+{year:1,semester:1,subjects:[
 ["Anatomi","Anatomy","🦴"],
 ["Fizyoloji","Physiology","🧬"],
 ["Fizyoterapi ve Rehabilitasyona Giriş","Introduction to Physiotherapy and Rehabilitation","🩺"],
 ["Biyokimya","Biochemistry","🔬"],
 ["Beslenme İlkeleri","Principles of Nutrition","🥗"],
 ["Tıbbi Terminoloji","Medical Terminology","📖"]
-]
-},
-{
-year:1,semester:2,
-subjects:[
+]},
+{year:1,semester:2,subjects:[
 ["Anatomi II","Anatomy II","🦴"],
 ["Fizyoloji II","Physiology II","🧬"],
 ["Hareket ve Fonksiyon Gelişimi","Movement and Functional Development","🏃"],
 ["Psikososyal Rehabilitasyon","Psychosocial Rehabilitation","🧠"],
 ["Fizyoterapi ve Rehabilitasyonda Etik Prensipler","Ethical Principles in Physiotherapy and Rehabilitation","⚖️"]
-]
-},
-{
-year:2,semester:1,
-subjects:[
+]},
+{year:2,semester:1,subjects:[
 ["Fizyoterapide Temel Ölçme ve Değerlendirme","Basic Measurement and Assessment in Physiotherapy","📏"],
 ["Elektroterapi I","Electrotherapy I","⚡"],
 ["Manuel Tedavi Yöntemleri I","Manual Therapy Methods I","🤲"],
 ["Biyomekanik ve Kinezyoloji I","Biomechanics and Kinesiology I","🦿"],
 ["Isı, Işık ve Hidroterapi","Heat, Light and Hydrotherapy","💧"],
 ["Fonksiyonel Nöroanatomi","Functional Neuroanatomy","🧠"]
-]
-},
-{
-year:2,semester:2,
-subjects:[
+]},
+{year:2,semester:2,subjects:[
 ["Egzersiz Tedavisi ve Uygulama Prensipleri","Exercise Therapy and Principles of Application","🏋️"],
 ["Elektroterapi II","Electrotherapy II","⚡"],
 ["Manuel Tedavi Yöntemleri II","Manual Therapy Methods II","🤲"],
 ["Biyomekanik ve Kinezyoloji II","Biomechanics and Kinesiology II","🦿"],
 ["Egzersiz Fizyolojisi","Exercise Physiology","❤️"]
-]
-},
-{
-year:3,semester:1,
-subjects:[
+]},
+{year:3,semester:1,subjects:[
 ["Nörofizyolojik Yaklaşımlar I","Neurophysiological Approaches I","🧠"],
 ["Ortez ve Rehabilitasyon","Orthotics and Rehabilitation","🦿"],
 ["Pulmoner Rehabilitasyon","Pulmonary Rehabilitation","🫁"],
@@ -711,90 +347,81 @@ subjects:[
 ["Romatizmal Hastalıklarda Fizyoterapi ve Rehabilitasyon","Physiotherapy and Rehabilitation in Rheumatic Diseases","🩺"],
 ["Ürojinekoloji ve Obstetrik Rehabilitasyon","Urogynecological and Obstetric Rehabilitation","🌸"],
 ["Geriatrik Rehabilitasyon","Geriatric Rehabilitation","👵"]
-]
-},
-{
-year:3,semester:2,
-subjects:[
+]},
+{year:3,semester:2,subjects:[
 ["Nörofizyolojik Yaklaşımlar II","Neurophysiological Approaches II","🧠"],
 ["Protez ve Rehabilitasyon","Prosthetics and Rehabilitation","🦿"],
 ["Kardiyak Rehabilitasyon","Cardiac Rehabilitation","❤️"],
 ["Sporcu Sağlığı ve Fizyoterapisi","Athlete Health and Physiotherapy","🏅"],
 ["Nörolojik Rehabilitasyon","Neurological Rehabilitation","🧠"],
 ["İş ve Uğraşı Tedavisi","Occupational Therapy","👐"]
-]
-},
-{
-year:4,semester:0,
-subjects:[
+]},
+{year:4,semester:0,subjects:[
 ["Fizyoterapide Klinik Karar Verme I","Clinical Decision Making in Physiotherapy I","🩺"],
 ["Fizyoterapide Klinik Karar Verme II","Clinical Decision Making in Physiotherapy II","🩺"],
 ["Klinik Uygulama I","Clinical Practice I","🏥"],
 ["Klinik Uygulama II","Clinical Practice II","🏥"],
 ["Koruyucu Fizyoterapi ve Rehabilitasyon","Preventive Physiotherapy and Rehabilitation","🛡️"]
-]
-}
+]}
 ];
 
 function getCourseName(subject){
-  return language==="tr" ? subject[0] : subject[1];
+  return language === "tr" ? subject[0] : subject[1];
 }
 
 function renderCourses(){
-  const container=document.getElementById("courseList");
-  container.innerHTML="";
+  const container = document.getElementById("courseList");
+  container.innerHTML = "";
 
-  courses.forEach(group=>{
-    const yearSection=document.createElement("div");
-    yearSection.className="year-section";
+  courses.forEach(group => {
+    const yearSection = document.createElement("div");
+    yearSection.className = "year-section";
 
-    const yearHeading=document.createElement("div");
-    yearHeading.className="year-heading";
+    const yearHeading = document.createElement("div");
+    yearHeading.className = "year-heading";
 
-    const yearTitle=document.createElement("h3");
-    yearTitle.textContent=language==="tr"
-      ? group.year+". Sınıf"
-      : "Year "+group.year;
+    const yearTitle = document.createElement("h3");
+    yearTitle.textContent = language === "tr" ? group.year + ". Sınıf" : "Year " + group.year;
 
     yearHeading.appendChild(yearTitle);
     yearSection.appendChild(yearHeading);
 
-    const semesterSection=document.createElement("div");
-    semesterSection.className="semester-section";
+    const semesterSection = document.createElement("div");
+    semesterSection.className = "semester-section";
 
-    const semesterHeading=document.createElement("h4");
-    semesterHeading.className="semester-heading";
+    const semesterHeading = document.createElement("h4");
+    semesterHeading.className = "semester-heading";
 
-    semesterHeading.textContent=group.semester===0
-      ? (language==="tr"?"Dersler":"Subjects")
-      : (language==="tr"
-          ? group.semester+". Dönem"
-          : "Semester "+group.semester);
+    if(group.semester === 0){
+      semesterHeading.textContent = language === "tr" ? "Dersler" : "Subjects";
+    } else {
+      semesterHeading.textContent = language === "tr" ? group.semester + ". Dönem" : "Semester " + group.semester;
+    }
 
     semesterSection.appendChild(semesterHeading);
 
-    const cards=document.createElement("div");
-    cards.className="cards";
+    const cards = document.createElement("div");
+    cards.className = "cards";
 
-    group.subjects.forEach(subject=>{
-      const card=document.createElement("div");
-      card.className="card course-card";
+    group.subjects.forEach(subject => {
+      const card = document.createElement("div");
+      card.className = "card course-card";
 
-      const symbol=document.createElement("div");
-      symbol.className="course-symbol";
-      symbol.textContent=subject[2];
+      const symbol = document.createElement("div");
+      symbol.className = "course-symbol";
+      symbol.textContent = subject[2];
 
-      const title=document.createElement("h3");
-      title.textContent=getCourseName(subject);
+      const title = document.createElement("h3");
+      title.textContent = getCourseName(subject);
 
-      const description=document.createElement("p");
-      description.textContent=language==="tr"
+      const description = document.createElement("p");
+      description.textContent = language === "tr"
         ? "Bu dersin konu başlıklarına ve soru bankasına ulaş."
         : "Access the topics and question bank for this subject.";
 
-      const button=document.createElement("button");
-      button.textContent=language==="tr"?"Dersi Aç":"Open Subject";
-      button.addEventListener("click",()=>openCourse(subject));
+      const button = document.createElement("button");
+      button.textContent = language === "tr" ? "Dersi Aç" : "Open Subject";
+      button.addEventListener("click", () => openCourse(subject));
 
       card.appendChild(symbol);
       card.appendChild(title);
@@ -809,300 +436,257 @@ function renderCourses(){
   });
 }
 
-const languageButton=document.getElementById("languageButton");
+const languageButton = document.getElementById("languageButton");
 
-function setLanguage(next){
-  language=next;
-  document.documentElement.lang=language;
+function setLanguage(next) {
+  language = next;
+  document.documentElement.lang = language;
 
-  document.querySelectorAll("[data-tr][data-en]").forEach(element=>{
-    element.textContent=element.dataset[language];
+  document.querySelectorAll("[data-tr][data-en]").forEach(element => {
+    element.textContent = element.dataset[language];
   });
 
-  languageButton.textContent=language==="tr"?"EN":"TR";
+  languageButton.textContent = language === "tr" ? "EN" : "TR";
   renderCourses();
 
   if(currentCourse){
-    document.getElementById("courseTitle").textContent=getCourseName(currentCourse);
+    document.getElementById("courseTitle").textContent = getCourseName(currentCourse);
     renderCourseContent();
   }
 }
 
-languageButton.addEventListener("click",()=>{
-  setLanguage(language==="tr"?"en":"tr");
+languageButton.addEventListener("click", () => {
+  setLanguage(language === "tr" ? "en" : "tr");
 });
 
-function showPage(page,save=true){
-  document.querySelectorAll("main section").forEach(section=>{
-    section.hidden=section.id!==page;
+function showPage(page, save = true) {
+  document.querySelectorAll("main section").forEach(section => {
+    section.hidden = section.id !== page;
   });
 
-  document.querySelectorAll("#navigation button").forEach(button=>{
-    button.classList.toggle("active",button.dataset.page===page);
+  document.querySelectorAll("#navigation button").forEach(button => {
+    button.classList.toggle("active", button.dataset.page === page);
   });
 
   if(save){
-    localStorage.setItem("FizyyobankaLastPage",page);
+    localStorage.setItem("FizyyobankaLastPage", page);
   }
 
   window.scrollTo({top:0,behavior:"smooth"});
 }
 
-function openCourse(subject){
-  currentCourse=subject;
-  document.getElementById("courseTitle").textContent=getCourseName(subject);
+function openCourse(subject) {
+  currentCourse = subject;
+  document.getElementById("courseTitle").textContent = getCourseName(subject);
   renderCourseContent();
   showPage("courseDetail");
 }
 
-/* DERSİN KONU LİSTESİ */
+/* ANATOMİ DERSİ KONU LİSTESİ */
 function renderCourseContent(){
-  const container=document.getElementById("courseContent");
-  const isAnatomy=currentCourse && currentCourse[0]==="Anatomi";
+  const container = document.getElementById("courseContent");
+  const isAnatomy = currentCourse && currentCourse[0] === "Anatomi";
 
   if(isAnatomy){
-    container.innerHTML=`
+    container.innerHTML = `
       <div class="section-title">
-        <h3>${language==="tr"?"Anatomi Konuları":"Anatomy Topics"}</h3>
-        <p>${language==="tr"
-          ?"Çalışmak istediğin konuyu seç."
-          :"Choose the topic you want to study."}</p>
+        <h3>${language === "tr" ? "Anatomi Konuları" : "Anatomy Topics"}</h3>
+        <p>${language === "tr" ? "Çalışmak istediğin konuyu seç." : "Choose the topic you want to study."}</p>
       </div>
-
       <div class="cards">
         <div class="topic-card">
           <div style="font-size:25px">📘</div>
-          <h3>${language==="tr"?"Anatomiye Giriş":"Introduction to Anatomy"}</h3>
-          <p>${language==="tr"
-            ?"Anatominin temel kavramları, anatomik düzlemler ve eksenler, anatomik pozisyon ve terminoloji."
-            :"Basic anatomy concepts, anatomical planes and axes, anatomical position and terminology."}</p>
-          <div class="topic-count">
-            ${anatomyQuestions.length} ${language==="tr"?"soru":"questions"}
-          </div>
-          <button class="primary-button" onclick="openAnatomyTopic()">
-            ${language==="tr"?"Konuyu Aç":"Open Topic"}
-          </button>
+          <h3>${language === "tr" ? "Anatomiye Giriş" : "Introduction to Anatomy"}</h3>
+          <p>${language === "tr" ? "Anatominin temel kavramları, anatomik düzlemler ve eksenler, anatomik pozisyon ve terminoloji." : "Basic anatomy concepts, anatomical planes and axes, anatomical position and terminology."}</p>
+          <div class="topic-count">${anatomyQuestions.length} ${language === "tr" ? "soru" : "questions"}</div>
+          <button class="primary-button" onclick="openTopic('anatomy')">${language === "tr" ? "Konuyu Aç" : "Open Topic"}</button>
+        </div>
+        <div class="topic-card">
+          <div style="font-size:25px">🦴</div>
+          <h3>${language === "tr" ? "Eklem Genel Bilgiler" : "General Joint Information"}</h3>
+          <p>${language === "tr" ? "Eklem sınıflandırması, eklem yapıları, hareketler, innervasyon ve stabilite." : "Joint classification, structures, movements, innervation and stability."}</p>
+          <div class="topic-count">${jointQuestions.length} ${language === "tr" ? "soru" : "questions"}</div>
+          <button class="primary-button" onclick="openTopic('joints')">${language === "tr" ? "Konuyu Aç" : "Open Topic"}</button>
         </div>
       </div>`;
-  }else{
-    container.innerHTML=`
+  } else {
+    container.innerHTML = `
       <div class="empty">
-        <strong>${language==="tr"
-          ?"Bu dersin konu içerikleri hazırlanıyor."
-          :"Topics for this subject are being prepared."}</strong>
-        <p>${language==="tr"
-          ?"Konu başlıkları ve sorular hazırlandıkça burada yayınlanacaktır."
-          :"Topics and questions will be published here as they are prepared."}</p>
+        <strong>${language === "tr" ? "Bu dersin konu içerikleri hazırlanıyor." : "Topics for this subject are being prepared."}</strong>
+        <p>${language === "tr" ? "Konu başlıkları ve sorular hazırlandıkça burada yayınlanacaktır." : "Topics and questions will be published here as they are prepared."}</p>
       </div>`;
   }
 }
 
-/* ANATOMİYE GİRİŞ KONU SAYFASI */
-function openAnatomyTopic(){
-  const container=document.getElementById("courseContent");
+function openTopic(topicKey){
+  const topics = {
+    anatomy: {
+      title: language === "tr" ? "Anatomiye Giriş" : "Introduction to Anatomy",
+      description: language === "tr" ? "Anatominin temel kavramları, anatomik düzlemler ve eksenler, anatomik pozisyon ve terminoloji." : "Basic anatomy concepts, anatomical planes and axes, anatomical position and terminology.",
+      questions: anatomyQuestions
+    },
+    joints: {
+      title: language === "tr" ? "Eklem Genel Bilgiler" : "General Joint Information",
+      description: language === "tr" ? "Eklem sınıflandırması, eklem yapıları, hareketler, innervasyon ve stabilite." : "Joint classification, structures, movements, innervation and stability.",
+      questions: jointQuestions
+    }
+  };
 
-  container.innerHTML=`
-    <button class="back-button" onclick="renderCourseContent()">
-      ${language==="tr"
-        ?"← Anatomi Konularına Dön"
-        :"← Back to Anatomy Topics"}
-    </button>
+  const topic = topics[topicKey];
+  if(!topic) return;
 
+  currentTopicKey = topicKey;
+  currentTopicTitle = topic.title;
+  currentQuestions = topic.questions;
+
+  document.getElementById("courseContent").innerHTML = `
+    <button class="back-button" onclick="renderCourseContent()">${language === "tr" ? "← Anatomi Konularına Dön" : "← Back to Anatomy Topics"}</button>
     <div class="section-title">
-      <h3>${language==="tr"?"Anatomiye Giriş":"Introduction to Anatomy"}</h3>
-      <p>${language==="tr"
-        ?"Bu konuya ait soru bankası."
-        :"Question bank for this topic."}</p>
+      <h3>${topic.title}</h3>
+      <p>${topic.description}</p>
     </div>
-
     <div class="panel">
       <div class="topic-card">
         <div style="font-size:25px">📝</div>
-        <h3>${language==="tr"?"Anatomiye Giriş Soruları":"Introduction to Anatomy Questions"}</h3>
-        <p>${language==="tr"
-          ?"Bu konu kapsamında hazırlanmış tüm soruları çözebilirsin."
-          :"You can solve all questions prepared for this topic."}</p>
-        <div class="topic-count">
-          ${anatomyQuestions.length} ${language==="tr"?"soru":"questions"}
-        </div>
-        <span class="free-tag">
-          ${language==="tr"?"Tamamı ücretsiz":"Completely free"}
-        </span>
-        <button class="primary-button" onclick="startAnatomyQuiz()">
-          ${language==="tr"?"Soruları Çöz":"Start Questions"}
-        </button>
+        <h3>${topic.title} ${language === "tr" ? "Soruları" : "Questions"}</h3>
+        <p>${language === "tr" ? "Bu konu kapsamında hazırlanmış tüm soruları çözebilirsin." : "You can solve all questions prepared for this topic."}</p>
+        <div class="topic-count">${topic.questions.length} ${language === "tr" ? "soru" : "questions"}</div>
+        <span class="free-tag">${language === "tr" ? "Tamamı ücretsiz" : "Completely free"}</span>
+        <button class="primary-button" onclick="startTopicQuiz()">${language === "tr" ? "Soruları Çöz" : "Start Questions"}</button>
       </div>
     </div>
-
     <div id="quizArea"></div>`;
 }
 
-/* SORU ÇÖZME */
-function startAnatomyQuiz(){
-  quizIndex=0;
-  quizScore=0;
-  quizAnswered=false;
-  quizFinished=false;
+let currentTopicKey = "anatomy";
+let currentTopicTitle = "Anatomiye Giriş";
+let currentQuestions = anatomyQuestions;
 
-  renderAnatomyQuestion();
-
-  document.getElementById("quizArea").scrollIntoView({
-    behavior:"smooth",
-    block:"start"
-  });
+function startTopicQuiz(){
+  quizIndex = 0;
+  quizScore = 0;
+  quizAnswered = false;
+  quizFinished = false;
+  renderTopicQuestion();
+  document.getElementById("quizArea").scrollIntoView({behavior:"smooth",block:"start"});
 }
 
-function renderAnatomyQuestion(){
-  const area=document.getElementById("quizArea");
-  if(!area)return;
+function renderTopicQuestion(){
+  const area = document.getElementById("quizArea");
+  if(!area) return;
 
   if(quizFinished){
-    area.innerHTML=`
+    area.innerHTML = `
       <div class="panel quiz-result">
-        <h2>${language==="tr"?"Test tamamlandı":"Quiz completed"}</h2>
-        <strong>${quizScore} / ${anatomyQuestions.length}</strong>
-        <p>${language==="tr"?"Doğru cevap sayınız":"Your correct answers"}</p>
-        <p>${language==="tr"
-          ?"Başarı oranı: "+Math.round((quizScore/anatomyQuestions.length)*100)+"%"
-          :"Success rate: "+Math.round((quizScore/anatomyQuestions.length)*100)+"%"}</p>
+        <h2>${language === "tr" ? "Test tamamlandı" : "Quiz completed"}</h2>
+        <strong>${quizScore} / ${currentQuestions.length}</strong>
+        <p>${language === "tr" ? "Doğru cevap sayınız" : "Your correct answers"}</p>
+        <p>${language === "tr" ? "Başarı oranı: " + Math.round((quizScore / currentQuestions.length) * 100) + "%" : "Success rate: " + Math.round((quizScore / currentQuestions.length) * 100) + "%"}</p>
         <div class="quiz-actions" style="justify-content:center">
-          <button class="primary-button" onclick="startAnatomyQuiz()">
-            ${language==="tr"?"Tekrar Çöz":"Try Again"}
-          </button>
-          <button class="secondary-button" onclick="openAnatomyTopic()">
-            ${language==="tr"?"Konuya Dön":"Back to Topic"}
-          </button>
+          <button class="primary-button" onclick="startTopicQuiz()">${language === "tr" ? "Tekrar Çöz" : "Try Again"}</button>
+          <button class="secondary-button" onclick="openTopic(currentTopicKey)">${language === "tr" ? "Konuya Dön" : "Back to Topic"}</button>
         </div>
       </div>`;
     return;
   }
 
-  const question=anatomyQuestions[quizIndex];
-  const progress=((quizIndex+1)/anatomyQuestions.length)*100;
-  const letters=["A","B","C","D"];
+  const question = currentQuestions[quizIndex];
+  const progress = ((quizIndex + 1) / currentQuestions.length) * 100;
+  const letters = ["A","B","C","D"];
 
-  area.innerHTML=`
+  area.innerHTML = `
     <div class="panel quiz-wrap">
       <div class="quiz-meta">
-        <span>${language==="tr"?"Anatomiye Giriş":"Introduction to Anatomy"} ·
-          ${language==="tr"?"Soru":"Question"} ${quizIndex+1}/${anatomyQuestions.length}
-        </span>
-        <span>${language==="tr"?"Doğru":"Correct"}: ${quizScore}</span>
+        <span>${currentTopicTitle} · ${language === "tr" ? "Soru" : "Question"} ${quizIndex + 1} / ${currentQuestions.length}</span>
+        <span>${language === "tr" ? "Doğru" : "Correct"}: ${quizScore}</span>
       </div>
-
-      <div class="quiz-progress">
-        <span style="width:${progress}%"></span>
-      </div>
-
-      <div class="quiz-question">
-        ${quizIndex+1}. ${question.q}
-      </div>
-
+      <div class="quiz-progress"><span style="width:${progress}%"></span></div>
+      <div class="quiz-question">${quizIndex + 1}. ${question.q}</div>
       <div id="answerOptions">
-        ${question.o.map((option,index)=>`
-          <button class="answer-option"
-            data-answer="${index}"
-            onclick="chooseAnatomyAnswer(${index})">
+        ${question.o.map((option,index) => `
+          <button class="answer-option" data-answer="${index}" onclick="chooseTopicAnswer(${index})">
             <strong>${letters[index]})</strong> ${option}
-          </button>
-        `).join("")}
+          </button>`).join("")}
       </div>
-
       <div id="answerFeedback"></div>
-
       <div class="quiz-actions">
-        <button class="primary-button"
-          id="nextQuestionButton"
-          onclick="nextAnatomyQuestion()"
-          disabled>
-          ${quizIndex===anatomyQuestions.length-1
-            ?(language==="tr"?"Testi Bitir":"Finish Quiz")
-            :(language==="tr"?"Sonraki Soru":"Next Question")}
+        <button class="primary-button" id="nextQuestionButton" onclick="nextTopicQuestion()" disabled>
+          ${quizIndex === currentQuestions.length - 1 ? (language === "tr" ? "Testi Bitir" : "Finish Quiz") : (language === "tr" ? "Sonraki Soru" : "Next Question")}
         </button>
-
-        <button class="secondary-button" onclick="openAnatomyTopic()">
-          ${language==="tr"?"Konuya Dön":"Back to Topic"}
-        </button>
+        <button class="secondary-button" onclick="openTopic(currentTopicKey)">${language === "tr" ? "Testten Çık" : "Exit Quiz"}</button>
       </div>
     </div>`;
 }
 
-function chooseAnatomyAnswer(selected){
-  if(quizAnswered)return;
-  quizAnswered=true;
+function chooseTopicAnswer(selected){
+  if(quizAnswered) return;
 
-  const question=anatomyQuestions[quizIndex];
-  const correct=question.a;
-  const buttons=document.querySelectorAll("#answerOptions .answer-option");
+  quizAnswered = true;
+  const question = currentQuestions[quizIndex];
+  const correct = question.a;
+  const buttons = document.querySelectorAll("#answerOptions .answer-option");
 
-  buttons.forEach((button,index)=>{
-    button.disabled=true;
-    if(index===correct)button.classList.add("correct");
-    if(index===selected && selected!==correct){
-      button.classList.add("wrong");
-    }
+  buttons.forEach((button,index) => {
+    button.disabled = true;
+    if(index === correct) button.classList.add("correct");
+    if(index === selected && selected !== correct) button.classList.add("wrong");
   });
 
-  const isCorrect=selected===correct;
-  if(isCorrect)quizScore++;
+  const isCorrect = selected === correct;
+  if(isCorrect) quizScore++;
 
-  const letters=["A","B","C","D"];
-  const feedback=document.getElementById("answerFeedback");
+  const letters = ["A","B","C","D"];
+  const feedback = document.getElementById("answerFeedback");
+  feedback.className = "answer-feedback " + (isCorrect ? "correct" : "wrong");
+  feedback.innerHTML = isCorrect
+    ? (language === "tr" ? "<strong>Doğru cevap!</strong>" : "<strong>Correct!</strong>")
+    : (language === "tr" ? "<strong>Yanlış cevap.</strong> Doğru cevap: " + letters[correct] + ") " + question.o[correct] : "<strong>Incorrect.</strong> Correct answer: " + letters[correct] + ") " + question.o[correct]);
 
-  feedback.className="answer-feedback "+(isCorrect?"correct":"wrong");
-
-  feedback.innerHTML=isCorrect
-    ?(language==="tr"
-      ?"<strong>Doğru cevap!</strong>"
-      :"<strong>Correct!</strong>")
-    :(language==="tr"
-      ?"<strong>Yanlış cevap.</strong> Doğru cevap: "+letters[correct]+") "+question.o[correct]
-      :"<strong>Incorrect.</strong> Correct answer: "+letters[correct]+") "+question.o[correct]);
-
-  document.getElementById("nextQuestionButton").disabled=false;
+  document.getElementById("nextQuestionButton").disabled = false;
 }
 
-function nextAnatomyQuestion(){
-  if(!quizAnswered)return;
+function nextTopicQuestion(){
+  if(!quizAnswered) return;
 
-  if(quizIndex<anatomyQuestions.length-1){
+  if(quizIndex < currentQuestions.length - 1){
     quizIndex++;
-    quizAnswered=false;
-    renderAnatomyQuestion();
-  }else{
-    quizFinished=true;
-    renderAnatomyQuestion();
+    quizAnswered = false;
+    renderTopicQuestion();
+  } else {
+    quizFinished = true;
+    renderTopicQuestion();
   }
 }
 
-function loginNotice(){
-  alert(language==="tr"
-    ?"Üyelik sistemi sonraki geliştirme aşamasında eklenecek."
-    :"The membership system will be added in a later development stage.");
+/* Eski buton adlarıyla uyumluluk */
+function openAnatomyTopic(){ openTopic("anatomy"); }
+function startAnatomyQuiz(){ openTopic("anatomy"); startTopicQuiz(); }
+function renderAnatomyQuestion(){ renderTopicQuestion(); }
+function chooseAnatomyAnswer(selected){ chooseTopicAnswer(selected); }
+function nextAnatomyQuestion(){ nextTopicQuestion(); }
+
+function loginNotice() {
+  alert(language === "tr"
+    ? "Üyelik sistemi sonraki geliştirme aşamasında eklenecek."
+    : "The membership system will be added in a later development stage.");
 }
 
 renderCourses();
 
-const savedPage=localStorage.getItem("FizyyobankaLastPage");
-const validPage=savedPage &&
-  document.querySelector("main section#"+savedPage);
+const savedPage = localStorage.getItem("FizyyobankaLastPage");
+const validPage = savedPage && document.querySelector("main section#" + savedPage);
+showPage(validPage ? validPage.id : "home", false);
 
-showPage(validPage?validPage.id:"home",false);
-
-document.querySelectorAll("#navigation button").forEach(button=>{
-  button.addEventListener("click",()=>{
-    showPage(button.dataset.page);
-  });
+document.querySelectorAll("#navigation button").forEach(button => {
+  button.addEventListener("click", () => showPage(button.dataset.page));
 });
 
-document.querySelectorAll("[data-go]").forEach(button=>{
-  button.addEventListener("click",()=>{
-    showPage(button.dataset.go);
-  });
+document.querySelectorAll("[data-go]").forEach(button => {
+  button.addEventListener("click", () => showPage(button.dataset.go));
 });
 
-document.getElementById("loginButton").addEventListener("click",loginNotice);
-document.getElementById("profileLogin").addEventListener("click",loginNotice);
+document.getElementById("loginButton").addEventListener("click", loginNotice);
+document.getElementById("profileLogin").addEventListener("click", loginNotice);
 </script>
 
 </body>
