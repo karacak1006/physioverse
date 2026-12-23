@@ -1047,7 +1047,108 @@ const lowerExtremityJointsQuestions = [
   {q:"36. Lumbal vertebralar kaç tanedir?",o:["5","7","12","4"],a:0},
   {q:"37. Sacrum kaç vertebranın birleşmesiyle oluşur?",o:["5","4","7","12"],a:0},
   {q:"38. Sacrum'un ön yüzünde bulunan ve sakral spinal sinirlerin ön dallarının çıktığı delikler hangileridir?",o:["Foramina sacralia pelvina","Foramina sacralia dorsalia","Foramina intervertebralia","Foramina transversaria"],a:0},
-  {q:"39. Vertebra laminalarının processus spinosus ile birleşememesi sonucunda oluşan açıklık nasıl adlandırılır?",o:["Spina bifida","Hiatus sacralis","Vertebra prominens","Spondilolistezis"],a:0}
+  {q:"39. Vertebra laminalarının processus spinosus ile birleşememesi sonucunda oluşan açıklık nasıl adlandırılır?",o:["Spina bifida","Hiatus sacralis","Vertebra prominens","Spondilolistezis"],a:0},
+    
+{
+  q: "M. sternocleidomastoideus tek taraflı kasıldığında başta hangi hareketler oluşur?",
+  o: [
+    "Aynı tarafa lateral fleksiyon ve karşı tarafa rotasyon",
+    "Karşı tarafa lateral fleksiyon ve aynı tarafa rotasyon",
+    "Yalnızca ekstansiyon",
+    "Yalnızca fleksiyon"
+  ],
+  a: 0
+},
+{
+  q: "M. sternocleidomastoideus iki taraflı kasıldığında hangi harekete katkı sağlar?",
+  o: [
+    "Boynun fleksiyonuna",
+    "Boynun yalnızca lateral fleksiyonuna",
+    "Başın yalnızca rotasyonuna",
+    "Skapulanın elevasyonuna"
+  ],
+  a: 0
+},
+{
+  q: "Platysma kasının innervasyonunu hangi sinir sağlar?",
+  o: [
+    "N. trigeminus",
+    "N. facialis'in servikal dalı",
+    "N. hypoglossus",
+    "N. accessorius"
+  ],
+  a: 1
+},
+{
+  q: "Platysma kasının temel fonksiyonlarından biri hangisidir?",
+  o: [
+    "Alt dudağı ve ağız köşesini aşağı ve dışa çekmek",
+    "Mandibulayı yükseltmek",
+    "Başı ekstansiyona getirmek",
+    "Hyoid kemiği aşağı çekmek"
+  ],
+  a: 0
+},
+{
+  q: "Aşağıdaki kaslardan hangisi suprahyoid kas grubunda yer alır?",
+  o: [
+    "M. sternohyoideus",
+    "M. omohyoideus",
+    "M. digastricus",
+    "M. sternothyroideus"
+  ],
+  a: 2
+},
+{
+  q: "Aşağıdaki kaslardan hangisi infrahyoid kas grubunda yer alır?",
+  o: [
+    "M. mylohyoideus",
+    "M. geniohyoideus",
+    "M. stylohyoideus",
+    "M. sternohyoideus"
+  ],
+  a: 3
+},
+{
+  q: "Skalen kas grubu hangi kaslardan oluşur?",
+  o: [
+    "M. scalenus anterior, medius ve posterior",
+    "M. longus capitis, longus colli ve rectus capitis",
+    "M. digastricus, mylohyoideus ve stylohyoideus",
+    "M. sternohyoideus, sternothyroideus ve omohyoideus"
+  ],
+  a: 0
+},
+{
+  q: "M. scalenus anterior ile M. scalenus medius arasında hangi yapılar bulunur?",
+  o: [
+    "A. carotis communis ve V. jugularis interna",
+    "A. subclavia ve plexus brachialis",
+    "N. vagus ve trakea",
+    "N. phrenicus ve özofagus"
+  ],
+  a: 1
+},
+{
+  q: "Aşağıdaki kaslardan hangisi servikal vertebraların önünde yer alır?",
+  o: [
+    "M. longus colli",
+    "M. trapezius",
+    "M. latissimus dorsi",
+    "M. rhomboideus major"
+  ],
+  a: 0
+},
+{
+  q: "Derin servikal fasyanın temel tabakaları hangi seçenekte doğru verilmiştir?",
+  o: [
+    "Lamina superficialis, lamina pretrachealis ve lamina prevertebralis",
+    "Fascia lata, fascia thoracolumbalis ve fascia superficialis",
+    "Yalnızca anterior ve posterior tabakalar",
+    "Yalnızca yüzeyel fasya"
+  ],
+  a: 0
+}
 ];
   
  const thoraxAbdomenQuestions = [
@@ -1232,6 +1333,256 @@ const lowerExtremityJointsQuestions = [
     a: 1
   }
 ]; 
+  const cranialBolgeQuestions = [
+  // CRANIUM VE NEUROCRANIUM
+  {
+    q: "1. Kafa iskeletinin tümüne verilen anatomik isim hangisidir?",
+    o: ["Cranium", "Viscerocranium", "Neurocranium", "Mandibula"],
+    a: 0
+  },
+  {
+    q: "2. Beyni çevreleyen kafatası bölümü hangisidir?",
+    o: ["Viscerocranium", "Neurocranium", "Mandibula", "Maxilla"],
+    a: 1
+  },
+  {
+    q: "3. Ağız ve burun boşluklarını çevreleyen kafatası bölümü hangisidir?",
+    o: ["Neurocranium", "Viscerocranium", "Calvaria", "Occiput"],
+    a: 1
+  },
+  {
+    q: "4. Neurocranium toplam kaç kemikten oluşur?",
+    o: ["6", "7", "8", "10"],
+    a: 2
+  },
+  {
+    q: "5. Aşağıdakilerden hangisi neurocranium'un tek kemiklerinden biridir?",
+    o: ["Os parietale", "Os temporale", "Os frontale", "Os zygomaticum"],
+    a: 2
+  },
+  {
+    q: "6. Aşağıdakilerden hangisi neurocranium'un çift kemiklerinden biridir?",
+    o: ["Os occipitale", "Os sphenoidale", "Os ethmoidale", "Os temporale"],
+    a: 3
+  },
+  {
+    q: "7. Os occipitale kafatasının hangi kısmını oluşturur?",
+    o: ["Ön-üst kısmını", "Arka-alt kısmını", "Yan-ön kısmını", "Yalnızca göz çukurunu"],
+    a: 1
+  },
+  {
+    q: "8. Foramen occipitale magnum hangi kemikte bulunur?",
+    o: ["Os frontale", "Os temporale", "Os occipitale", "Os parietale"],
+    a: 2
+  },
+  {
+    q: "9. Os sphenoidale üzerinde bulunan ve hipofiz bezinin yerleştiği çukur hangisidir?",
+    o: ["Fossa temporalis", "Fossa hypophysialis", "Fossa mandibularis", "Fossa lacrimalis"],
+    a: 1
+  },
+  {
+    q: "10. Os ethmoidale, os frontale üzerindeki hangi yapıya yerleşir?",
+    o: ["Fossa hypophysialis", "Incisura ethmoidalis", "Foramen magnum", "Fossa mandibularis"],
+    a: 1
+  },
+  {
+    q: "11. Foramina cribrosa'dan hangi sinir lifleri geçer?",
+    o: ["Optik sinir lifleri", "Fila olfactoria", "N. facialis lifleri", "N. mandibularis lifleri"],
+    a: 1
+  },
+  {
+    q: "12. Os temporale hangi duyusal organları içerir?",
+    o: ["Görme ve koku alma", "İşitme ve denge", "Tat alma ve görme", "Dokunma ve koku alma"],
+    a: 1
+  },
+
+  // VISCEROCRANIUM
+  {
+    q: "13. Kafa iskeletiyle hareketli eklem yapan kemik hangisidir?",
+    o: ["Maxilla", "Os zygomaticum", "Mandibula", "Os nasale"],
+    a: 2
+  },
+  {
+    q: "14. Üst çene iskeleti hangi kemiklerin birleşmesiyle oluşur?",
+    o: ["Sağ ve sol maxilla", "Sağ ve sol mandibula", "Sağ ve sol os nasale", "Sağ ve sol os zygomaticum"],
+    a: 0
+  },
+  {
+    q: "15. Maxilla aşağıdaki boşluklardan hangisinin oluşumuna katılmaz?",
+    o: ["Ağız boşluğu", "Burun boşluğu", "Göz çukuru", "Omurilik kanalı"],
+    a: 3
+  },
+  {
+    q: "16. Sinus maxillaris hangi kemikle ilişkilidir?",
+    o: ["Maxilla", "Mandibula", "Os hyoideum", "Os parietale"],
+    a: 0
+  },
+  {
+    q: "17. Os palatinum hangi iki anatomik yapı arasında yerleşmiştir?",
+    o: ["Maxilla ile processus pterygoideus arasında", "Mandibula ile os temporale arasında", "Os frontale ile os parietale arasında", "Os nasale ile os lacrimale arasında"],
+    a: 0
+  },
+  {
+    q: "18. Mandibula'da diş köklerini içeren üst bölüm hangisidir?",
+    o: ["Basis mandibulae", "Pars alveolaris", "Angulus mandibulae", "Ramus mandibulae"],
+    a: 1
+  },
+  {
+    q: "19. Os hyoideum hangi anatomik bölgede bulunur?",
+    o: ["Boyun bölgesinde", "Kafatasının arka bölümünde", "Göz çukurunda", "Burun kökünde"],
+    a: 0
+  },
+  {
+    q: "20. Aşağıdakilerden hangisi viscerocranium kemiklerinden biridir?",
+    o: ["Os parietale", "Os occipitale", "Os zygomaticum", "Os sphenoidale"],
+    a: 2
+  },
+
+  // YÜZ KASLARI VE FASYALAR
+  {
+    q: "21. Mimik kaslarının anatomik adı hangisidir?",
+    o: ["Musculi masticatorii", "Musculi faciales", "Musculi intercostales", "Musculi cervicales"],
+    a: 1
+  },
+  {
+    q: "22. Mimik kaslarının innervasyonunu hangi sinir sağlar?",
+    o: ["N. trigeminus", "N. facialis", "N. hypoglossus", "N. vagus"],
+    a: 1
+  },
+  {
+    q: "23. M. occipitofrontalis'in venter frontalis bölümü hangi hareketi gerçekleştirir?",
+    o: ["Kaşları yukarı kaldırır", "Alt dudağı aşağı çeker", "Çeneyi kapatır", "Burun deliklerini daraltır"],
+    a: 0
+  },
+  {
+    q: "24. M. occipitofrontalis'in venter occipitalis bölümü nereden başlar?",
+    o: ["Mandibula'dan", "Os occipitale ve os temporale'nin pars mastoidea'sından", "Maxilla'dan", "Os zygomaticum'dan"],
+    a: 1
+  },
+  {
+    q: "25. M. auricularis anterior hangi hareketi gerçekleştirir?",
+    o: ["Kulak kepçesini öne çeker", "Kulak kepçesini arkaya çeker", "Kulak kepçesini aşağı çeker", "Kulak kepçesini sabitler"],
+    a: 0
+  },
+  {
+    q: "26. M. auricularis superior'un fonksiyonu hangisidir?",
+    o: ["Kulak kepçesini öne çekmek", "Kulak kepçesini yukarı çekmek", "Kulak kepçesini arkaya çekmek", "Çeneyi kapatmak"],
+    a: 1
+  },
+  {
+    q: "27. M. orbicularis oculi'nin temel fonksiyonu hangisidir?",
+    o: ["Göz kapaklarını kapatmak", "Kaşları yukarı kaldırmak", "Ağız köşelerini yukarı çekmek", "Çeneyi açmak"],
+    a: 0
+  },
+  {
+    q: "28. M. corrugator supercilii kasının fonksiyonu hangisidir?",
+    o: ["Gülümseme", "Çatık kaş hareketi", "Dudakları kapatma", "Burun deliklerini genişletme"],
+    a: 1
+  },
+  {
+    q: "29. M. nasalis'in pars transversa bölümü hangi hareketi gerçekleştirir?",
+    o: ["Burun deliklerini daraltır", "Burun deliklerini genişletir", "Üst dudağı kaldırır", "Ağız köşelerini aşağı çeker"],
+    a: 0
+  },
+  {
+    q: "30. M. zygomaticus major kasının fonksiyonu hangisidir?",
+    o: ["Ağız köşelerini yukarı ve arkaya çekmek", "Alt dudağı aşağı çekmek", "Göz kapaklarını kapatmak", "Çeneyi geriye çekmek"],
+    a: 0
+  },
+  {
+    q: "31. M. orbicularis oris'in temel fonksiyonu hangisidir?",
+    o: ["Dudakları kapatmak", "Çeneyi açmak", "Kaşları kaldırmak", "Burun deliklerini genişletmek"],
+    a: 0
+  },
+  {
+    q: "32. M. buccinator'un temel fonksiyonlarından biri hangisidir?",
+    o: ["Yanağı dişlere doğru bastırmak", "Çeneyi geriye çekmek", "Göz kapaklarını kapatmak", "Kulak kepçesini yukarı çekmek"],
+    a: 0
+  },
+
+  // ÇİĞNEME KASLARI
+  {
+    q: "33. Çiğneme kaslarının anatomik adı hangisidir?",
+    o: ["Musculi faciales", "Musculi masticatorii", "Musculi cervicales", "Musculi thoracici"],
+    a: 1
+  },
+  {
+    q: "34. Çiğneme kaslarının innervasyonunu hangi sinir sağlar?",
+    o: ["N. facialis", "N. mandibularis", "N. hypoglossus", "N. phrenicus"],
+    a: 1
+  },
+  {
+    q: "35. M. temporalis kasının temel fonksiyonu hangisidir?",
+    o: ["Çeneyi kapatmak ve arka lifleriyle geriye çekmek", "Çeneyi aşağı indirmek", "Dudakları kapatmak", "Göz kapaklarını kapatmak"],
+    a: 0
+  },
+  {
+    q: "36. M. masseter kasının temel fonksiyonu hangisidir?",
+    o: ["Mandibulayı aşağı çekmek", "Mandibulayı yukarı kaldırarak çeneyi kapatmak", "Mandibulayı öne çekmek", "Başın rotasyonunu sağlamak"],
+    a: 1
+  },
+  {
+    q: "37. M. masseter hangi iki ana bölüme ayrılır?",
+    o: ["Pars superior ve pars inferior", "Pars superficialis ve pars profunda", "Pars anterior ve pars posterior", "Pars medialis ve pars lateralis"],
+    a: 1
+  },
+  {
+    q: "38. M. masseter hangi anatomik yapının dış yüzünde sonlanır?",
+    o: ["Ramus mandibulae", "Corpus maxillae", "Os frontale", "Os temporale"],
+    a: 0
+  },
+  {
+    q: "39. M. pterygoideus medialis kasının temel fonksiyonu hangisidir?",
+    o: ["Çeneyi kapatmak", "Çeneyi açmak", "Göz kapaklarını kapatmak", "Burun deliklerini genişletmek"],
+    a: 0
+  },
+  {
+    q: "40. M. pterygoideus lateralis iki taraflı kasıldığında hangi hareket gerçekleşir?",
+    o: ["Mandibula geriye çekilir", "Mandibula öne çekilir ve çene açılır", "Mandibula yukarı kaldırılır", "Baş yana eğilir"],
+    a: 1
+  },
+  {
+    q: "41. M. pterygoideus lateralis tek taraflı kasıldığında mandibula hangi yöne hareket eder?",
+    o: ["Kasın bulunduğu tarafa", "Karşı tarafa", "Yalnızca yukarıya", "Yalnızca aşağıya"],
+    a: 1
+  }
+];
+  
+const plexusQuestions = [
+  {q:"1. Plexus brachialis hangi spinal sinirlerin ön dallarının katılımıyla oluşur?",o:["C1-C4","C5-T1","T1-T5","C2-C6"],a:1},
+  {q:"2. Plexus brachialis boyun bölgesinde hangi kasların arasında bulunur?",o:["M. scalenus anterior ve medius","M. sternocleidomastoideus ve trapezius","M. levator scapulae ve rhomboideus","M. pectoralis major ve minor"],a:0},
+  {q:"3. C5 ve C6 spinal sinirlerinin ön dalları birleşerek hangi yapıyı oluşturur?",o:["Truncus inferior","Truncus medius","Truncus superior","Fasciculus posterior"],a:2},
+  {q:"4. Plexus brachialis'in üç trunkusunun arka divizyonları birleşerek hangi yapıyı oluşturur?",o:["Fasciculus lateralis","Fasciculus medialis","Fasciculus posterior","Truncus superior"],a:2},
+  {q:"5. M. serratus anterior kasının motor innervasyonunu hangi sinir sağlar?",o:["N. suprascapularis","N. thoracicus longus","N. axillaris","N. thoracodorsalis"],a:1},
+  {q:"6. N. axillaris hangi kaslara motor dallar verir?",o:["M. deltoideus ve M. teres minor","M. biceps brachii ve M. brachialis","M. supraspinatus ve M. infraspinatus","M. triceps brachii ve M. anconeus"],a:0},
+  {q:"7. N. radialis, dirsek bölgesinde hangi iki uç dala ayrılır?",o:["Ramus anterior ve posterior","Ramus superficialis ve profundus","Ramus medialis ve lateralis","Ramus cutaneus ve muscularis"],a:1},
+  {q:"8. N. musculocutaneus hangi kası delerek ilerler?",o:["M. brachialis","M. coracobrachialis","M. biceps brachii","M. triceps brachii"],a:1},
+  {q:"9. N. medianus el bileği seviyesinde ele hangi anatomik kanaldan geçerek ulaşır?",o:["Canalis obturatorius","Canalis inguinalis","Canalis carpi","Canalis adductorius"],a:2},
+  {q:"10. N. ulnaris dirsek eklemi seviyesinde hangi anatomik yapının arkasından geçer?",o:["Epicondylus lateralis","Epicondylus medialis","Caput radii","Olecranon'un ön yüzü"],a:1},
+
+  {q:"11. Plexus lumbalis ağırlıklı olarak hangi spinal sinirlerin ön dallarından oluşur?",o:["L1-L4","L4-S3","T1-T4","S1-S5"],a:0},
+  {q:"12. Plexus lumbalis anatomik olarak hangi kasın içerisinde bulunur?",o:["M. iliacus","M. quadratus lumborum","M. psoas major","M. piriformis"],a:2},
+  {q:"13. N. cutaneus femoris lateralis hangi spinal sinirlerden oluşur?",o:["L1-L2","L2-L3","L3-L4","L4-L5"],a:1},
+  {q:"14. N. cutaneus femoris lateralis'in zedelenmesi sonucunda uyluğun dış bölümünde uyuşma ve yanma ile karakterize olan durum hangisidir?",o:["Tarsal tünel sendromu","Meralgia paresthetica","Karpal tünel sendromu","Piriformis sendromu"],a:1},
+  {q:"15. N. femoralis hangi anatomik yapıların arasından ilerleyerek lig. inguinale altından geçer?",o:["M. iliacus ve M. psoas","M. sartorius ve M. gracilis","M. adductor longus ve brevis","M. rectus femoris ve M. vastus lateralis"],a:0},
+  {q:"16. N. femoralis lezyonunda hangi kasın fonksiyon kaybı özellikle beklenir?",o:["M. gastrocnemius","M. quadriceps femoris","M. gluteus maximus","M. tibialis anterior"],a:1},
+  {q:"17. N. genitofemoralis hangi iki ana dala ayrılır?",o:["Ramus anterior ve posterior","Ramus superficialis ve profundus","Ramus genitalis ve femoralis","Ramus medialis ve lateralis"],a:2},
+  {q:"18. Kremaster refleksinin afferent yolunu hangi sinirin hangi dalı oluşturur?",o:["N. femoralis – Ramus cutaneus anterior","N. genitofemoralis – Ramus femoralis","N. obturatorius – Ramus anterior","N. ilioinguinalis – Ramus posterior"],a:1},
+  {q:"19. N. obturatorius pelvis bölgesinden hangi kanaldan geçerek çıkar?",o:["Canalis carpi","Canalis obturatorius","Canalis inguinalis","Canalis adductorius"],a:1},
+  {q:"20. N. obturatorius'un motor innervasyon sağladığı kas grubu aşağıdakilerden hangisidir?",o:["Uyluk adduktor kasları","Uyluk ekstansör kasları","Bacak plantar fleksör kasları","Kalça abdüktör kasları"],a:0},
+
+  {q:"21. Plexus sacralis pelvis içerisinde hangi kasın önünde yer alır?",o:["M. psoas major","M. piriformis","M. obturatorius externus","M. gluteus maximus"],a:1},
+  {q:"22. N. gluteus superior pelvis boşluğunu hangi açıklıktan terk eder?",o:["Foramen infrapiriforme","Foramen suprapiriforme","Canalis obturatorius","Canalis inguinalis"],a:1},
+  {q:"23. N. gluteus superior hangi kaslara motor dallar verir?",o:["M. gluteus maximus ve M. piriformis","M. gluteus medius, minimus ve M. tensor fascia lata","M. quadratus femoris ve M. gemellus inferior","M. obturatorius internus ve M. gemellus superior"],a:1},
+  {q:"24. N. gluteus superior felcinde hangi yürüyüş bozukluğu görülebilir?",o:["Steppage yürüyüşü","Ördekvari yürüyüş","Antaljik yürüyüş","Spastik yürüyüş"],a:1},
+  {q:"25. N. gluteus inferior hangi kası innerve eder?",o:["M. gluteus medius","M. gluteus minimus","M. gluteus maximus","M. tensor fascia lata"],a:2},
+  {q:"26. N. ischiadicus pelvis boşluğunu hangi açıklıktan terk eder?",o:["Foramen suprapiriforme","Foramen infrapiriforme","Canalis obturatorius","Foramen obturatum'un üst kısmı"],a:1},
+  {q:"27. N. ischiadicus uyluğun hangi seviyesinde iki ana dala ayrılır?",o:["Üst 1/3","Orta 1/3","Alt 1/3","Kalça eklemi seviyesi"],a:2},
+  {q:"28. N. tibialis ayak bileği seviyesinde hangi iki uç dala ayrılır?",o:["N. plantaris medialis ve lateralis","N. fibularis superficialis ve profundus","N. cutaneus medialis ve lateralis","Ramus anterior ve posterior"],a:0},
+  {q:"29. N. fibularis communis hangi iki uç dala ayrılır?",o:["N. tibialis ve N. suralis","N. fibularis superficialis ve N. fibularis profundus","N. plantaris medialis ve lateralis","N. cutaneus femoris posterior ve N. gluteus inferior"],a:1},
+  {q:"30. N. fibularis profundus aşağıdaki kaslardan hangisine motor lifler gönderir?",o:["M. tibialis anterior","M. gastrocnemius","M. soleus","M. flexor digitorum longus"],a:0}
+];
+
 /* DERS MÜFREDATI */
 const courses = [
 {year:1,semester:1,subjects:[
@@ -1469,8 +1820,8 @@ function renderCourseContent(){
         </div>
                 <div class="topic-card">
           <div style="font-size:25px">🦴</div>
-          <h3>${language === "tr" ? "Vertebralar ve Sırt Kasları" : "Vertebrae and Back Muscles"}</h3>
-          <p>${language === "tr" ? "Omurga anatomisi, vertebraların özellikleri ve sırt kaslarının anatomik yapıları, innervasyonları ve fonksiyonları." : "Spinal anatomy, vertebral features, and the anatomy, innervation and functions of the back muscles."}</p>
+         <h3>${language === "tr" ? "Vertebralar, Sırt Kasları ve Servikal Bölge" : "Vertebrae, Back Muscles and Cervical Region"}</h3>
+         <p>${language === "tr" ? "Omurga anatomisi, vertebralar, sırt kasları, boyun kasları, suprahyoid ve infrahyoid kaslar, skalen kaslar ve servikal fasya." : "Spinal anatomy, vertebrae, back muscles, neck muscles, suprahyoid and infrahyoid muscles, scalene muscles and cervical fascia."}</p>
           <div class="topic-count">${vertebraeBackMusclesQuestions.length} ${language === "tr" ? "soru" : "questions"}</div>
           <button class="primary-button" onclick="openTopic('vertebraeBackMuscles')">${language === "tr" ? "Konuyu Aç" : "Open Topic"}</button>
         </div>
@@ -1482,6 +1833,22 @@ function renderCourseContent(){
           <div class="topic-count">${thoraxAbdomenQuestions.length} ${language === "tr" ? "soru" : "questions"}</div>
           <button class="primary-button" onclick="openTopic('thoraxAbdomen')">${language === "tr" ? "Konuyu Aç" : "Open Topic"}</button>
         </div>
+        <div class="topic-card">
+  <div style="font-size:25px">💀</div>
+  <h3>${language === "tr" ? "cranialbölge" : "Cranial Region"}</h3>
+  <p>${language === "tr" ? "Neurocranium, viscerocranium, yüz kemikleri, mimik kasları, çiğneme kasları ve fasyalar." : "Neurocranium, viscerocranium, facial bones, facial expression muscles, mastication muscles and fasciae."}</p>
+  <div class="topic-count">${cranialBolgeQuestions.length} ${language === "tr" ? "soru" : "questions"}</div>
+  <button class="primary-button" onclick="openTopic('cranialBolge')">${language === "tr" ? "Konuyu Aç" : "Open Topic"}</button>
+</div>
+
+<div class="topic-card">
+  <div style="font-size:25px">🧠</div>
+  <h3>${language === "tr" ? "Plexuslar" : "Nerve Plexuses"}</h3>
+  <p>${language === "tr" ? "Plexus brachialis, plexus lumbalis ve plexus sacralis anatomisi, dalları ve innervasyonları." : "Anatomy, branches and innervation of the brachial, lumbar and sacral plexuses."}</p>
+  <div class="topic-count">${plexusQuestions.length} ${language === "tr" ? "soru" : "questions"}</div>
+  <button class="primary-button" onclick="openTopic('plexuslar')">${language === "tr" ? "Konuyu Aç" : "Open Topic"}</button>
+</div>
+
       </div>
     `;
   } else {
@@ -1531,7 +1898,7 @@ function openTopic(topicKey){
     },
 
     vertebraeBackMuscles: {
-      title: language === "tr" ? "Vertebralar ve Sırt Kasları" : "Vertebrae and Back Muscles",
+      title: language === "tr" ? "Vertebralar, Sırt Kasları ve Servikal Bölge" : "Vertebrae, Back Muscles and Cervical Region",
       description: language === "tr"
         ? "Omurga anatomisi, vertebraların özellikleri ve sırt kaslarının anatomik yapıları, innervasyonları ve fonksiyonları."
         : "Spinal anatomy, vertebral features, and the anatomy, innervation and functions of the back muscles.",
@@ -1543,7 +1910,21 @@ function openTopic(topicKey){
     ? "Costalar, sternum, göğüs kasları, diaphragma, karın kasları ve inguinal bölge anatomisi."
     : "Anatomy of the ribs, sternum, thoracic muscles, diaphragm, abdominal muscles and inguinal region.",
   questions: thoraxAbdomenQuestions
-}
+},
+    cranialBolge: {
+  title: language === "tr" ? "cranialbölge" : "Cranial Region",
+  description: language === "tr"
+    ? "Neurocranium, viscerocranium, yüz kemikleri, mimik kasları, çiğneme kasları ve fasyalar."
+    : "Neurocranium, viscerocranium, facial bones, facial expression muscles, mastication muscles and fasciae.",
+  questions: cranialBolgeQuestions
+},
+      plexuslar: {
+      title: language === "tr" ? "Plexuslar" : "Nerve Plexuses",
+      description: language === "tr"
+        ? "Plexus brachialis, plexus lumbalis ve plexus sacralis anatomisi, dalları ve innervasyonları."
+        : "Anatomy, branches and innervation of the brachial, lumbar and sacral plexuses.",
+      questions: plexusQuestions
+    },
   };
 
 
