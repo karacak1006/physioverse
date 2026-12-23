@@ -1050,7 +1050,188 @@ const lowerExtremityJointsQuestions = [
   {q:"39. Vertebra laminalarının processus spinosus ile birleşememesi sonucunda oluşan açıklık nasıl adlandırılır?",o:["Spina bifida","Hiatus sacralis","Vertebra prominens","Spondilolistezis"],a:0}
 ];
   
-  
+ const thoraxAbdomenQuestions = [
+  {
+    q: "1. Sternumun hangi bölümü manubrium olarak adlandırılır?",
+    o: ["Üst bölümü", "Orta bölümü", "Alt bölümü", "Yan bölümü"],
+    a: 0
+  },
+  {
+    q: "2. Sternumun gövdesi hangi anatomik yapıyla eklem yapar?",
+    o: ["Clavicula", "Costal kıkırdaklar", "Scapula", "Humerus"],
+    a: 1
+  },
+  {
+    q: "3. Angulus sterni hangi iki sternum bölümü arasındaki birleşim yeridir?",
+    o: ["Manubrium ve corpus sterni", "Corpus sterni ve processus xiphoideus", "Manubrium ve clavicula", "Corpus sterni ve costalar"],
+    a: 0
+  },
+  {
+    q: "4. Gerçek costalar (costae verae) hangi kostaları kapsar?",
+    o: ["1–5. kostalar", "1–7. kostalar", "8–10. kostalar", "11–12. kostalar"],
+    a: 1
+  },
+  {
+    q: "5. Yalancı kostalar (costae spuriae) hangi kostaları kapsar?",
+    o: ["1–7. kostalar", "6–9. kostalar", "8–12. kostalar", "11–12. kostalar"],
+    a: 2
+  },
+  {
+    q: "6. Serbest kostalar (costae fluctuantes) hangileridir?",
+    o: ["8. ve 9. kostalar", "9. ve 10. kostalar", "10. ve 11. kostalar", "11. ve 12. kostalar"],
+    a: 3
+  },
+  {
+    q: "7. Tipik bir kostanın gövdesinin iç yüzünde bulunan oluk hangi yapıyı taşır?",
+    o: ["Interkostal damar ve sinirleri", "Lenf düğümlerini", "Kas tendonlarını", "Eklem kapsülünü"],
+    a: 0
+  },
+  {
+    q: "8. Costae ile vertebralar arasındaki eklemleşme hangi anatomik bölgede gerçekleşir?",
+    o: ["Servikal omurga", "Torakal omurga", "Lomber omurga", "Sakrum"],
+    a: 1
+  },
+  {
+    q: "9. Interkostal kaslar hangi anatomik yapılar arasında bulunur?",
+    o: ["Vertebralar arasında", "Kostalar arasında", "Sternum ile clavicula arasında", "Scapula ile humerus arasında"],
+    a: 1
+  },
+  {
+    q: "10. M. intercostalis externus kaslarının temel solunum fonksiyonu nedir?",
+    o: ["Ekspirasyona yardımcı olmak", "İnspirasyonda kostaları yükseltmek", "Diyaframı gevşetmek", "Abdominal basıncı azaltmak"],
+    a: 1
+  },
+  {
+    q: "11. M. intercostalis internus kaslarının interosseöz bölümü hangi harekete yardımcı olur?",
+    o: ["Kostaların yükselmesine", "Kostaların aşağı çekilmesine", "Sternumun öne hareketine", "Diyaframın kasılmasına"],
+    a: 1
+  },
+  {
+    q: "12. Diyaframın temel fonksiyonu nedir?",
+    o: ["Omurgayı ekstansiyona getirmek", "İnspirasyonu gerçekleştirmek", "Kostaları sabitlemek", "Abdominal organları hareket ettirmek"],
+    a: 1
+  },
+  {
+    q: "13. Diyaframın periferik kas lifleri kasıldığında merkezî tendon nasıl hareket eder?",
+    o: ["Yukarı çıkar", "Aşağı iner", "Sola döner", "Hareketsiz kalır"],
+    a: 1
+  },
+  {
+    q: "14. Diyaframın aortik açıklığından hangi yapı geçer?",
+    o: ["Vena cava inferior", "Özofagus", "Aorta", "N. phrenicus"],
+    a: 2
+  },
+  {
+    q: "15. Diyaframın özofageal açıklığından hangi yapı geçer?",
+    o: ["Aorta", "Özofagus", "Vena cava inferior", "Ductus thoracicus"],
+    a: 1
+  },
+  {
+    q: "16. Diyaframın vena cava açıklığından hangi yapı geçer?",
+    o: ["Aorta", "Özofagus", "Vena cava inferior", "Trachea"],
+    a: 2
+  },
+  {
+    q: "17. Diyaframın motor innervasyonunu sağlayan sinir hangisidir?",
+    o: ["N. vagus", "N. phrenicus", "N. intercostalis", "N. thoracicus longus"],
+    a: 1
+  },
+  {
+    q: "18. N. phrenicus ağırlıklı olarak hangi spinal sinir köklerinden oluşur?",
+    o: ["C1–C3", "C3–C5", "C5–C7", "T1–T3"],
+    a: 1
+  },
+  {
+    q: "19. M. pectoralis major kasının temel fonksiyonlarından biri hangisidir?",
+    o: ["Omuz ekleminde adduksiyon", "Dirsek ekstansiyonu", "El bileği fleksiyonu", "Scapula elevasyonu"],
+    a: 0
+  },
+  {
+    q: "20. M. pectoralis minor hangi anatomik yapıya tutunur?",
+    o: ["Acromion", "Processus coracoideus", "Spina scapulae", "Angulus inferior scapulae"],
+    a: 1
+  },
+  {
+    q: "21. M. serratus anterior kasının temel fonksiyonlarından biri hangisidir?",
+    o: ["Scapulayı protraksiyona getirmek", "Scapulayı retraksiyona getirmek", "Humerusu ekstansiyona getirmek", "Dirseği fleksiyona getirmek"],
+    a: 0
+  },
+  {
+    q: "22. M. serratus anterior kasının innervasyonunu hangi sinir sağlar?",
+    o: ["N. thoracodorsalis", "N. thoracicus longus", "N. axillaris", "N. suprascapularis"],
+    a: 1
+  },
+  {
+    q: "23. M. rectus abdominis kası hangi hareketin gerçekleştirilmesinde temel rol oynar?",
+    o: ["Gövde fleksiyonu", "Gövde ekstansiyonu", "Gövde lateral fleksiyonu", "Kalça ekstansiyonu"],
+    a: 0
+  },
+  {
+    q: "24. M. obliquus externus abdominis tek taraflı kasıldığında gövdeyi hangi yöne rotasyona getirir?",
+    o: ["Aynı tarafa", "Karşı tarafa", "Yukarı doğru", "Rotasyon oluşturmaz"],
+    a: 1
+  },
+  {
+    q: "25. M. obliquus internus abdominis tek taraflı kasıldığında gövdeyi hangi yöne rotasyona getirir?",
+    o: ["Karşı tarafa", "Aynı tarafa", "Sadece fleksiyona", "Sadece ekstansiyona"],
+    a: 1
+  },
+  {
+    q: "26. M. transversus abdominis kasının temel fonksiyonu hangisidir?",
+    o: ["Gövde ekstansiyonu", "Abdominal kompresyon ve gövde stabilizasyonu", "Kalça fleksiyonu", "Omuz adduksiyonu"],
+    a: 1
+  },
+  {
+    q: "27. Karın ön duvarındaki en yüzeyel lateral kas tabakası hangisidir?",
+    o: ["M. transversus abdominis", "M. obliquus internus abdominis", "M. obliquus externus abdominis", "M. rectus abdominis"],
+    a: 2
+  },
+  {
+    q: "28. Linea alba hangi anatomik yapıdır?",
+    o: ["Karın ön duvarının orta hattındaki fibröz yapı", "Diyaframın kas bölümü", "İnguinal kanalın tabanı", "Pelvik taban kası"],
+    a: 0
+  },
+  {
+    q: "29. M. quadratus lumborum kasının temel fonksiyonlarından biri hangisidir?",
+    o: ["Gövdenin lateral fleksiyonu", "Omuz fleksiyonu", "Diz ekstansiyonu", "Ayak bileği dorsifleksiyonu"],
+    a: 0
+  },
+  {
+    q: "30. M. psoas major kası hangi kasla birleşerek M. iliopsoas kompleksini oluşturur?",
+    o: ["M. gluteus maximus", "M. iliacus", "M. quadratus lumborum", "M. rectus femoris"],
+    a: 1
+  },
+  {
+    q: "31. M. iliopsoas kasının temel fonksiyonu hangisidir?",
+    o: ["Kalça fleksiyonu", "Kalça ekstansiyonu", "Diz fleksiyonu", "Ayak bileği plantar fleksiyonu"],
+    a: 0
+  },
+  {
+    q: "32. İnguinal ligament hangi iki anatomik yapı arasında uzanır?",
+    o: ["SIAS ile tuberculum pubicum", "SIAS ile trochanter major", "Crista iliaca ile symphysis pubica", "Spina iliaca posterior superior ile coccyx"],
+    a: 0
+  },
+  {
+    q: "33. İnguinal kanalın ön duvarının temel yapısını hangi kasın aponevrozu oluşturur?",
+    o: ["M. obliquus externus abdominis", "M. transversus abdominis", "M. rectus abdominis", "M. quadratus lumborum"],
+    a: 0
+  },
+  {
+    q: "34. İnguinal kanal erkeklerde hangi yapıyı içerir?",
+    o: ["N. femoralis", "Funiculus spermaticus", "N. obturatorius", "A. femoralis"],
+    a: 1
+  },
+  {
+    q: "35. Karın kaslarının birlikte kasılması hangi fonksiyona katkı sağlar?",
+    o: ["İntraabdominal basıncın artırılmasına", "İntraabdominal basıncın tamamen ortadan kaldırılmasına", "Omuz ekleminin stabilizasyonuna", "Diz ekleminin ekstansiyonuna"],
+    a: 0
+  },
+  {
+    q: "36. Zorlu ekspirasyon sırasında abdominal kasların temel katkısı nedir?",
+    o: ["Diyaframı aşağı çekmek", "Abdominal organları sıkıştırarak diyaframı yukarı itmek", "Kostaları sürekli yükseltmek", "Toraks hacmini artırmak"],
+    a: 1
+  }
+]; 
 /* DERS MÜFREDATI */
 const courses = [
 {year:1,semester:1,subjects:[
@@ -1286,13 +1467,23 @@ function renderCourseContent(){
           <div class="topic-count">${lowerExtremityAnatomyQuestions.length} ${language === "tr" ? "soru" : "questions"}</div>
           <button class="primary-button" onclick="openTopic('lowerExtremity')">${language === "tr" ? "Konuyu Aç" : "Open Topic"}</button>
         </div>
+                <div class="topic-card">
+          <div style="font-size:25px">🦴</div>
+          <h3>${language === "tr" ? "Vertebralar ve Sırt Kasları" : "Vertebrae and Back Muscles"}</h3>
+          <p>${language === "tr" ? "Omurga anatomisi, vertebraların özellikleri ve sırt kaslarının anatomik yapıları, innervasyonları ve fonksiyonları." : "Spinal anatomy, vertebral features, and the anatomy, innervation and functions of the back muscles."}</p>
+          <div class="topic-count">${vertebraeBackMusclesQuestions.length} ${language === "tr" ? "soru" : "questions"}</div>
+          <button class="primary-button" onclick="openTopic('vertebraeBackMuscles')">${language === "tr" ? "Konuyu Aç" : "Open Topic"}</button>
+        </div>
+
         <div class="topic-card">
-  <div style="font-size:25px">🦴</div>
-  <h3>${language === "tr" ? "Vertebralar ve Sırt Kasları" : "Vertebrae and Back Muscles"}</h3>
-  <p>${language === "tr" ? "Omurga anatomisi, vertebraların özellikleri ve sırt kaslarının anatomik yapıları, innervasyonları ve fonksiyonları." : "Spinal anatomy, vertebral features, and the anatomy, innervation and functions of the back muscles."}</p>
-  <div class="topic-count">${vertebraeBackMusclesQuestions.length} ${language === "tr" ? "soru" : "questions"}</div>
-  <button class="primary-button" onclick="openTopic('vertebraeBackMuscles')">${language === "tr" ? "Konuyu Aç" : "Open Topic"}</button>
-</div>
+          <div style="font-size:25px">🫁</div>
+          <h3>${language === "tr" ? "Torakal Bölge ve Abdominal Bölge" : "Thoracic and Abdominal Regions"}</h3>
+          <p>${language === "tr" ? "Costalar, sternum, göğüs kasları, diaphragma, karın kasları ve inguinal bölge anatomisi." : "Anatomy of the ribs, sternum, thoracic muscles, diaphragm, abdominal muscles and inguinal region."}</p>
+          <div class="topic-count">${thoraxAbdomenQuestions.length} ${language === "tr" ? "soru" : "questions"}</div>
+          <button class="primary-button" onclick="openTopic('thoraxAbdomen')">${language === "tr" ? "Konuyu Aç" : "Open Topic"}</button>
+        </div>
+      </div>
+    `;
   } else {
     container.innerHTML = `
       <div class="empty">
@@ -1345,7 +1536,14 @@ function openTopic(topicKey){
         ? "Omurga anatomisi, vertebraların özellikleri ve sırt kaslarının anatomik yapıları, innervasyonları ve fonksiyonları."
         : "Spinal anatomy, vertebral features, and the anatomy, innervation and functions of the back muscles.",
       questions: vertebraeBackMusclesQuestions
-    }
+    },
+    thoraxAbdomen: {
+  title: language === "tr" ? "Torakal Bölge ve Abdominal Bölge" : "Thoracic and Abdominal Regions",
+  description: language === "tr"
+    ? "Costalar, sternum, göğüs kasları, diaphragma, karın kasları ve inguinal bölge anatomisi."
+    : "Anatomy of the ribs, sternum, thoracic muscles, diaphragm, abdominal muscles and inguinal region.",
+  questions: thoraxAbdomenQuestions
+}
   };
 
 
