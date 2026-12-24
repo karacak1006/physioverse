@@ -150,10 +150,10 @@ main{padding:25px 16px}
 <section id="courses" hidden>
   <div class="section-title">
     <h2 data-tr="Fizyoterapi ve Rehabilitasyon Müfredatı" data-en="Physiotherapy and Rehabilitation Curriculum">Fizyoterapi ve Rehabilitasyon Müfredatı</h2>
-    <p data-tr="Sınıfını ve dönemini seçerek çalışmak istediğin derse ulaş." data-en="Choose your year and semester to find the subject you want to study.">Sınıfını ve dönemini seçerek çalışmak istediğin derse ulaş.</p>
+<p data-tr="Çalışmak istediğin dersi seçerek konu başlıklarına ve soru bankasına ulaş." data-en="Choose a subject to access its topics and question bank.">Çalışmak istediğin dersi seçerek konu başlıklarına ve soru bankasına ulaş.</p>
   </div>
   <div id="courseList"></div>
-  <div class="notice" data-tr="Bu müfredat, belirlenen 41 dersten oluşan başlangıç listesidir. Derslerin konu içerikleri daha sonra eklenecektir." data-en="This curriculum contains the initial list of 41 subjects. The topics for each subject will be added later.">Bu müfredat, belirlenen 41 dersten oluşan başlangıç listesidir. Derslerin konu içerikleri daha sonra eklenecektir.</div>
+  <div class="notice" data-tr="Bu müfredat, belirlenen 38 dersten oluşan başlangıç listesidir. Derslerin konu içerikleri daha sonra eklenecektir." data-en="This curriculum contains the initial list of 41 subjects. The topics for each subject will be added later.">Bu müfredat, belirlenen 38 dersten oluşan başlangıç listesidir. Derslerin konu içerikleri daha sonra eklenecektir.</div>
 </section>
 
 <section id="courseDetail" hidden>
@@ -1583,39 +1583,28 @@ const plexusQuestions = [
   {q:"30. N. fibularis profundus aşağıdaki kaslardan hangisine motor lifler gönderir?",o:["M. tibialis anterior","M. gastrocnemius","M. soleus","M. flexor digitorum longus"],a:0}
 ];
 
+
 /* DERS MÜFREDATI */
 const courses = [
-{year:1,semester:1,subjects:[
 ["Anatomi","Anatomy","🦴"],
 ["Fizyoloji","Physiology","🧬"],
-["Fizyoterapi ve Rehabilitasyona Giriş","Introduction to Physiotherapy and Rehabilitation","🩺"],
-["Biyokimya","Biochemistry","🔬"],
-["Beslenme İlkeleri","Principles of Nutrition","🥗"],
-["Tıbbi Terminoloji","Medical Terminology","📖"]
-]},
-{year:1,semester:2,subjects:[
+["Tıbbi Terminoloji","Medical Terminology","📖"],
 ["Anatomi II","Anatomy II","🦴"],
 ["Fizyoloji II","Physiology II","🧬"],
 ["Hareket ve Fonksiyon Gelişimi","Movement and Functional Development","🏃"],
 ["Psikososyal Rehabilitasyon","Psychosocial Rehabilitation","🧠"],
-["Fizyoterapi ve Rehabilitasyonda Etik Prensipler","Ethical Principles in Physiotherapy and Rehabilitation","⚖️"]
-]},
-{year:2,semester:1,subjects:[
+["Fizyoterapi ve Rehabilitasyonda Etik Prensipler","Ethical Principles in Physiotherapy and Rehabilitation","⚖️"],
 ["Fizyoterapide Temel Ölçme ve Değerlendirme","Basic Measurement and Assessment in Physiotherapy","📏"],
 ["Elektroterapi I","Electrotherapy I","⚡"],
 ["Manuel Tedavi Yöntemleri I","Manual Therapy Methods I","🤲"],
 ["Biyomekanik ve Kinezyoloji I","Biomechanics and Kinesiology I","🦿"],
 ["Isı, Işık ve Hidroterapi","Heat, Light and Hydrotherapy","💧"],
-["Fonksiyonel Nöroanatomi","Functional Neuroanatomy","🧠"]
-]},
-{year:2,semester:2,subjects:[
+["Fonksiyonel Nöroanatomi","Functional Neuroanatomy","🧠"],
 ["Egzersiz Tedavisi ve Uygulama Prensipleri","Exercise Therapy and Principles of Application","🏋️"],
 ["Elektroterapi II","Electrotherapy II","⚡"],
 ["Manuel Tedavi Yöntemleri II","Manual Therapy Methods II","🤲"],
 ["Biyomekanik ve Kinezyoloji II","Biomechanics and Kinesiology II","🦿"],
-["Egzersiz Fizyolojisi","Exercise Physiology","❤️"]
-]},
-{year:3,semester:1,subjects:[
+["Egzersiz Fizyolojisi","Exercise Physiology","❤️"],
 ["Nörofizyolojik Yaklaşımlar I","Neurophysiological Approaches I","🧠"],
 ["Ortez ve Rehabilitasyon","Orthotics and Rehabilitation","🦿"],
 ["Pulmoner Rehabilitasyon","Pulmonary Rehabilitation","🫁"],
@@ -1623,95 +1612,62 @@ const courses = [
 ["Pediatrik Rehabilitasyon","Pediatric Rehabilitation","👶"],
 ["Romatizmal Hastalıklarda Fizyoterapi ve Rehabilitasyon","Physiotherapy and Rehabilitation in Rheumatic Diseases","🩺"],
 ["Ürojinekoloji ve Obstetrik Rehabilitasyon","Urogynecological and Obstetric Rehabilitation","🌸"],
-["Geriatrik Rehabilitasyon","Geriatric Rehabilitation","👵"]
-]},
-{year:3,semester:2,subjects:[
+["Geriatrik Rehabilitasyon","Geriatric Rehabilitation","👵"],
 ["Nörofizyolojik Yaklaşımlar II","Neurophysiological Approaches II","🧠"],
 ["Protez ve Rehabilitasyon","Prosthetics and Rehabilitation","🦿"],
 ["Kardiyak Rehabilitasyon","Cardiac Rehabilitation","❤️"],
 ["Sporcu Sağlığı ve Fizyoterapisi","Athlete Health and Physiotherapy","🏅"],
 ["Nörolojik Rehabilitasyon","Neurological Rehabilitation","🧠"],
-["İş ve Uğraşı Tedavisi","Occupational Therapy","👐"]
-]},
-{year:4,semester:0,subjects:[
+["İş ve Uğraşı Tedavisi","Occupational Therapy","👐"],
 ["Fizyoterapide Klinik Karar Verme I","Clinical Decision Making in Physiotherapy I","🩺"],
 ["Fizyoterapide Klinik Karar Verme II","Clinical Decision Making in Physiotherapy II","🩺"],
 ["Klinik Uygulama I","Clinical Practice I","🏥"],
 ["Klinik Uygulama II","Clinical Practice II","🏥"],
 ["Koruyucu Fizyoterapi ve Rehabilitasyon","Preventive Physiotherapy and Rehabilitation","🛡️"]
-]}
 ];
 
 function getCourseName(subject){
   return language === "tr" ? subject[0] : subject[1];
 }
 
+
 function renderCourses(){
   const container = document.getElementById("courseList");
   container.innerHTML = "";
 
-  courses.forEach(group => {
-    const yearSection = document.createElement("div");
-    yearSection.className = "year-section";
+  const cards = document.createElement("div");
+  cards.className = "cards";
 
-    const yearHeading = document.createElement("div");
-    yearHeading.className = "year-heading";
+  courses.forEach(subject => {
+    const card = document.createElement("div");
+    card.className = "card course-card";
 
-    const yearTitle = document.createElement("h3");
-    yearTitle.textContent = language === "tr" ? group.year + ". Sınıf" : "Year " + group.year;
+    const symbol = document.createElement("div");
+    symbol.className = "course-symbol";
+    symbol.textContent = subject[2];
 
-    yearHeading.appendChild(yearTitle);
-    yearSection.appendChild(yearHeading);
+    const title = document.createElement("h3");
+    title.textContent = getCourseName(subject);
 
-    const semesterSection = document.createElement("div");
-    semesterSection.className = "semester-section";
+    const description = document.createElement("p");
+    description.textContent = language === "tr"
+      ? "Bu dersin konu başlıklarına ve soru bankasına ulaş."
+      : "Access the topics and question bank for this subject.";
 
-    const semesterHeading = document.createElement("h4");
-    semesterHeading.className = "semester-heading";
+    const button = document.createElement("button");
+    button.textContent = language === "tr" ? "Dersi Aç" : "Open Subject";
+    button.addEventListener("click", () => openCourse(subject));
 
-    if(group.semester === 0){
-      semesterHeading.textContent = language === "tr" ? "Dersler" : "Subjects";
-    } else {
-      semesterHeading.textContent = language === "tr" ? group.semester + ". Dönem" : "Semester " + group.semester;
-    }
-
-    semesterSection.appendChild(semesterHeading);
-
-    const cards = document.createElement("div");
-    cards.className = "cards";
-
-    group.subjects.forEach(subject => {
-      const card = document.createElement("div");
-      card.className = "card course-card";
-
-      const symbol = document.createElement("div");
-      symbol.className = "course-symbol";
-      symbol.textContent = subject[2];
-
-      const title = document.createElement("h3");
-      title.textContent = getCourseName(subject);
-
-      const description = document.createElement("p");
-      description.textContent = language === "tr"
-        ? "Bu dersin konu başlıklarına ve soru bankasına ulaş."
-        : "Access the topics and question bank for this subject.";
-
-      const button = document.createElement("button");
-      button.textContent = language === "tr" ? "Dersi Aç" : "Open Subject";
-      button.addEventListener("click", () => openCourse(subject));
-
-      card.appendChild(symbol);
-      card.appendChild(title);
-      card.appendChild(description);
-      card.appendChild(button);
-      cards.appendChild(card);
-    });
-
-    semesterSection.appendChild(cards);
-    yearSection.appendChild(semesterSection);
-    container.appendChild(yearSection);
+    card.appendChild(symbol);
+    card.appendChild(title);
+    card.appendChild(description);
+    card.appendChild(button);
+    cards.appendChild(card);
   });
+
+  container.appendChild(cards);
 }
+
 
 const languageButton = document.getElementById("languageButton");
 
@@ -1752,12 +1708,18 @@ function showPage(page, save = true) {
   window.scrollTo({top:0,behavior:"smooth"});
 }
 
+
 function openCourse(subject) {
   currentCourse = subject;
+
+  localStorage.setItem("FizyyobankaLastCourse", subject[0]);
+  localStorage.removeItem("FizyyobankaLastTopic");
+
   document.getElementById("courseTitle").textContent = getCourseName(subject);
   renderCourseContent();
   showPage("courseDetail");
 }
+
 
 /* ANATOMİ DERSİ KONU LİSTESİ */
 function renderCourseContent(){
@@ -1934,6 +1896,7 @@ function openTopic(topicKey){
   currentTopicKey = topicKey;
   currentTopicTitle = topic.title;
   currentQuestions = topic.questions;
+  localStorage.setItem("FizyyobankaLastTopic", topicKey);
 
   document.getElementById("courseContent").innerHTML = `
     <button class="back-button" onclick="renderCourseContent()">${language === "tr" ? "← Anatomi Konularına Dön" : "← Back to Anatomy Topics"}</button>
@@ -2070,9 +2033,30 @@ function loginNotice() {
 renderCourses();
 
 const savedPage = localStorage.getItem("FizyyobankaLastPage");
-const validPage = savedPage && document.querySelector("main section#" + savedPage);
-showPage(validPage ? validPage.id : "home", false);
 
+if(savedPage === "courseDetail") {
+  const savedCourseName = localStorage.getItem("FizyyobankaLastCourse");
+  const savedTopic = localStorage.getItem("FizyyobankaLastTopic");
+
+  const savedCourse = courses.find(subject => subject[0] === savedCourseName);
+
+  if(savedCourse) {
+    currentCourse = savedCourse;
+    document.getElementById("courseTitle").textContent = getCourseName(savedCourse);
+    renderCourseContent();
+
+    if(savedTopic) {
+      openTopic(savedTopic);
+    }
+
+    showPage("courseDetail", false);
+  } else {
+    showPage("home", false);
+  }
+} else {
+  const validPage = savedPage && document.querySelector("main section#" + savedPage);
+  showPage(validPage ? validPage.id : "home", false);
+}
 document.querySelectorAll("#navigation button").forEach(button => {
   button.addEventListener("click", () => showPage(button.dataset.page));
 });
