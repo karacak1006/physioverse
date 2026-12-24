@@ -206,6 +206,7 @@ let quizIndex = 0;
 let quizScore = 0;
 let quizAnswered = false;
 let quizFinished = false;
+  let quizAnswers = [];
 
 /* ANATOMİYE GİRİŞ SORULARI – 36 SORU */
 const anatomyQuestions = [
@@ -1724,6 +1725,11 @@ function openCourse(subject) {
 /* ANATOMİ DERSİ KONU LİSTESİ */
 function renderCourseContent(){
   const container = document.getElementById("courseContent");
+
+  localStorage.setItem("FizyyobankaLastCourseView", "topicList");
+  localStorage.removeItem("FizyyobankaLastTopic");
+  localStorage.removeItem("FizyyobankaQuizProgress");
+
   const isAnatomy = currentCourse && currentCourse[0] === "Anatomi";
 
   if(isAnatomy){
@@ -1897,6 +1903,8 @@ function openTopic(topicKey){
   currentTopicTitle = topic.title;
   currentQuestions = topic.questions;
   localStorage.setItem("FizyyobankaLastTopic", topicKey);
+  localStorage.setItem("FizyyobankaLastCourseView", "topic");
+localStorage.removeItem("FizyyobankaQuizProgress");
 
   document.getElementById("courseContent").innerHTML = `
     <button class="back-button" onclick="renderCourseContent()">${language === "tr" ? "← Anatomi Konularına Dön" : "← Back to Anatomy Topics"}</button>
@@ -1920,12 +1928,24 @@ function openTopic(topicKey){
 let currentTopicKey = "anatomy";
 let currentTopicTitle = "Anatomiye Giriş";
 let currentQuestions = anatomyQuestions;
-
+function saveQuizProgress(){
+  localStorage.setItem("FizyyobankaQuizProgress", JSON.stringify({
+    topicKey: currentTopicKey,
+    quizIndex: quizIndex,
+    quizScore: quizScore,
+    quizAnswered: quizAnswered,
+    quizFinished: quizFinished,
+    answers: quizAnswers
+  }));
+}
 function startTopicQuiz(){
   quizIndex = 0;
   quizScore = 0;
   quizAnswered = false;
   quizFinished = false;
+    quizAnswers = [];
+  localStorage.setItem("FizyyobankaLastCourseView", "quiz");
+  saveQuizProgress();
   renderTopicQuestion();
   document.getElementById("quizArea").scrollIntoView({behavior:"smooth",block:"start"});
 }
@@ -1975,6 +1995,29 @@ function renderTopicQuestion(){
         <button class="secondary-button" onclick="openTopic(currentTopicKey)">${language === "tr" ? "Testten Çık" : "Exit Quiz"}</button>
       </div>
     </div>`;
+if(quizAnswered && typeof quizAnswers[quizIndex] === "number"){
+    const selected = quizAnswers[quizIndex];
+    const correct = question.a;
+    const isCorrect = selected === correct;
+    const buttons = document.querySelectorAll("#answerOptions .answer-option");
+
+    buttons.forEach((button,index) => {
+      button.disabled = true;
+
+      if(index === correct) button.classList.add("correct");
+      if(index === selected && selected !== correct) button.classList.add("wrong");
+    });
+
+    const feedback = document.getElementById("answerFeedback");
+    const letters = ["A","B","C","D"];
+
+    feedback.className = "answer-feedback " + (isCorrect ? "correct" : "wrong");
+    feedback.innerHTML = isCorrect
+      ? (language === "tr" ? "<strong>Doğru cevap!</strong>" : "<strong>Correct!</strong>")
+      : (language === "tr" ? "<strong>Yanlış cevap.</strong> Doğru cevap: " + letters[correct] + ") " + question.o[correct] : "<strong>Incorrect.</strong> Correct answer: " + letters[correct] + ") " + question.o[correct]);
+
+    document.getElementById("nextQuestionButton").disabled = false;
+  }
 }
 
 function chooseTopicAnswer(selected){
@@ -1993,6 +2036,8 @@ function chooseTopicAnswer(selected){
 
   const isCorrect = selected === correct;
   if(isCorrect) quizScore++;
+  quizAnswers[quizIndex] = selected;
+saveQuizProgress();
 
   const letters = ["A","B","C","D"];
   const feedback = document.getElementById("answerFeedback");
@@ -2010,9 +2055,11 @@ function nextTopicQuestion(){
   if(quizIndex < currentQuestions.length - 1){
     quizIndex++;
     quizAnswered = false;
+    saveQuizProgress();
     renderTopicQuestion();
   } else {
     quizFinished = true;
+    saveQuizProgress();
     renderTopicQuestion();
   }
 }
@@ -2033,11 +2080,12 @@ function loginNotice() {
 renderCourses();
 
 const savedPage = localStorage.getItem("FizyyobankaLastPage");
+const savedCourseName = localStorage.getItem("FizyyobankaLastCourse");
+const savedTopic = localStorage.getItem("FizyyobankaLastTopic");
+const savedCourseView = localStorage.getItem("FizyyobankaLastCourseView");
+const savedQuizProgress = localStorage.getItem("FizyyobankaQuizProgress");
 
 if(savedPage === "courseDetail") {
-  const savedCourseName = localStorage.getItem("FizyyobankaLastCourse");
-  const savedTopic = localStorage.getItem("FizyyobankaLastTopic");
-
   const savedCourse = courses.find(subject => subject[0] === savedCourseName);
 
   if(savedCourse) {
@@ -2045,8 +2093,26 @@ if(savedPage === "courseDetail") {
     document.getElementById("courseTitle").textContent = getCourseName(savedCourse);
     renderCourseContent();
 
-    if(savedTopic) {
+    if(savedTopic && savedCourseView !== "topicList") {
       openTopic(savedTopic);
+
+      if(savedCourseView === "quiz" && savedQuizProgress) {
+        try {
+          const progress = JSON.parse(savedQuizProgress);
+
+          if(progress.topicKey === savedTopic) {
+            quizIndex = progress.quizIndex;
+            quizScore = progress.quizScore;
+            quizAnswered = progress.quizAnswered;
+            quizFinished = progress.quizFinished;
+            quizAnswers = progress.answers || [];
+
+            renderTopicQuestion();
+          }
+        } catch(error) {
+          console.log("Test ilerlemesi yüklenemedi.");
+        }
+      }
     }
 
     showPage("courseDetail", false);
