@@ -81,6 +81,70 @@ main{max-width:1150px;margin:auto;padding:35px 22px}
 .answer-feedback.correct{background:#eaf7f0;color:#145c3d}
 .answer-feedback.wrong{background:#fff0f0;color:#8d2929}
 .quiz-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .quiz-layout{
+  display:grid;
+  grid-template-columns:180px 1fr;
+  gap:20px;
+  align-items:start;
+}
+
+.question-navigation{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:15px;
+  position:sticky;
+  top:15px;
+}
+
+.question-navigation h4{
+  margin:0 0 12px;
+  color:var(--primary-dark);
+}
+
+.question-number-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:7px;
+}
+
+.question-number{
+  padding:9px 4px;
+  background:#f1f4f7;
+  color:var(--text);
+  border:1px solid var(--border);
+  border-radius:7px;
+}
+
+.question-number.current{
+  background:var(--primary);
+  color:white;
+}
+
+.question-number.answered{
+  background:#dff3e7;
+  color:#18794e;
+  border-color:#b8dfc8;
+}
+
+.question-number.current.answered{
+  background:var(--primary);
+  color:white;
+}
+
+@media(max-width:650px){
+  .quiz-layout{
+    grid-template-columns:1fr;
+  }
+
+  .question-navigation{
+    position:static;
+  }
+
+  .question-number-grid{
+    grid-template-columns:repeat(6,1fr);
+  }
+}
 .quiz-result{text-align:center;padding:24px 12px}
 .quiz-result strong{display:block;font-size:34px;color:var(--primary);margin:12px}
 footer{text-align:center;padding:30px;color:var(--muted);font-size:13px}
@@ -1955,8 +2019,14 @@ function renderTopicQuestion(){
   if(!area) return;
 
   if(quizFinished){
-    area.innerHTML = `
-      <div class="panel quiz-result">
+      area.innerHTML = `
+    <div class="quiz-layout">
+      <div class="question-navigation">
+        <h4>${language === "tr" ? "Sorular" : "Questions"}</h4>
+        <div class="question-number-grid" id="questionNumberGrid"></div>
+      </div>
+
+      <div class="panel quiz-wrap">
         <h2>${language === "tr" ? "Test tamamlandı" : "Quiz completed"}</h2>
         <strong>${quizScore} / ${currentQuestions.length}</strong>
         <p>${language === "tr" ? "Doğru cevap sayınız" : "Your correct answers"}</p>
@@ -1973,8 +2043,14 @@ function renderTopicQuestion(){
   const progress = ((quizIndex + 1) / currentQuestions.length) * 100;
   const letters = ["A","B","C","D"];
 
-  area.innerHTML = `
-    <div class="panel quiz-wrap">
+   area.innerHTML = `
+    <div class="quiz-layout">
+      <div class="question-navigation">
+        <h4>${language === "tr" ? "Sorular" : "Questions"}</h4>
+        <div class="question-number-grid" id="questionNumberGrid"></div>
+      </div>
+
+      <div class="panel quiz-wrap">
       <div class="quiz-meta">
         <span>${currentTopicTitle} · ${language === "tr" ? "Soru" : "Question"} ${quizIndex + 1} / ${currentQuestions.length}</span>
         <span>${language === "tr" ? "Doğru" : "Correct"}: ${quizScore}</span>
@@ -1992,9 +2068,26 @@ function renderTopicQuestion(){
         <button class="primary-button" id="nextQuestionButton" onclick="nextTopicQuestion()" disabled>
           ${quizIndex === currentQuestions.length - 1 ? (language === "tr" ? "Testi Bitir" : "Finish Quiz") : (language === "tr" ? "Sonraki Soru" : "Next Question")}
         </button>
-        <button class="secondary-button" onclick="openTopic(currentTopicKey)">${language === "tr" ? "Testten Çık" : "Exit Quiz"}</button>
+       <button class="secondary-button" onclick="openTopic(currentTopicKey)">${language === "tr" ? "Testten Çık" : "Exit Quiz"}</button>
       </div>
+    </div>
     </div>`;
+  const numberGrid = document.getElementById("questionNumberGrid");
+
+if(numberGrid){
+  numberGrid.innerHTML = currentQuestions.map((_, index) => {
+    const isCurrent = index === quizIndex;
+    const isAnswered = typeof quizAnswers[index] === "number";
+
+    return `
+      <button
+        class="question-number ${isCurrent ? "current" : ""} ${isAnswered ? "answered" : ""}"
+        onclick="goToTopicQuestion(${index})">
+        ${index + 1}
+      </button>
+    `;
+  }).join("");
+}
 if(quizAnswered && typeof quizAnswers[quizIndex] === "number"){
     const selected = quizAnswers[quizIndex];
     const correct = question.a;
@@ -2019,7 +2112,15 @@ if(quizAnswered && typeof quizAnswers[quizIndex] === "number"){
     document.getElementById("nextQuestionButton").disabled = false;
   }
 }
+function goToTopicQuestion(index){
+  if(index < 0 || index >= currentQuestions.length) return;
 
+  quizIndex = index;
+  quizAnswered = typeof quizAnswers[index] === "number";
+
+  saveQuizProgress();
+  renderTopicQuestion();
+}
 function chooseTopicAnswer(selected){
   if(quizAnswered) return;
 
@@ -2050,7 +2151,6 @@ saveQuizProgress();
 }
 
 function nextTopicQuestion(){
-  if(!quizAnswered) return;
 
   if(quizIndex < currentQuestions.length - 1){
     quizIndex++;
