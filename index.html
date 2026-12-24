@@ -68,6 +68,39 @@ main{max-width:1150px;margin:auto;padding:35px 22px}
 .topic-card p{color:var(--muted);line-height:1.5;margin:0}
 .topic-card button{align-self:flex-start}
 .topic-count{font-weight:700;color:var(--primary)}
+  .topic-progress-info{
+  display:flex;
+  justify-content:space-between;
+  margin-top:10px;
+  font-size:13px;
+  color:var(--muted);
+}
+
+.topic-progress-info strong{
+  color:var(--primary);
+}
+
+.topic-progress-bar{
+  height:8px;
+  background:var(--border);
+  border-radius:999px;
+  overflow:hidden;
+  margin-top:6px;
+}
+
+.topic-progress-bar span{
+  display:block;
+  height:100%;
+  background:var(--primary);
+  border-radius:999px;
+  transition:width .3s;
+}
+
+.topic-progress-count{
+  font-size:12px;
+  color:var(--muted);
+  margin-top:6px !important;
+}
 .quiz-wrap{margin-top:20px}
 .quiz-meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:14px;margin-bottom:12px}
 .quiz-progress{height:8px;background:#e8eef3;border-radius:20px;overflow:hidden;margin-bottom:20px}
@@ -1888,6 +1921,49 @@ function renderCourseContent(){
 
       </div>
     `;
+    
+    container.querySelectorAll(".topic-card").forEach(card => {
+      const button = card.querySelector("button[onclick^='openTopic']");
+      const countElement = card.querySelector(".topic-count");
+
+      if(!button || !countElement) return;
+
+      const match = button.getAttribute("onclick").match(/openTopic\('([^']+)'\)/);
+      if(!match) return;
+
+      const topicKey = match[1];
+      const totalQuestions = parseInt(countElement.textContent);
+      const saved = localStorage.getItem("FizyyobankaQuizProgress_" + topicKey);
+
+      let answeredCount = 0;
+
+      if(saved){
+        try {
+          const progress = JSON.parse(saved);
+          answeredCount = (progress.answers || []).filter(
+            answer => typeof answer === "number"
+          ).length;
+        } catch(error) {}
+      }
+
+      const percentage = totalQuestions
+        ? Math.round((answeredCount / totalQuestions) * 100)
+        : 0;
+
+      countElement.insertAdjacentHTML("afterend", `
+        <div class="topic-progress-info">
+          <span>${language === "tr" ? "İlerleme" : "Progress"}</span>
+          <strong>%${percentage}</strong>
+        </div>
+        <div class="topic-progress-bar">
+          <span style="width:${percentage}%"></span>
+        </div>
+        <p class="topic-progress-count">
+          ${answeredCount} / ${totalQuestions} ${language === "tr" ? "soru çözüldü" : "questions answered"}
+        </p>
+      `);
+    });
+
   } else {
     container.innerHTML = `
       <div class="empty">
@@ -2125,6 +2201,9 @@ function renderTopicQuestion(){
           <button class="secondary-button" onclick="openTopic(currentTopicKey)">
             ${language === "tr" ? "Testten Çık" : "Exit Quiz"}
           </button>
+          <button class="secondary-button" onclick="resetTopicQuiz()">
+  ${language === "tr" ? "Testi Sıfırla" : "Reset Quiz"}
+</button>
         </div>
       </div>
     </div>`;
@@ -2217,6 +2296,19 @@ function nextTopicQuestion(){
     saveQuizProgress();
     renderTopicQuestion();
   }
+}
+
+function resetTopicQuiz(){
+  quizIndex = 0;
+  quizScore = 0;
+  quizAnswered = false;
+  quizFinished = false;
+  quizAnswers = [];
+
+  localStorage.setItem("FizyyobankaLastCourseView", "quiz");
+
+  saveQuizProgress();
+  renderTopicQuestion();
 }
 
 
